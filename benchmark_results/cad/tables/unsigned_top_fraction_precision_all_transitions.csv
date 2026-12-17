@@ -1,0 +1,283 @@
+method,transition,mean,std,count,fraction,quantity,k
+CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400
+CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400
+GRNBoost2,GLOBAL,0.0,0.0,5,0.0001,precision,400
+Harissa (log1p),GLOBAL,0.0,0.0,5,0.0001,precision,400
+Harissa (raw),GLOBAL,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W0-W3,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W12-W16,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W3-W5,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W5-W7,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W7-W9,0.0,0.0,5,0.0001,precision,400
+OTVelo_Correlation,W9-W12,0.0,0.0,5,0.0001,precision,400
+OTVelo_Granger,GLOBAL,0.0,0.0,5,0.0001,precision,400
+OTVelo_Granger,W0-W3,0.0,0.0,5,0.0001,precision,400
+OTVelo_Granger,W12-W16,0.0,0.0,5,0.0001,precision,400
+OTVelo_Granger,W3-W5,,,0,0.0001,precision,400
+OTVelo_Granger,W5-W7,,,0,0.0001,precision,400
+OTVelo_Granger,W7-W9,,,0,0.0001,precision,400
+OTVelo_Granger,W9-W12,0.0,0.0,5,0.0001,precision,400
+TRICOT,GLOBAL,0.0,0.0,5,0.0001,precision,400
+TRICOT,W0-W3,0.0,0.0,5,0.0001,precision,400
+TRICOT,W12-W16,0.0025,0.0,5,0.0001,precision,400
+TRICOT,W3-W5,0.0,0.0,5,0.0001,precision,400
+TRICOT,W5-W7,0.0,0.0,5,0.0001,precision,400
+TRICOT,W7-W9,0.0,0.0,5,0.0001,precision,400
+TRICOT,W9-W12,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W0-W3,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W12-W16,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W3-W5,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W5-W7,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W7-W9,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (pearson),W9-W12,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W0-W3,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W12-W16,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W3-W5,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W5-W7,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W7-W9,0.0,0.0,5,0.0001,precision,400
+Temporal CoExpression (spearman),W9-W12,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,GLOBAL,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W0-W3,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W12-W16,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W3-W5,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W5-W7,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W7-W9,0.0,0.0,5,0.0001,precision,400
+Temporal GRNBoost2,W9-W12,0.0,0.0,5,0.0001,precision,400
+CoExpression (pearson),GLOBAL,0.0005,0.0,5,0.001,precision,4000
+CoExpression (spearman),GLOBAL,0.0005,0.0,5,0.001,precision,4000
+GRNBoost2,GLOBAL,0.0,0.0,5,0.001,precision,4000
+Harissa (log1p),GLOBAL,0.0005,0.0,5,0.001,precision,4000
+Harissa (raw),GLOBAL,0.00025,0.0,5,0.001,precision,4000
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W0-W3,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W12-W16,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W3-W5,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W5-W7,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W7-W9,0.0,0.0,5,0.001,precision,4000
+OTVelo_Correlation,W9-W12,0.0,0.0,5,0.001,precision,4000
+OTVelo_Granger,GLOBAL,,,0,0.001,precision,4000
+OTVelo_Granger,W0-W3,,,0,0.001,precision,4000
+OTVelo_Granger,W12-W16,,,0,0.001,precision,4000
+OTVelo_Granger,W3-W5,,,0,0.001,precision,4000
+OTVelo_Granger,W5-W7,,,0,0.001,precision,4000
+OTVelo_Granger,W7-W9,,,0,0.001,precision,4000
+OTVelo_Granger,W9-W12,,,0,0.001,precision,4000
+TRICOT,GLOBAL,0.00125,0.0,5,0.001,precision,4000
+TRICOT,W0-W3,0.0,0.0,5,0.001,precision,4000
+TRICOT,W12-W16,0.00255,0.00011180339887498938,5,0.001,precision,4000
+TRICOT,W3-W5,0.0005,0.0,5,0.001,precision,4000
+TRICOT,W5-W7,0.0,0.0,5,0.001,precision,4000
+TRICOT,W7-W9,0.001,0.0,5,0.001,precision,4000
+TRICOT,W9-W12,0.00025,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),GLOBAL,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W0-W3,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W12-W16,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W3-W5,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W5-W7,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W7-W9,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (pearson),W9-W12,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),GLOBAL,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W0-W3,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W12-W16,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W3-W5,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W5-W7,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W7-W9,0.0005,0.0,5,0.001,precision,4000
+Temporal CoExpression (spearman),W9-W12,0.0005,0.0,5,0.001,precision,4000
+Temporal GRNBoost2,GLOBAL,0.0,0.0,5,0.001,precision,4000
+Temporal GRNBoost2,W0-W3,5e-05,0.00011180339887498949,5,0.001,precision,4000
+Temporal GRNBoost2,W12-W16,0.0,0.0,5,0.001,precision,4000
+Temporal GRNBoost2,W3-W5,0.00015000000000000001,0.00022360679774997898,5,0.001,precision,4000
+Temporal GRNBoost2,W5-W7,0.0,0.0,5,0.001,precision,4000
+Temporal GRNBoost2,W7-W9,5e-05,0.0001118033988749895,5,0.001,precision,4000
+Temporal GRNBoost2,W9-W12,0.0,0.0,5,0.001,precision,4000
+CoExpression (pearson),GLOBAL,0.0001,0.0,5,0.005,precision,20000
+CoExpression (spearman),GLOBAL,0.0001,0.0,5,0.005,precision,20000
+GRNBoost2,GLOBAL,6.000000000000001e-05,5.477225575051661e-05,5,0.005,precision,20000
+Harissa (log1p),GLOBAL,0.0002,0.0,5,0.005,precision,20000
+Harissa (raw),GLOBAL,0.00015,0.0,5,0.005,precision,20000
+OTVelo_Correlation,GLOBAL,5e-05,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W0-W3,0.0,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W12-W16,0.0,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W3-W5,0.0,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W5-W7,0.0003,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W7-W9,0.0,0.0,5,0.005,precision,20000
+OTVelo_Correlation,W9-W12,0.0,0.0,5,0.005,precision,20000
+OTVelo_Granger,GLOBAL,,,0,0.005,precision,20000
+OTVelo_Granger,W0-W3,,,0,0.005,precision,20000
+OTVelo_Granger,W12-W16,,,0,0.005,precision,20000
+OTVelo_Granger,W3-W5,,,0,0.005,precision,20000
+OTVelo_Granger,W5-W7,,,0,0.005,precision,20000
+OTVelo_Granger,W7-W9,,,0,0.005,precision,20000
+OTVelo_Granger,W9-W12,,,0,0.005,precision,20000
+TRICOT,GLOBAL,0.0016899999999999999,9.617692030835674e-05,5,0.005,precision,20000
+TRICOT,W0-W3,0.0002,0.0,5,0.005,precision,20000
+TRICOT,W12-W16,0.00264,4.18330013267039e-05,5,0.005,precision,20000
+TRICOT,W3-W5,0.00115,0.0,5,0.005,precision,20000
+TRICOT,W5-W7,5e-05,0.0,5,0.005,precision,20000
+TRICOT,W7-W9,0.00125,6.123724356957958e-05,5,0.005,precision,20000
+TRICOT,W9-W12,0.0004,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),GLOBAL,0.0002,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W0-W3,0.00065,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W12-W16,0.0001,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W3-W5,0.0004,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W5-W7,0.00065,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W7-W9,0.0003,0.0,5,0.005,precision,20000
+Temporal CoExpression (pearson),W9-W12,0.0001,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),GLOBAL,0.00015,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W0-W3,0.00055,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W12-W16,0.0001,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W3-W5,0.00025,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W5-W7,0.00025,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W7-W9,0.00015,0.0,5,0.005,precision,20000
+Temporal CoExpression (spearman),W9-W12,0.0001,0.0,5,0.005,precision,20000
+Temporal GRNBoost2,GLOBAL,2.9999999999999997e-05,6.708203932499368e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W0-W3,0.00021999999999999998,8.366600265340754e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W12-W16,7e-05,5.70087712549569e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W3-W5,0.00016999999999999999,9.746794344808964e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W5-W7,0.00015000000000000001,9.354143466934853e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W7-W9,0.00026,5.477225575051663e-05,5,0.005,precision,20000
+Temporal GRNBoost2,W9-W12,0.00015000000000000001,7.071067811865475e-05,5,0.005,precision,20000
+CoExpression (pearson),GLOBAL,0.000125,0.0,5,0.01,precision,40000
+CoExpression (spearman),GLOBAL,0.0001,0.0,5,0.01,precision,40000
+GRNBoost2,GLOBAL,0.000115,3.354101966249684e-05,5,0.01,precision,40000
+Harissa (log1p),GLOBAL,0.000275,0.0,5,0.01,precision,40000
+Harissa (raw),GLOBAL,0.000125,0.0,5,0.01,precision,40000
+OTVelo_Correlation,GLOBAL,0.000125,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W0-W3,0.0,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W12-W16,0.0,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W3-W5,0.0,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W5-W7,0.00065,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W7-W9,0.000175,0.0,5,0.01,precision,40000
+OTVelo_Correlation,W9-W12,5e-05,0.0,5,0.01,precision,40000
+OTVelo_Granger,GLOBAL,,,0,0.01,precision,40000
+OTVelo_Granger,W0-W3,,,0,0.01,precision,40000
+OTVelo_Granger,W12-W16,,,0,0.01,precision,40000
+OTVelo_Granger,W3-W5,,,0,0.01,precision,40000
+OTVelo_Granger,W5-W7,,,0,0.01,precision,40000
+OTVelo_Granger,W7-W9,,,0,0.01,precision,40000
+OTVelo_Granger,W9-W12,,,0,0.01,precision,40000
+TRICOT,GLOBAL,0.001855,4.808846015417839e-05,5,0.01,precision,40000
+TRICOT,W0-W3,0.0007,0.0,5,0.01,precision,40000
+TRICOT,W12-W16,0.00281,1.3693063937629143e-05,5,0.01,precision,40000
+TRICOT,W3-W5,0.001435,2.23606797749978e-05,5,0.01,precision,40000
+TRICOT,W5-W7,0.000125,0.0,5,0.01,precision,40000
+TRICOT,W7-W9,0.001035,6.519202405202648e-05,5,0.01,precision,40000
+TRICOT,W9-W12,0.000535,1.3693063937629177e-05,5,0.01,precision,40000
+Temporal CoExpression (pearson),GLOBAL,0.000475,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W0-W3,0.001075,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W12-W16,0.000125,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W3-W5,0.0009250000000000001,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W5-W7,0.001025,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W7-W9,0.00065,0.0,5,0.01,precision,40000
+Temporal CoExpression (pearson),W9-W12,0.00015,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),GLOBAL,0.000275,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W0-W3,0.001025,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W12-W16,0.0001,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W3-W5,0.000375,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W5-W7,0.00065,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W7-W9,0.000375,0.0,5,0.01,precision,40000
+Temporal CoExpression (spearman),W9-W12,7.5e-05,0.0,5,0.01,precision,40000
+Temporal GRNBoost2,GLOBAL,0.00013499999999999997,2.236067977499789e-05,5,0.01,precision,40000
+Temporal GRNBoost2,W0-W3,0.000345,0.0001036822067666386,5,0.01,precision,40000
+Temporal GRNBoost2,W12-W16,0.00015999999999999999,9.778803607803972e-05,5,0.01,precision,40000
+Temporal GRNBoost2,W3-W5,0.000215,2.2360679774997894e-05,5,0.01,precision,40000
+Temporal GRNBoost2,W5-W7,0.000255,7.373940601876313e-05,5,0.01,precision,40000
+Temporal GRNBoost2,W7-W9,0.00027,3.259601202601323e-05,5,0.01,precision,40000
+Temporal GRNBoost2,W9-W12,0.00021999999999999998,4.47213595499958e-05,5,0.01,precision,40000
+CoExpression (pearson),GLOBAL,0.00052,0.0,5,0.025,precision,100000
+CoExpression (spearman),GLOBAL,0.00039,0.0,5,0.025,precision,100000
+GRNBoost2,GLOBAL,0.000258,5.449770637375486e-05,5,0.025,precision,100000
+Harissa (log1p),GLOBAL,0.00067,0.0,5,0.025,precision,100000
+Harissa (raw),GLOBAL,0.00042000000000000007,0.0,5,0.025,precision,100000
+OTVelo_Correlation,GLOBAL,0.00031,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W0-W3,0.0,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W12-W16,5e-05,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W3-W5,0.00014,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W5-W7,0.00103,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W7-W9,0.00065,0.0,5,0.025,precision,100000
+OTVelo_Correlation,W9-W12,0.00057,0.0,5,0.025,precision,100000
+OTVelo_Granger,GLOBAL,,,0,0.025,precision,100000
+OTVelo_Granger,W0-W3,,,0,0.025,precision,100000
+OTVelo_Granger,W12-W16,,,0,0.025,precision,100000
+OTVelo_Granger,W3-W5,,,0,0.025,precision,100000
+OTVelo_Granger,W5-W7,,,0,0.025,precision,100000
+OTVelo_Granger,W7-W9,,,0,0.025,precision,100000
+OTVelo_Granger,W9-W12,,,0,0.025,precision,100000
+TRICOT,GLOBAL,0.002058,2.387467277262648e-05,5,0.025,precision,100000
+TRICOT,W0-W3,0.00109,0.0,5,0.025,precision,100000
+TRICOT,W12-W16,0.002526,2.3021728866442728e-05,5,0.025,precision,100000
+TRICOT,W3-W5,0.001444,5.477225575051567e-06,5,0.025,precision,100000
+TRICOT,W5-W7,0.00024000000000000003,0.0,5,0.025,precision,100000
+TRICOT,W7-W9,0.0014659999999999999,3.2093613071762416e-05,5,0.025,precision,100000
+TRICOT,W9-W12,0.0009419999999999999,2.280350850198273e-05,5,0.025,precision,100000
+Temporal CoExpression (pearson),GLOBAL,0.00103,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W0-W3,0.00146,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W12-W16,0.00054,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W3-W5,0.00122,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W5-W7,0.00136,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W7-W9,0.00143,0.0,5,0.025,precision,100000
+Temporal CoExpression (pearson),W9-W12,0.00048000000000000007,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),GLOBAL,0.0008499999999999998,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W0-W3,0.00129,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W12-W16,0.00035,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W3-W5,0.00106,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W5-W7,0.00124,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W7-W9,0.00145,0.0,5,0.025,precision,100000
+Temporal CoExpression (spearman),W9-W12,0.00034,0.0,5,0.025,precision,100000
+Temporal GRNBoost2,GLOBAL,0.000272,3.420526275297413e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W0-W3,0.0005459999999999999,9.126883367283707e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W12-W16,0.00031800000000000003,4.4944410108488485e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W3-W5,0.00043400000000000003,6.618156843109718e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W5-W7,0.000498,4.3243496620879314e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W7-W9,0.000468,2.949576240750528e-05,5,0.025,precision,100000
+Temporal GRNBoost2,W9-W12,0.0004,6.20483682299543e-05,5,0.025,precision,100000
+CoExpression (pearson),GLOBAL,0.0008750000000000001,0.0,5,0.05,precision,200000
+CoExpression (spearman),GLOBAL,0.00078,0.0,5,0.05,precision,200000
+GRNBoost2,GLOBAL,,,0,0.05,precision,200000
+Harissa (log1p),GLOBAL,0.00092,0.0,5,0.05,precision,200000
+Harissa (raw),GLOBAL,0.000695,0.0,5,0.05,precision,200000
+OTVelo_Correlation,GLOBAL,0.000595,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W0-W3,3.0000000000000004e-05,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W12-W16,0.000185,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W3-W5,0.000345,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W5-W7,0.00125,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W7-W9,0.00083,0.0,5,0.05,precision,200000
+OTVelo_Correlation,W9-W12,0.00109,0.0,5,0.05,precision,200000
+OTVelo_Granger,GLOBAL,,,0,0.05,precision,200000
+OTVelo_Granger,W0-W3,,,0,0.05,precision,200000
+OTVelo_Granger,W12-W16,,,0,0.05,precision,200000
+OTVelo_Granger,W3-W5,,,0,0.05,precision,200000
+OTVelo_Granger,W5-W7,,,0,0.05,precision,200000
+OTVelo_Granger,W7-W9,,,0,0.05,precision,200000
+OTVelo_Granger,W9-W12,,,0,0.05,precision,200000
+TRICOT,GLOBAL,0.00204,3.162277660168394e-05,5,0.05,precision,200000
+TRICOT,W0-W3,0.00118,3.5355339059327247e-06,5,0.05,precision,200000
+TRICOT,W12-W16,0.002222,2.252776065213756e-05,5,0.05,precision,200000
+TRICOT,W3-W5,0.0015220000000000001,7.58287544405153e-06,5,0.05,precision,200000
+TRICOT,W5-W7,0.000396,5.477225575051673e-06,5,0.05,precision,200000
+TRICOT,W7-W9,0.001584,2.678619047195775e-05,5,0.05,precision,200000
+TRICOT,W9-W12,0.001149,1.2942179105544814e-05,5,0.05,precision,200000
+Temporal CoExpression (pearson),GLOBAL,0.00128,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W0-W3,0.00153,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W12-W16,0.000865,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W3-W5,0.00143,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W5-W7,0.001605,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W7-W9,0.001715,0.0,5,0.05,precision,200000
+Temporal CoExpression (pearson),W9-W12,0.000825,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),GLOBAL,0.001185,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W0-W3,0.001445,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W12-W16,0.0007,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W3-W5,0.00121,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W5-W7,0.001385,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W7-W9,0.001545,0.0,5,0.05,precision,200000
+Temporal CoExpression (spearman),W9-W12,0.00069,0.0,5,0.05,precision,200000
+Temporal GRNBoost2,GLOBAL,0.00037099999999999996,3.959166578965831e-05,5,0.05,precision,200000
+Temporal GRNBoost2,W0-W3,,,0,0.05,precision,200000
+Temporal GRNBoost2,W12-W16,,,0,0.05,precision,200000
+Temporal GRNBoost2,W3-W5,,,0,0.05,precision,200000
+Temporal GRNBoost2,W5-W7,,,0,0.05,precision,200000
+Temporal GRNBoost2,W7-W9,,,0,0.05,precision,200000
+Temporal GRNBoost2,W9-W12,,,0,0.05,precision,200000

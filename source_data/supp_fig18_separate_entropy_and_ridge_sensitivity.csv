@@ -1,0 +1,197 @@
+parameter_value,mean,sd,n,sensitivity_axis,metric,random_baseline,fixed_settings,dataset
+0.1,0.012333333333333333,0.000520416499866533,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.05841666666666667,0.0007637626158259698,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.07741666666666668,0.0021262251370288477,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.0775,0.0002500000000000002,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+0.1,0.018908905072185966,0.0007978788805926257,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.08956177334866483,0.001170966064892269,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.11869170818960006,0.0032598315630951954,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.11881947106170941,0.0003832886163281056,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,B-cell
+0.1,0.00735,0.0003929058411375429,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.017166666666666667,0.00017017148213885073,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.019683333333333334,0.0003394235309069393,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.019858333333333335,7.637626158259622e-05,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,B-cell
+0.1,0.1126868532004599,0.006023853447873384,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.2631915165452919,0.002608991677100045,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.3017759039223201,0.005203887020420699,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.30445892423661686,0.0011709660648922206,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,B-cell
+0.1,0.003931666666666667,0.0001200347172002057,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.005791666666666667,3.05505046330387e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.0061666666666666675,6.506407098647707e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.006156666666666667,3.403429642777024e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,B-cell
+0.1,0.30139261530599204,0.00920158813340023,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,B-cell
+1.0,0.4439759805800434,0.0023419321297845686,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,B-cell
+6.0,0.47272262680465055,0.004987663548215958,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,B-cell
+12.0,0.4719560495719944,0.002608991677100099,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,B-cell
+0.1,2.2696907057491487,0.02521576895415498,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,B-cell
+1.0,2.488532251641525,0.012620429174318352,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,B-cell
+6.0,2.4920490378290103,0.01662191968164734,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,B-cell
+12.0,2.49231044673633,0.01936984967962683,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,B-cell
+0.1,0.010666666666666666,0.0038756719847444954,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.00675,0.0,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.07625,0.0023848480035423662,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.0775,0.0002500000000000002,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.016353647629998667,0.0059420038094971355,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.0103487926408585,0.0,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.11690302798006895,0.0036563403657222803,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.11881947106170941,0.0003832886163281004,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.0073416666666666665,0.0008001301977386758,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.008916666666666668,0.00021842237370135327,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.019558333333333334,0.0005484827557301441,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.019858333333333335,7.637626158259555e-05,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.11255909032835054,0.012267231854943257,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.13670627315702055,0.003348752375643584,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.29985946084067966,0.008409087860945132,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.30445892423661686,0.001170966064892222,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.0035933333333333334,0.00012003471720020548,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.0043816666666666665,0.00010969655114602925,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.006116666666666666,8.082903768654782e-05,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.006156666666666667,3.403429642776987e-05,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.275456752267791,0.009201588133400199,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,0.33588859077552063,0.008409087860945077,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,0.4688897406413696,0.0061961700028016625,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,0.4719560495719944,0.0026089916771001045,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,2.219318095966303,0.3347769389209099,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,B-cell
+1.0,2.2277053053130422,0.07913009418201032,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,B-cell
+6.0,2.4868469681497136,0.0325274717647161,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,B-cell
+12.0,2.49231044673633,0.019369849679627214,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,B-cell
+0.1,0.0705,0.0006614378277661384,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.07883333333333332,0.0005773502691896273,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.0775,0.0002500000000000002,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.07541666666666667,0.0008779711460710625,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.071,0.0007499999999999989,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.05816666666666667,0.00014433756729740607,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.1,0.10808738980452276,0.00101408635916616,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.12086367701545926,0.0008851671432573878,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.11881947106170941,0.0003832886163281056,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.1156253992589753,0.0013460653830142447,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.10885396703717894,0.0011498658489842422,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.08917848473233674,0.00022129178581435093,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,B-cell
+0.1,0.016408333333333334,0.00012829003598617143,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.018991666666666667,7.6376261582598e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.019858333333333335,7.637626158259622e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.02035,0.00024109126902482583,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.020633333333333333,9.46484724300033e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.020116666666666668,1.4433756729742559e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.1,0.25156509518333964,0.0019668844152728655,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.2911715855372428,0.0011709660648922646,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.30445892423661686,0.0011709660648922206,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.31199693369106934,0.003696301556532415,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.31634087134278777,0.0014511072814105885,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.30841957327200714,0.00022129178581433692,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,B-cell
+0.1,0.0052833333333333335,3.1754264805429565e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.0058449999999999995,3.122498999199218e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.006156666666666667,3.403429642777024e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.006430000000000001,4.769696007084707e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.006846666666666667,5.00832640043885e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.007333333333333333,1.2583057392118035e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.1,0.4050083045866871,0.0024342096439577744,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.25,0.4480643924875431,0.002393636641777877,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.5,0.4719560495719944,0.002608991677100099,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+1.0,0.4929091605979303,0.0036563403657223154,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+2.0,0.5248498786252714,0.003839268992287425,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+6.0,0.562156637281206,0.0009645885314003993,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,B-cell
+0.1,2.2725948941347873,0.007177505985152604,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+0.25,2.423000642536793,0.010180188528290833,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+0.5,2.49231044673633,0.019369849679627214,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+1.0,2.546446617496459,0.004345789211545423,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+2.0,2.590166075468933,0.005995032729634104,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+6.0,2.6902335607916794,0.006040227849540894,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,B-cell
+0.1,0.0,0.0,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.00025,0.0,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0007500000000000001,0.0,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.001,0.0,3,epsilon0,Precision - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.0,0.0,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.00043103448275860003,0.0,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0012931034482758,0.0,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.0017241379310344001,0.0,3,epsilon0,Recall - top 0.1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.00037499999999999995,4.999999999999999e-05,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.000725,2.500000000000004e-05,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0009833333333333332,2.8867513459481354e-05,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.001075,4.999999999999986e-05,3,epsilon0,Precision - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.006465517241379267,0.0008620689655172498,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.012499999999999968,0.0004310344827586506,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0169540229885057,0.0004977157493014345,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.018534482758620633,0.0008620689655172509,3,epsilon0,Recall - top 1%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.0005899999999999999,2.2912878474779204e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.000885,2.179449471770336e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0010783333333333333,5.773502691896257e-06,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.0010833333333333335,1.0408329997330608e-05,3,epsilon0,Precision - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.0508620689655172,0.0019752481443775214,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,0.07629310344827583,0.0018788357515261212,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,0.0929597701149425,0.0004977157493014345,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,0.0933908045977011,0.0008972698273560968,3,epsilon0,Recall - top 5%,,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,1.4045780070203406,0.01177891677264782,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,Atherosclerosis
+1.0,1.382234232908196,0.01645892949059581,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,Atherosclerosis
+6.0,1.4021497046226188,0.04510047041972812,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,Atherosclerosis
+12.0,1.4242334220446837,0.008711075297694366,3,epsilon0,Mean per-TF AUPRC / random,1.0,epsilon1=12; gamma=0.5,Atherosclerosis
+0.1,0.0,0.0,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.0,0.0,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.001,0.0,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.001,0.0,3,epsilon1,Precision - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.0,0.0,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.0,0.0,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.0017241379310344001,0.0,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.0017241379310344001,0.0,3,epsilon1,Recall - top 0.1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.00024166666666666664,0.00024664414311581235,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.00035,0.00017500000000000003,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.0011333333333333334,2.886751345948116e-05,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.001075,4.9999999999999914e-05,3,epsilon1,Precision - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.004166666666666634,0.004252485226134698,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.006034482758620633,0.00301724137931035,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.019540229885057433,0.0004977157493013787,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.018534482758620633,0.00086206896551725,3,epsilon1,Recall - top 1%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.0005566666666666667,0.0004875534158770026,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.0005583333333333333,0.00012691860908997283,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.0011133333333333334,3.3291640592396935e-05,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.0010833333333333335,1.0408329997330683e-05,3,epsilon1,Precision - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.047988505747126396,0.04203046688594852,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,0.04813218390804593,0.010941259404308045,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,0.09597701149425282,0.002869969016585923,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,0.0933908045977011,0.0008972698273561052,3,epsilon1,Recall - top 5%,,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,1.3545451995888014,0.007787421318244533,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+1.0,1.2893833185134707,0.02112763207155459,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+6.0,1.4198021473824876,0.0017795800007369801,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+12.0,1.4242334220446837,0.008711075297694366,3,epsilon1,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1*gamma=6,Atherosclerosis
+0.1,0.00125,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.0007500000000000001,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.001,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.001,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.00025,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.00025,0.0,3,effective_ridge,Precision - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,0.0021551724137931,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.0012931034482758,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.0017241379310344001,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.0017241379310344001,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.00043103448275860003,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.00043103448275860003,0.0,3,effective_ridge,Recall - top 0.1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,0.0013416666666666666,1.4433756729740604e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.0012416666666666667,2.8867513459481333e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.001075,4.999999999999986e-05,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.0008249999999999999,0.0,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.00065,0.0,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.00055,0.0,3,effective_ridge,Precision - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,0.023132183908045934,0.0002488578746507483,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.02140804597701147,0.0004977157493013769,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.018534482758620633,0.0008620689655172492,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.0142241379310344,0.0,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.0112068965517241,0.0,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.0094827586206896,0.0,3,effective_ridge,Recall - top 1%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,0.0010166666666666666,2.0207259421636816e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.001065,8.660254037844409e-06,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.0010833333333333335,1.0408329997330766e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.001085,5.000000000000013e-06,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.0009916666666666667,1.0408329997330683e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.0008466666666666666,1.0408329997330647e-05,3,effective_ridge,Precision - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,0.0876436781609195,0.0017420051225548764,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,0.09181034482758614,0.0007465736239521178,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,0.0933908045977011,0.0008972698273561015,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,0.09353448275862068,0.0004310344827586493,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,0.08548850574712641,0.0008972698273561013,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,0.0729885057471264,0.0008972698273561052,3,effective_ridge,Recall - top 5%,,epsilon0=12; epsilon1=12,Atherosclerosis
+0.1,1.3752915602552,0.0016258208385630181,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis
+0.25,1.4000089132804663,0.0038932294165465917,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis
+0.5,1.4242334220446837,0.008711075297694305,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis
+1.0,1.4305522458669764,0.000701688842968199,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis
+2.0,1.4338360972237911,0.0016015555868346652,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis
+6.0,1.436409083434927,0.0010402117810922934,3,effective_ridge,Mean per-TF AUPRC / random,1.0,epsilon0=12; epsilon1=12,Atherosclerosis

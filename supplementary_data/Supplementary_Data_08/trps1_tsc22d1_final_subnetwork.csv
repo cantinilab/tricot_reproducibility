@@ -1,0 +1,20 @@
+category,support level,rank within support level,gene,TRPS1 prediction,TRPS1 knockdown evidence,TRPS1 KD log2FC,TSC22D1 prediction,TSC22D1 knockdown evidence,TSC22D1 KD log2FC
+Actin and cytoskeletal organization,Both TFs validated,4,CSRP1,Repression,Repression,0.1608919949726865,Activation,Activation,-0.1504134293957642
+Actin and cytoskeletal organization,Both TFs validated,6,TPM2,Repression,Repression,0.1498004222999765,Activation,Activation,-0.1305416216026836
+Actin and cytoskeletal organization,One validated; other TRICOT only,5,TAGLN,Repression,Repression,0.1316082946074988,Activation,None,0.0946164022952441
+Actin and cytoskeletal organization,One validated; other TRICOT only,7,FLNA,Repression,Repression,0.1691253227141642,Activation,None,0.0757209666422204
+Collagen assembly and remodeling,Both TFs validated,5,COL5A2,Activation,Activation,-0.2815739272377727,Repression,Repression,0.131687309244552
+Collagen assembly and remodeling,One validated; other KD only,17,LOX,None,Repression,0.4488373956060268,Repression,Repression,0.1494438021165719
+Collagen assembly and remodeling,One validated; other TRICOT only,4,SERPINH1,Activation,Activation,-0.1047438453008421,Repression,None,-0.0997346629376844
+Collagen assembly and remodeling,One validated; other TRICOT only,6,COL1A1,Activation,Activation,-0.2805504189971797,Repression,None,-0.0824045106480415
+Collagen assembly and remodeling,One validated; other TRICOT only,13,COL8A1,Activation,Activation,-0.2337942363740049,Repression,None,0.0387715794767464
+Collagen assembly and remodeling,One validated; other TRICOT only,15,LUM,Activation,Activation,-0.7430635082799116,Repression,None,-0.0298474283701268
+Collagen assembly and remodeling,One validated; other TRICOT only,23,COL1A2,Activation,Activation,-0.1014204073281611,Repression,None,-0.0045459283158189
+ECM remodeling and cell-matrix interactions,Both TFs validated,2,SULF1,Repression,Repression,0.4514234690704681,Repression,Repression,0.267886454323327
+ECM remodeling and cell-matrix interactions,One validated; other KD only,8,CDH11,None,Activation,-0.2853449001834677,Repression,Repression,0.2941240462112495
+ECM remodeling and cell-matrix interactions,One validated; other TRICOT only,20,TNC,Repression,None,0.0128500739193469,Repression,Repression,0.1640806935181899
+ECM remodeling and cell-matrix interactions,One TF validated only,16,TGFBI,Repression,Repression,0.3264101713168515,None,None,-0.0434784975569405
+ECM remodeling and cell-matrix interactions,One TF validated only,23,PRRX1,None,None,0.0137054599339685,Repression,Repression,0.3067252403225086
+Elastic-fiber assembly and organization,Both TFs validated,1,FBLN5,Repression,Repression,0.4926370304308685,Repression,Repression,0.4370612791499719
+Elastic-fiber assembly and organization,One validated; other KD only,4,FBN1,None,Repression,0.3646198237948816,Repression,Repression,0.4542343518824551
+Elastic-fiber assembly and organization,One validated; other TRICOT only,22,MFAP4,Repression,Repression,0.642304877628298,Activation,None,0.0048764592133666

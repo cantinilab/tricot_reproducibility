@@ -1,0 +1,19 @@
+summary,method,mean,std,count
+Best inferred matrix,Temporal CoExpression (pearson),3.9778361632623316,0.22720408121965002,10
+Best inferred matrix,Temporal CoExpression (spearman),3.8729743725222647,0.1529811946555708,10
+Best inferred matrix,OTVelo_Correlation,3.4093309247936765,0.6419536675839349,10
+Best inferred matrix,OTVelo_Granger,3.1075358610865007,0.6078115417371396,10
+Best inferred matrix,TRICOT,4.751915221800542,0.25198612111730434,10
+Global network,Temporal CoExpression (pearson),3.1211560476061235,0.07315238584228971,10
+Global network,Temporal CoExpression (spearman),3.4263383596819166,0.09459316683086008,10
+Global network,CoExpression (pearson),2.887491588099584,0.03288984487064451,10
+Global network,CoExpression (spearman),3.5892505232063505,0.22721288923440658,10
+Global network,Harissa (log1p),3.2542906161805734,0.4285699744966508,10
+Global network,OTVelo_Correlation,3.0778050786858775,0.27137247208357973,10
+Global network,OTVelo_Granger,3.2771486033819412,0.6094269901813655,10
+Global network,TRICOT,3.9411532479292433,0.1626046670983407,10
+Mean over inferred matrices,Temporal CoExpression (pearson),3.348647063673514,0.0981084258568594,10
+Mean over inferred matrices,Temporal CoExpression (spearman),3.2975438923808005,0.1283846411861489,10
+Mean over inferred matrices,OTVelo_Correlation,2.3090214635852897,0.27841529240743057,10
+Mean over inferred matrices,OTVelo_Granger,1.51507982767245,0.10256028178487381,10
+Mean over inferred matrices,TRICOT,3.7116137958806092,0.1321271196246021,10

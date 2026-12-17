@@ -1,0 +1,276 @@
+TF,Cluster,Phase,Representative,Peak transition,W0→W3 activated,W0→W3 repressed,W3→W5 activated,W3→W5 repressed,W5→W7 activated,W5→W7 repressed,W7→W9 activated,W7→W9 repressed,W9→W12 activated,W9→W12 repressed,W12→W16 activated,W12→W16 repressed
+Meis2,2,,False,W0→W3,114,188,35,5,0,0,1,1,23,23,30,1
+Dnajc1,2,,False,W0→W3,116,160,20,90,3,16,71,47,3,6,35,10
+Mecom,2,,False,W0→W3,105,112,19,77,32,102,103,56,36,16,102,34
+Arid5b,2,,False,W0→W3,92,119,8,3,6,29,13,10,8,11,16,64
+Gata4,2,,False,W0→W3,68,71,3,5,2,0,1,0,2,1,7,2
+Zfp568,2,,False,W0→W3,28,90,0,0,40,9,13,21,5,12,11,23
+Aff1,2,,False,W0→W3,9,108,59,10,0,0,10,3,2,0,68,8
+Osr1,2,,False,W0→W3,9,74,1,4,19,20,20,33,4,11,4,39
+Aff2,2,,False,W0→W3,32,48,7,1,27,87,60,33,10,1,63,42
+Meis1,2,,False,W0→W3,7,57,10,5,0,0,5,0,1,0,4,0
+Peg3,5,Wound-stress priming,True,W0→W3,78,4,11,65,0,2,7,9,11,19,6,2
+Zfp654,5,Wound-stress priming,False,W0→W3,57,3,5,7,0,5,24,25,0,0,2,0
+Erf,5,Wound-stress priming,True,W0→W3,57,2,0,1,15,5,5,3,5,8,12,3
+Tshz3,5,Wound-stress priming,False,W0→W3,31,21,4,13,11,5,0,0,7,20,1,0
+Mafb,5,Wound-stress priming,False,W0→W3,47,1,62,10,4,1,40,37,45,42,25,5
+Zhx3,5,Wound-stress priming,False,W0→W3,34,13,3,1,0,7,15,15,31,23,18,1
+Arid5a,5,Wound-stress priming,False,W0→W3,42,4,11,34,8,4,1,1,2,8,0,3
+Crebrf,5,Wound-stress priming,False,W0→W3,34,11,21,0,3,0,11,11,21,14,31,11
+Smad1,5,Wound-stress priming,False,W0→W3,39,4,6,13,0,0,1,3,3,5,3,2
+Bach2,5,Wound-stress priming,False,W0→W3,36,0,38,7,1,0,14,15,20,14,5,0
+Pknox1,5,Wound-stress priming,False,W0→W3,34,0,8,54,2,0,0,0,0,0,0,0
+Egr2,5,Wound-stress priming,False,W0→W3,23,0,7,0,4,1,0,0,0,0,10,1
+Aff3,5,Wound-stress priming,False,W0→W3,13,4,2,3,0,0,7,5,4,3,1,0
+Glis1,5,Wound-stress priming,False,W0→W3,14,2,8,4,0,1,0,4,0,0,9,0
+Plagl1,5,Wound-stress priming,False,W0→W3,12,0,6,16,3,0,0,0,0,0,6,2
+Smad7,4,Inflammatory SMC switch,True,W3→W5,110,40,344,95,11,25,136,77,16,7,43,2
+Ncoa1,4,Inflammatory SMC switch,False,W3→W5,0,1,301,54,1,0,40,37,5,6,3,0
+Gata6,4,Inflammatory SMC switch,False,W3→W5,81,7,234,56,148,48,19,18,42,44,9,0
+Epas1,4,Inflammatory SMC switch,False,W3→W5,8,10,221,52,25,6,9,9,17,4,23,2
+Sox4,4,Inflammatory SMC switch,False,W3→W5,108,10,192,44,194,50,11,11,13,6,17,3
+Nfe2l3,4,Inflammatory SMC switch,False,W3→W5,42,6,179,35,4,2,10,5,0,0,0,0
+Nr4a3,4,Inflammatory SMC switch,False,W3→W5,2,2,186,28,36,15,31,27,2,0,9,2
+Zbtb11,4,Inflammatory SMC switch,False,W3→W5,108,21,180,30,51,13,0,0,24,18,11,1
+Nfil3,4,Inflammatory SMC switch,False,W3→W5,144,88,169,33,4,25,1,3,29,41,1,4
+Foxp1,4,Inflammatory SMC switch,False,W3→W5,100,90,164,36,122,33,2,0,14,3,55,3
+Zbtb2,4,Inflammatory SMC switch,False,W3→W5,56,8,161,29,62,18,2,0,6,6,8,3
+Nfe2l2,4,Inflammatory SMC switch,False,W3→W5,5,3,149,28,147,50,10,4,29,30,15,0
+Tcf7l1,4,Inflammatory SMC switch,False,W3→W5,7,59,145,30,2,0,0,0,7,6,9,2
+Klf10,4,Inflammatory SMC switch,False,W3→W5,85,24,140,28,53,26,35,29,0,0,64,29
+Zeb2,4,Inflammatory SMC switch,True,W3→W5,46,60,141,22,6,13,33,20,84,34,149,61
+Mxi1,4,Inflammatory SMC switch,False,W3→W5,0,0,135,23,13,1,14,15,1,2,0,0
+Id4,4,Inflammatory SMC switch,False,W3→W5,0,7,118,28,0,1,50,64,34,31,6,12
+Smad6,4,Inflammatory SMC switch,False,W3→W5,8,6,125,19,16,5,60,50,7,5,10,4
+Crem,4,Inflammatory SMC switch,False,W3→W5,1,32,124,18,0,13,3,3,0,0,6,4
+Etv1,4,Inflammatory SMC switch,False,W3→W5,5,0,106,18,0,0,10,8,2,4,0,0
+Rcor1,4,Inflammatory SMC switch,False,W3→W5,64,18,102,15,13,3,20,15,1,0,18,14
+Yy1,4,Inflammatory SMC switch,False,W3→W5,0,0,100,14,3,0,32,28,2,1,0,0
+Gtf2i,4,Inflammatory SMC switch,False,W3→W5,1,30,100,12,0,0,5,4,0,0,15,8
+Mef2a,4,Inflammatory SMC switch,False,W3→W5,0,18,95,15,13,6,2,0,1,0,85,12
+Mxd1,4,Inflammatory SMC switch,False,W3→W5,21,6,85,14,48,11,3,5,7,2,10,16
+Cbfb,4,Inflammatory SMC switch,False,W3→W5,0,0,87,9,8,2,4,0,1,0,25,1
+Smarcc2,4,Inflammatory SMC switch,False,W3→W5,1,4,70,8,0,0,0,0,11,5,1,0
+Lcor,4,Inflammatory SMC switch,False,W3→W5,4,0,68,9,1,0,1,2,0,0,9,8
+Srf,4,Inflammatory SMC switch,False,W3→W5,1,0,69,8,0,0,0,0,20,9,2,6
+Ybx3,4,Inflammatory SMC switch,False,W3→W5,3,8,64,10,0,0,0,0,0,0,2,0
+Zbtb10,4,Inflammatory SMC switch,False,W3→W5,0,1,63,8,4,0,0,0,25,19,19,4
+Prdm10,4,Inflammatory SMC switch,False,W3→W5,0,1,58,8,0,4,0,0,2,0,9,15
+Baz2b,4,Inflammatory SMC switch,False,W3→W5,60,0,58,7,4,54,11,13,5,1,27,1
+Fosl1,4,Inflammatory SMC switch,False,W3→W5,14,9,57,8,4,0,8,6,20,9,5,1
+Mybl1,4,Inflammatory SMC switch,False,W3→W5,0,0,57,8,0,0,19,20,3,7,1,0
+Rfx3,4,Inflammatory SMC switch,False,W3→W5,1,5,56,9,0,0,4,2,5,4,32,5
+Etv5,4,Inflammatory SMC switch,False,W3→W5,0,0,47,7,0,0,7,6,0,0,29,34
+Gli3,4,Inflammatory SMC switch,False,W3→W5,0,0,48,6,0,1,17,6,6,2,37,4
+Pou3f1,4,Inflammatory SMC switch,False,W3→W5,71,5,45,4,32,9,2,4,0,0,0,0
+Smad3,4,Inflammatory SMC switch,True,W3→W5,30,26,43,5,5,0,1,2,0,0,70,34
+Pgr,4,Inflammatory SMC switch,False,W3→W5,0,0,35,8,0,0,0,0,1,2,3,5
+Nr2f1,4,Inflammatory SMC switch,False,W3→W5,0,0,35,6,0,0,0,0,2,2,5,2
+Zfp503,4,Inflammatory SMC switch,False,W3→W5,4,0,36,5,5,0,0,0,0,0,1,0
+Purb,4,Inflammatory SMC switch,False,W3→W5,0,2,35,4,6,32,2,5,1,1,1,3
+Rfx7,4,Inflammatory SMC switch,False,W3→W5,42,8,32,4,10,4,1,0,2,0,4,0
+Dach1,4,Inflammatory SMC switch,False,W3→W5,0,0,29,6,0,0,13,12,5,14,4,2
+Zfp438,4,Inflammatory SMC switch,False,W3→W5,1,0,28,6,0,2,0,0,0,0,12,21
+Elk3,4,Inflammatory SMC switch,False,W3→W5,0,3,28,5,0,0,3,1,4,2,36,7
+Rel,4,Inflammatory SMC switch,False,W3→W5,0,0,28,4,0,0,2,0,2,0,22,1
+Irx3,4,Inflammatory SMC switch,False,W3→W5,0,0,21,5,0,0,5,1,0,0,5,2
+Zfp169,4,Inflammatory SMC switch,False,W3→W5,0,0,10,5,0,0,0,0,1,0,0,0
+Tbx2,4,Inflammatory SMC switch,False,W3→W5,0,0,6,5,0,0,0,0,0,2,0,0
+Hey1,4,Inflammatory SMC switch,False,W3→W5,7,0,7,3,0,0,0,0,0,0,0,0
+Zfpm2,3,Pre-switch SMC remodeling,True,W3→W5,84,120,53,192,7,4,8,5,15,5,86,12
+Rlf,3,Pre-switch SMC remodeling,False,W3→W5,43,4,29,187,0,0,2,0,2,0,30,26
+Prdm16,3,Pre-switch SMC remodeling,True,W3→W5,36,65,36,152,0,2,2,12,14,30,5,49
+Sp4,3,Pre-switch SMC remodeling,False,W3→W5,29,2,19,127,0,0,1,0,28,17,2,0
+Gli2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,14,100,0,5,5,5,0,0,1,0
+Atf5,3,Pre-switch SMC remodeling,False,W3→W5,43,40,24,89,0,11,25,21,64,72,42,28
+Fli1,3,Pre-switch SMC remodeling,False,W3→W5,0,0,10,92,0,0,2,0,0,0,7,0
+Zscan26,3,Pre-switch SMC remodeling,False,W3→W5,1,1,10,91,0,0,0,4,9,8,10,5
+Foxo1,3,Pre-switch SMC remodeling,False,W3→W5,6,1,13,85,4,2,6,6,1,0,52,6
+Nr3c2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,11,81,0,0,0,2,0,0,8,3
+Pbx1,3,Pre-switch SMC remodeling,False,W3→W5,11,25,17,67,3,0,0,1,32,36,17,5
+Stat5b,3,Pre-switch SMC remodeling,False,W3→W5,2,7,12,71,1,10,39,33,0,0,14,8
+Hmg20a,3,Pre-switch SMC remodeling,False,W3→W5,1,1,9,69,31,5,1,0,2,1,13,2
+Ets1,3,Pre-switch SMC remodeling,False,W3→W5,7,4,12,62,0,0,4,4,2,0,45,3
+Esr1,3,Pre-switch SMC remodeling,False,W3→W5,5,3,9,63,1,5,3,4,12,22,7,8
+Stat6,3,Pre-switch SMC remodeling,False,W3→W5,0,0,9,61,0,1,0,0,0,0,5,0
+Pou2f1,3,Pre-switch SMC remodeling,False,W3→W5,0,0,7,60,0,0,0,0,6,3,1,0
+Prrx1,3,Pre-switch SMC remodeling,False,W3→W5,17,57,8,55,3,0,7,5,5,3,57,18
+Rest,3,Pre-switch SMC remodeling,False,W3→W5,0,0,6,57,1,5,28,26,19,22,18,12
+Twist2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,7,51,0,3,0,0,6,12,6,11
+Tox2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,7,42,4,0,0,0,5,9,2,2
+Zkscan1,3,Pre-switch SMC remodeling,False,W3→W5,0,0,6,42,1,5,2,0,2,6,0,0
+Foxn2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,6,41,0,0,0,0,8,10,2,0
+Ikzf4,3,Pre-switch SMC remodeling,False,W3→W5,2,0,6,38,0,0,0,3,10,3,2,2
+Carhsp1,3,Pre-switch SMC remodeling,False,W3→W5,0,33,6,34,1,0,0,0,25,12,6,8
+Ppard,3,Pre-switch SMC remodeling,False,W3→W5,0,5,6,32,0,9,6,8,0,0,4,0
+Rfx2,3,Pre-switch SMC remodeling,False,W3→W5,1,3,6,16,0,0,0,0,0,0,6,8
+Nr2c1,3,Pre-switch SMC remodeling,False,W3→W5,0,5,5,15,0,0,4,6,0,0,2,4
+Blzf1,3,Pre-switch SMC remodeling,False,W3→W5,0,0,5,12,0,2,1,4,0,2,0,0
+Srebf1,3,Pre-switch SMC remodeling,False,W3→W5,4,5,5,12,1,0,2,0,1,1,0,0
+Gabpb2,3,Pre-switch SMC remodeling,False,W3→W5,3,9,4,11,7,0,0,0,2,0,1,0
+Setdb2,3,Pre-switch SMC remodeling,False,W3→W5,0,0,5,9,0,0,0,0,9,5,0,0
+Klf5,3,Pre-switch SMC remodeling,False,W3→W5,0,0,4,6,3,0,1,0,0,0,0,0
+Myc,3,Pre-switch SMC remodeling,False,W3→W5,1,0,5,5,3,0,0,0,0,0,2,0
+Fos,1,AP-1 stress switch,True,W5→W7,984,692,1051,617,1201,936,467,484,43,38,15,0
+Egr1,1,AP-1 stress switch,False,W5→W7,928,671,973,569,1128,826,165,226,35,29,196,42
+Junb,1,AP-1 stress switch,False,W5→W7,849,607,778,494,1083,736,88,71,19,7,114,17
+Atf3,1,AP-1 stress switch,True,W5→W7,879,708,758,495,1029,748,325,359,28,39,10,55
+Fosb,1,AP-1 stress switch,False,W5→W7,681,474,735,399,936,674,80,68,0,0,135,24
+Klf2,1,AP-1 stress switch,False,W5→W7,595,443,233,218,814,556,112,162,6,2,129,51
+Stat3,1,AP-1 stress switch,False,W5→W7,649,434,349,219,785,455,16,22,0,0,65,3
+Jun,1,AP-1 stress switch,True,W5→W7,498,324,286,239,615,575,93,95,1,1,8,4
+Nr4a1,1,AP-1 stress switch,False,W5→W7,629,447,365,221,609,452,124,157,0,0,31,5
+Klf4,1,AP-1 stress switch,True,W5→W7,611,415,493,286,603,454,116,76,9,3,189,40
+Klf6,1,AP-1 stress switch,False,W5→W7,221,174,389,145,659,385,44,32,17,29,1,24
+Irf1,1,AP-1 stress switch,False,W5→W7,271,183,168,96,629,395,94,124,6,3,12,0
+Hes1,1,AP-1 stress switch,False,W5→W7,490,279,598,264,634,347,57,27,1,1,126,78
+Id3,1,AP-1 stress switch,False,W5→W7,562,317,601,246,598,285,8,10,6,2,1,24
+Ddit3,1,AP-1 stress switch,False,W5→W7,359,234,88,54,495,268,1,2,1,4,28,38
+Dbp,1,AP-1 stress switch,False,W5→W7,18,74,0,1,418,306,5,3,0,0,0,0
+Nfat5,1,AP-1 stress switch,False,W5→W7,438,249,430,184,487,198,7,9,8,14,58,5
+Nr1d1,1,AP-1 stress switch,False,W5→W7,68,7,105,19,476,206,32,31,45,37,32,36
+Bcl6,1,AP-1 stress switch,False,W5→W7,106,50,227,53,486,191,4,4,6,6,8,2
+Id1,1,AP-1 stress switch,False,W5→W7,267,173,219,112,426,236,87,134,6,19,1,4
+Elf1,1,AP-1 stress switch,False,W5→W7,380,233,305,133,413,199,11,9,13,8,26,0
+Zfp36l1,1,AP-1 stress switch,False,W5→W7,301,140,239,85,334,220,116,75,36,25,25,6
+Cebpb,1,AP-1 stress switch,False,W5→W7,199,174,94,23,341,207,30,14,36,24,50,11
+Creb5,1,AP-1 stress switch,False,W5→W7,42,94,128,31,362,181,55,78,1,1,8,0
+Nr4a2,1,AP-1 stress switch,False,W5→W7,221,75,224,88,346,169,22,15,45,51,45,4
+Tsc22d2,1,AP-1 stress switch,False,W5→W7,22,10,16,15,318,144,22,16,1,2,68,12
+Jund,1,AP-1 stress switch,False,W5→W7,119,65,84,23,183,258,51,64,68,66,3,41
+Csrnp1,1,AP-1 stress switch,False,W5→W7,328,215,101,34,239,133,20,35,25,29,5,0
+Zbtb16,1,AP-1 stress switch,False,W5→W7,142,227,11,25,247,98,5,10,89,107,34,38
+Zfp36l2,1,AP-1 stress switch,False,W5→W7,20,26,77,18,210,128,19,10,4,1,40,4
+Hivep2,1,AP-1 stress switch,False,W5→W7,26,24,94,44,161,94,26,14,27,28,116,17
+Foxo3,1,AP-1 stress switch,False,W5→W7,81,11,7,10,162,73,2,0,0,3,50,2
+Nfia,1,AP-1 stress switch,False,W5→W7,64,85,72,12,164,54,36,17,5,0,51,4
+Npas2,1,AP-1 stress switch,False,W5→W7,0,0,11,75,52,161,0,0,8,6,1,0
+Elf2,1,AP-1 stress switch,False,W5→W7,132,75,48,27,88,47,8,14,2,3,31,4
+Arntl,1,AP-1 stress switch,False,W5→W7,10,0,2,2,25,100,0,1,0,0,8,2
+Zeb1,1,AP-1 stress switch,False,W5→W7,10,5,0,2,23,90,32,25,1,0,25,1
+Tcf7l2,1,AP-1 stress switch,False,W5→W7,1,36,10,6,78,21,2,0,1,0,32,3
+Ebf1,1,AP-1 stress switch,False,W5→W7,1,0,13,4,77,16,3,1,16,7,8,1
+Arnt,1,AP-1 stress switch,False,W5→W7,0,23,0,7,18,4,0,0,1,1,4,0
+Id2,6,ECM remodeling (FMC),False,W7→W9,128,65,92,21,185,57,156,242,5,27,24,61
+Tsc22d1,6,ECM remodeling (FMC),True,W7→W9,62,121,2,9,113,41,133,177,83,109,108,136
+Ybx1,6,ECM remodeling (FMC),True,W7→W9,1,1,5,2,9,21,92,131,73,74,9,61
+Maf,6,ECM remodeling (FMC),False,W7→W9,11,18,55,6,68,13,116,78,5,2,8,1
+Tead1,6,ECM remodeling (FMC),True,W7→W9,3,53,0,0,2,5,109,77,6,7,95,58
+Rora,6,ECM remodeling (FMC),False,W7→W9,4,0,118,23,9,2,111,67,2,0,58,6
+Cpeb1,6,ECM remodeling (FMC),False,W7→W9,0,0,5,17,0,0,100,74,17,7,32,7
+Nfkb2,6,ECM remodeling (FMC),False,W7→W9,0,0,3,5,6,10,96,76,1,3,31,15
+Klf3,6,ECM remodeling (FMC),False,W7→W9,1,1,1,0,3,0,87,63,9,19,6,1
+Hif1a,6,ECM remodeling (FMC),False,W7→W9,0,2,59,13,11,45,81,52,27,10,66,10
+L3mbtl3,6,ECM remodeling (FMC),False,W7→W9,0,0,3,2,0,0,58,51,2,0,2,0
+Prdm6,6,ECM remodeling (FMC),False,W7→W9,9,6,56,7,8,7,45,52,2,3,3,3
+Foxs1,6,ECM remodeling (FMC),False,W7→W9,0,0,6,17,5,38,49,47,0,0,5,1
+Zfp608,6,ECM remodeling (FMC),False,W7→W9,9,31,0,0,0,0,52,43,44,40,15,4
+Klf7,6,ECM remodeling (FMC),False,W7→W9,3,28,0,0,3,20,46,48,4,8,28,28
+Fosl2,6,ECM remodeling (FMC),False,W7→W9,0,15,42,9,0,10,46,45,2,0,23,8
+Maff,6,ECM remodeling (FMC),False,W7→W9,16,14,8,4,5,8,43,44,45,35,5,6
+Msx1,6,ECM remodeling (FMC),False,W7→W9,0,0,49,7,0,0,44,43,0,0,13,20
+Snai1,6,ECM remodeling (FMC),False,W7→W9,0,0,0,0,0,0,43,41,3,2,6,1
+Mitf,6,ECM remodeling (FMC),False,W7→W9,4,48,1,5,0,0,43,38,29,20,7,1
+Atf2,6,ECM remodeling (FMC),False,W7→W9,2,1,6,18,8,4,36,41,13,23,6,0
+Zhx2,6,ECM remodeling (FMC),False,W7→W9,1,17,5,12,0,0,31,32,25,30,10,2
+Heyl,6,ECM remodeling (FMC),False,W7→W9,22,51,0,0,0,10,25,35,22,25,4,27
+Foxp2,6,ECM remodeling (FMC),False,W7→W9,5,11,17,7,32,8,32,26,0,0,8,0
+Hoxb4,6,ECM remodeling (FMC),False,W7→W9,0,0,0,0,0,0,28,28,33,26,0,0
+Mlxip,6,ECM remodeling (FMC),False,W7→W9,1,14,5,9,30,10,29,24,8,5,3,0
+Pbx3,6,ECM remodeling (FMC),False,W7→W9,4,0,6,24,3,0,26,19,8,2,24,1
+Lcorl,6,ECM remodeling (FMC),False,W7→W9,0,0,2,2,18,3,17,21,0,0,7,0
+Pknox2,6,ECM remodeling (FMC),False,W7→W9,1,0,0,0,15,3,20,17,3,0,5,1
+Klf8,6,ECM remodeling (FMC),False,W7→W9,0,0,0,0,3,0,17,18,16,10,6,11
+E2f3,6,ECM remodeling (FMC),False,W7→W9,0,0,0,0,0,0,15,15,2,0,22,19
+Pias2,6,ECM remodeling (FMC),False,W7→W9,0,0,15,5,0,1,12,16,9,2,16,0
+Twist1,6,ECM remodeling (FMC),False,W7→W9,1,3,0,2,0,0,15,12,2,0,12,0
+Atf6,6,ECM remodeling (FMC),False,W7→W9,9,3,1,0,14,3,15,11,11,3,8,0
+Hlf,6,ECM remodeling (FMC),False,W7→W9,0,0,1,2,0,0,5,6,1,3,7,6
+Thrb,8,FMC cap remodeling,False,W9→W12,34,129,1,0,1,5,5,0,117,166,69,18
+Nr2f2,8,FMC cap remodeling,True,W9→W12,14,1,89,12,3,1,36,26,99,68,46,40
+Etv6,8,FMC cap remodeling,True,W9→W12,65,74,0,2,5,40,2,0,65,78,47,16
+Klf12,8,FMC cap remodeling,False,W9→W12,2,3,5,17,3,0,0,0,65,72,34,1
+Rbpj,8,FMC cap remodeling,False,W9→W12,2,2,33,6,6,20,6,0,67,66,17,3
+Tcf12,8,FMC cap remodeling,False,W9→W12,44,124,7,6,1,0,1,0,60,69,59,4
+Jarid2,8,FMC cap remodeling,False,W9→W12,0,0,0,0,46,6,0,0,61,64,3,0
+Irf9,8,FMC cap remodeling,False,W9→W12,0,0,5,4,0,0,3,0,55,55,0,0
+Jazf1,8,FMC cap remodeling,False,W9→W12,0,0,32,7,0,0,0,0,55,54,1,0
+Rarb,8,FMC cap remodeling,False,W9→W12,0,6,3,5,0,10,5,7,51,51,2,0
+Tox,8,FMC cap remodeling,False,W9→W12,0,0,3,2,0,0,7,7,50,47,24,4
+Relb,8,FMC cap remodeling,False,W9→W12,19,2,3,7,4,0,4,1,49,47,2,0
+Meox1,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,0,0,41,52,5,8
+Tshz2,8,FMC cap remodeling,False,W9→W12,10,8,2,3,0,0,4,4,48,43,0,0
+Foxj3,8,FMC cap remodeling,False,W9→W12,0,0,0,3,0,0,3,0,48,42,10,7
+Tcf21,8,FMC cap remodeling,True,W9→W12,1,2,7,27,0,1,12,2,42,47,2,0
+Sp3,8,FMC cap remodeling,False,W9→W12,2,20,13,5,0,0,2,1,44,42,12,2
+Plscr1,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,2,0,40,44,16,9
+Ikzf2,8,FMC cap remodeling,False,W9→W12,6,0,6,20,12,3,1,0,44,35,2,0
+Sp100,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,2,0,37,41,2,0
+Sp110,8,FMC cap remodeling,False,W9→W12,0,1,5,7,2,0,0,0,39,34,2,2
+Prrx2,8,FMC cap remodeling,False,W9→W12,4,6,0,3,0,0,3,0,33,35,1,0
+Six5,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,1,0,2,38,30,0,0
+Stat1,8,FMC cap remodeling,False,W9→W12,5,0,0,0,0,0,3,0,32,36,8,7
+Esrrg,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,5,1,34,31,0,0
+Snai2,8,FMC cap remodeling,False,W9→W12,0,0,2,1,0,0,7,3,29,34,5,1
+Irf7,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,7,6,31,25,2,0
+Mbd1,8,FMC cap remodeling,False,W9→W12,0,0,22,5,0,0,2,2,24,31,3,0
+Tbx15,8,FMC cap remodeling,False,W9→W12,0,0,3,5,1,0,0,0,23,27,6,3
+Pms1,8,FMC cap remodeling,False,W9→W12,0,0,1,2,0,0,0,2,22,27,0,0
+Nr2f6,8,FMC cap remodeling,False,W9→W12,0,0,5,2,23,4,0,2,23,17,0,3
+Phtf1,8,FMC cap remodeling,False,W9→W12,4,1,20,5,0,0,2,0,14,21,13,4
+Smad2,8,FMC cap remodeling,False,W9→W12,1,5,7,3,0,0,0,0,23,12,3,0
+Pbx2,8,FMC cap remodeling,False,W9→W12,0,0,2,1,0,0,6,5,23,11,0,0
+Tbx20,8,FMC cap remodeling,False,W9→W12,16,25,21,0,7,2,0,0,23,11,7,1
+Arntl2,8,FMC cap remodeling,False,W9→W12,23,0,14,2,15,4,2,0,21,12,16,9
+Mlx,8,FMC cap remodeling,False,W9→W12,0,1,0,0,0,3,1,2,12,21,2,4
+Glis2,8,FMC cap remodeling,False,W9→W12,2,1,13,3,4,1,0,0,22,9,16,3
+Tub,8,FMC cap remodeling,False,W9→W12,2,0,1,0,0,0,0,0,8,14,2,8
+Ar,8,FMC cap remodeling,False,W9→W12,0,0,0,0,6,0,5,2,4,11,3,1
+Sp140,8,FMC cap remodeling,False,W9→W12,0,1,0,0,2,0,3,1,7,7,0,0
+Hmgb3,8,FMC cap remodeling,False,W9→W12,0,5,0,0,0,0,0,0,8,5,0,0
+Stat2,8,FMC cap remodeling,False,W9→W12,7,2,6,2,2,0,2,0,10,3,6,7
+Zkscan5,8,FMC cap remodeling,False,W9→W12,4,0,3,2,0,0,0,0,7,5,3,2
+Isl1,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,0,0,8,3,0,0
+Dlx5,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,0,0,6,4,0,0
+Pparg,8,FMC cap remodeling,False,W9→W12,0,0,0,0,0,0,0,0,3,7,0,0
+Trps1,7,Osteochondrogenic remodeling (CMC),True,W12→W16,49,102,121,26,59,9,58,34,147,104,475,165
+Sox9,7,Osteochondrogenic remodeling (CMC),True,W12→W16,5,15,26,5,27,6,50,35,39,42,318,125
+Runx1,7,Osteochondrogenic remodeling (CMC),True,W12→W16,34,1,3,3,41,9,46,28,184,123,261,69
+Bhlhe40,7,Osteochondrogenic remodeling (CMC),False,W12→W16,34,5,5,5,11,3,190,112,21,7,224,77
+Sox5,7,Osteochondrogenic remodeling (CMC),False,W12→W16,44,16,2,4,0,0,35,18,83,72,169,27
+Scx,7,Osteochondrogenic remodeling (CMC),False,W12→W16,1,5,16,8,0,1,12,7,44,31,83,103
+Sox6,7,Osteochondrogenic remodeling (CMC),False,W12→W16,4,9,2,0,0,14,72,55,26,14,138,43
+Tcf4,7,Osteochondrogenic remodeling (CMC),False,W12→W16,21,40,0,2,22,7,90,56,47,25,142,28
+Setbp1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,6,50,7,5,2,1,114,69,161,106,134,30
+Hivep3,7,Osteochondrogenic remodeling (CMC),False,W12→W16,1,5,2,0,4,0,4,0,75,72,95,41
+Nfatc1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,27,0,1,0,3,0,32,28,0,0,109,21
+Nfkb1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,3,1,26,12,107,89,112,17
+Glis3,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,4,0,10,2,73,74,102,17
+Zbtb7c,7,Osteochondrogenic remodeling (CMC),False,W12→W16,2,3,3,7,1,0,4,1,82,66,99,18
+Tulp4,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,1,0,0,0,0,9,5,20,5,89,26
+Litaf,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,26,3,4,1,1,1,101,86,75,26
+Tead3,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,14,5,13,5,0,0,1,3,45,41
+Hmgb2,7,Osteochondrogenic remodeling (CMC),False,W12→W16,42,2,6,0,17,8,2,3,0,0,38,39
+Hivep1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,19,6,12,5,13,5,7,4,6,47,27
+Erg,7,Osteochondrogenic remodeling (CMC),False,W12→W16,40,31,0,6,1,0,11,9,6,3,63,8
+Tsc22d3,7,Osteochondrogenic remodeling (CMC),False,W12→W16,3,7,6,32,0,0,1,2,18,11,53,15
+Bach1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,1,0,0,0,0,0,0,26,33,47,14
+Aff4,7,Osteochondrogenic remodeling (CMC),False,W12→W16,13,24,9,28,4,14,18,20,16,18,37,13
+Zfp521,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,4,0,16,7,46,2
+Tgif1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,4,1,10,4,27,20
+Zmiz1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,15,1,6,27,7,21,7,1,24,16,42,4
+Jdp2,7,Osteochondrogenic remodeling (CMC),False,W12→W16,15,0,0,0,0,0,0,0,1,0,25,20
+Runx2,7,Osteochondrogenic remodeling (CMC),True,W12→W16,0,0,2,1,0,0,0,0,35,39,36,7
+Creb3l1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,14,3,0,0,0,0,10,2,20,15,37,3
+Zbtb1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,2,1,0,0,5,0,0,0,2,1,25,14
+Bhlhe41,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,4,1,1,0,3,1,21,15
+Prdm15,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,2,0,0,0,2,0,0,0,13,17
+Npas3,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,2,1,8,19,19,4
+Nr6a1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,2,0,0,0,0,1,6,3,11,4,15,5
+Elf4,7,Osteochondrogenic remodeling (CMC),False,W12→W16,2,4,0,0,2,0,2,3,0,0,15,4
+Osr2,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,0,0,0,1,12,7
+Zfp407,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,5,0,0,0,0,0,0,4,1,17,1
+Rreb1,7,Osteochondrogenic remodeling (CMC),False,W12→W16,1,3,0,0,4,0,4,3,8,9,15,1
+Nfatc2,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,3,0,0,0,14,1
+Mkx,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,0,0,0,0,4,1,0,0,9,4
+Zfp385a,7,Osteochondrogenic remodeling (CMC),False,W12→W16,0,0,3,2,0,0,0,0,0,2,9,3

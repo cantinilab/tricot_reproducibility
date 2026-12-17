@@ -1,0 +1,310 @@
+TF,regulation,source,term,FDR,size,query,overlap
+TRPS1,activation,GO:BP,regulation of cell motility,0.0003187289833383,326,475,71
+TRPS1,activation,GO:BP,regulation of cell migration,0.0003187289833383,317,475,70
+TRPS1,activation,GO:BP,cartilage development,0.0005583759112682,111,475,33
+TRPS1,activation,GO:BP,regulation of locomotion,0.0006388185040015,337,475,71
+TRPS1,activation,GO:BP,positive regulation of cell motility,0.0007148211478466,198,475,48
+TRPS1,activation,GO:BP,positive regulation of cell migration,0.0007322553698358,194,475,47
+TRPS1,activation,GO:BP,cell migration,0.0007322553698358,483,475,92
+TRPS1,activation,GO:BP,skeletal system development,0.0007322553698358,213,475,50
+TRPS1,activation,GO:BP,positive regulation of locomotion,0.0007421812376586,202,475,48
+TRPS1,activation,GO:BP,response to wounding,0.0016856505470506,180,475,43
+TRPS1,activation,GO:BP,ossification,0.0016856505470506,192,475,45
+TRPS1,activation,GO:BP,locomotion,0.0016856505470506,383,475,75
+TRPS1,activation,GO:BP,cell adhesion,0.0017131656682743,465,475,87
+TRPS1,activation,GO:BP,chondrocyte differentiation,0.0017466377718198,67,475,22
+TRPS1,activation,GO:BP,positive regulation of protein metabolic process,0.0020022275949488,154,475,38
+TRPS1,activation,GO:BP,connective tissue development,0.0020022275949488,148,475,37
+TRPS1,activation,GO:BP,wound healing,0.0024324633390651,127,475,33
+TRPS1,activation,GO:BP,collagen fibril organization,0.0025660845483137,37,475,15
+TRPS1,activation,GO:BP,biomineral tissue development,0.0028070440071712,85,475,25
+TRPS1,activation,GO:BP,positive regulation of proteolysis,0.0057891347215971,16,475,9
+TRPS1,activation,GO:BP,protein biosynthetic process,0.0066591851033111,90,475,25
+TRPS1,activation,GO:BP,translation,0.0066591851033111,90,475,25
+TRPS1,activation,GO:BP,endochondral bone morphogenesis,0.0066591851033111,36,475,14
+TRPS1,activation,GO:BP,regulation of apoptotic process,0.0099745677106728,416,475,76
+TRPS1,activation,GO:BP,extracellular matrix organization,0.012079520015615,128,475,31
+TRPS1,activation,GO:BP,external encapsulating structure organization,0.012079520015615,128,475,31
+TRPS1,activation,GO:BP,extracellular structure organization,0.0129389084343915,129,475,31
+TRPS1,activation,GO:BP,regulation of protein metabolic process,0.0129389084343915,299,475,58
+TRPS1,activation,GO:BP,regulation of cell adhesion,0.0136789391009539,267,475,53
+TRPS1,activation,GO:BP,membrane organization,0.0146270402520984,154,475,35
+TRPS1,activation,GO:BP,skeletal system morphogenesis,0.0155441645168443,102,475,26
+TRPS1,activation,GO:BP,regulation of programmed cell death,0.0155441645168443,432,475,77
+TRPS1,activation,GO:BP,endocytosis,0.0175911237485081,162,475,36
+TRPS1,activation,GO:BP,replacement ossification,0.017861150280615,19,475,9
+TRPS1,activation,GO:BP,intrinsic apoptotic signaling pathway by p53 class mediator,0.017861150280615,27,475,11
+TRPS1,activation,GO:BP,endochondral ossification,0.017861150280615,19,475,9
+TRPS1,activation,GO:BP,cell-matrix adhesion,0.017964848818273,87,475,23
+TRPS1,activation,GO:BP,collagen metabolic process,0.017964848818273,36,475,13
+TRPS1,activation,GO:BP,bone mineralization,0.0183697587033345,71,475,20
+TRPS1,activation,GO:BP,positive regulation of leukocyte migration,0.0198559703644863,56,475,17
+TRPS1,activation,GO:BP,response to oxidative stress,0.0215176385199821,100,475,25
+TRPS1,activation,GO:BP,Rho protein signal transduction,0.0215176385199821,37,475,13
+TRPS1,activation,GO:BP,positive regulation of programmed cell death,0.0280071042557905,162,475,35
+TRPS1,activation,GO:BP,positive regulation of apoptotic process,0.0282331967640158,156,475,34
+TRPS1,activation,GO:BP,import into cell,0.0292409310884386,220,475,44
+TRPS1,activation,GO:BP,negative regulation of apoptotic process,0.03214887151223,254,475,49
+TRPS1,activation,GO:BP,regulation of body fluid levels,0.03214887151223,109,475,26
+TRPS1,activation,GO:BP,positive regulation of protein maturation,0.0348377997319597,10,475,6
+TRPS1,activation,GO:BP,fibroblast proliferation,0.0348377997319597,44,475,14
+TRPS1,activation,GO:BP,positive regulation of protein processing,0.0348377997319597,10,475,6
+TRPS1,activation,GO:BP,regulation of leukocyte migration,0.0374109285791487,76,475,20
+TRPS1,activation,GO:BP,cell-substrate adhesion,0.0374495252993164,135,475,30
+TRPS1,activation,GO:BP,regulation of endocytosis,0.0374495252993164,82,475,21
+TRPS1,activation,GO:BP,regulation of fibroblast proliferation,0.0377086746081861,35,475,12
+TRPS1,activation,GO:BP,negative regulation of programmed cell death,0.0402745713639663,265,475,50
+TRPS1,activation,REAC,Extracellular matrix organization,3.6645722829361096e-05,113,475,35
+TRPS1,activation,REAC,Translation,6.360143146668912e-05,26,475,14
+TRPS1,activation,REAC,MET promotes cell motility,6.360143146668912e-05,17,475,11
+TRPS1,activation,REAC,MET activates PTK2 signaling,6.360143146668912e-05,14,475,10
+TRPS1,activation,REAC,Post-translational protein phosphorylation,6.360143146668912e-05,42,475,18
+TRPS1,activation,REAC,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),0.000114968236404,48,475,19
+TRPS1,activation,REAC,GTP hydrolysis and joining of the 60S ribosomal subunit,0.0002556125611407,16,475,10
+TRPS1,activation,REAC,Signaling by MET,0.0003045324181144,27,475,13
+TRPS1,activation,REAC,Degradation of the extracellular matrix,0.0003045324181144,52,475,19
+TRPS1,activation,REAC,Cap-dependent Translation Initiation,0.0003413494891519,17,475,10
+TRPS1,activation,REAC,Eukaryotic Translation Initiation,0.0003413494891519,17,475,10
+TRPS1,activation,REAC,L13a-mediated translational silencing of Ceruloplasmin expression,0.0007791177466327,15,475,9
+TRPS1,activation,REAC,Non-integrin membrane-ECM interactions,0.0018777670954498,24,475,11
+TRPS1,activation,REAC,Metabolism of proteins,0.0018777670954498,318,475,62
+TRPS1,activation,REAC,Assembly of collagen fibrils and other multimeric structures,0.0024887936753622,33,475,13
+TRPS1,activation,REAC,ECM proteoglycans,0.0025382895531252,25,475,11
+TRPS1,activation,REAC,Formation of a pool of free 40S subunits,0.0025382895531252,14,475,8
+TRPS1,activation,REAC,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),0.0025382895531252,14,475,8
+TRPS1,activation,REAC,Platelet degranulation ,0.0035393932973123,39,475,14
+TRPS1,activation,REAC,Collagen formation,0.0040072230095252,49,475,16
+TRPS1,activation,REAC,SRP-dependent cotranslational protein targeting to membrane,0.0042878535137625,15,475,8
+TRPS1,activation,REAC,Response to elevated platelet cytosolic Ca2+,0.0042975030693062,40,475,14
+TRPS1,activation,REAC,Immune System,0.0058895090507353,355,475,65
+TRPS1,activation,REAC,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),0.0061964537279876,16,475,8
+TRPS1,activation,REAC,Nonsense-Mediated Decay (NMD),0.0061964537279876,16,475,8
+TRPS1,activation,REAC,"Platelet activation, signaling and aggregation",0.0061964537279876,72,475,20
+TRPS1,activation,REAC,Collagen degradation,0.0070563593856209,33,475,12
+TRPS1,activation,REAC,Hemostasis,0.0091135087151315,151,475,33
+TRPS1,activation,REAC,VEGFA-VEGFR2 Pathway,0.0146565219603114,22,475,9
+TRPS1,activation,REAC,Signaling by Receptor Tyrosine Kinases,0.0193243101806169,145,475,31
+TRPS1,activation,REAC,Collagen biosynthesis and modifying enzymes,0.0269576296994728,43,475,13
+TRPS1,activation,REAC,Post-translational protein modification,0.0270367873565857,267,475,49
+TRPS1,activation,REAC,Cell surface interactions at the vascular wall,0.0400729811654116,35,475,11
+TRPS1,activation,REAC,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,0.0418634179250214,21,475,8
+TRPS1,activation,REAC,Signaling by VEGF,0.0468410498860907,26,475,9
+TRPS1,activation,WP,Endochondral ossification,1.593668875229639e-05,43,475,19
+TRPS1,activation,WP,Cytoplasmic ribosomal proteins,2.5604745357575845e-05,14,475,10
+TRPS1,activation,WP,Focal adhesion,0.0001160458490425,79,475,25
+TRPS1,activation,WP,Focal adhesion PI3K Akt mTOR signaling pathway,0.0004409791726947,118,475,31
+TRPS1,activation,WP,Spinal cord injury,0.0016595732215705,48,475,16
+TRPS1,activation,WP,Lung fibrosis,0.0490219124190196,32,475,10
+TRPS1,repression,REAC,Molecules associated with elastic fibres,0.0156577665487458,17,165,6
+TSC22D1,activation,GO:BP,muscle system process,7.828714911294972e-06,126,108,18
+TSC22D1,activation,GO:BP,muscle contraction,1.9751058721422965e-05,94,108,15
+TSC22D1,activation,GO:BP,actin-mediated cell contraction,0.0002815383877985,37,108,9
+TSC22D1,activation,GO:BP,actin filament-based process,0.0004022769469974,215,108,20
+TSC22D1,activation,GO:BP,regulation of muscle system process,0.0004218749981937,79,108,12
+TSC22D1,activation,GO:BP,actin filament-based movement,0.0004510690250442,42,108,9
+TSC22D1,activation,GO:BP,muscle structure development,0.0008388789095085,276,108,22
+TSC22D1,activation,GO:BP,heart process,0.0019111857185734,81,108,11
+TSC22D1,activation,GO:BP,striated muscle contraction,0.0019111857185734,53,108,9
+TSC22D1,activation,GO:BP,cardiac muscle contraction,0.0019111857185734,40,108,8
+TSC22D1,activation,GO:BP,regulation of muscle contraction,0.0019111857185734,52,108,9
+TSC22D1,activation,GO:BP,circulatory system process,0.0025676909994197,175,108,16
+TSC22D1,activation,GO:BP,blood circulation,0.003638149170134,161,108,15
+TSC22D1,activation,GO:BP,muscle tissue development,0.0044572638158742,185,108,16
+TSC22D1,activation,GO:BP,heart contraction,0.0050961235110197,77,108,10
+TSC22D1,activation,GO:BP,heart development,0.0060644335254089,236,108,18
+TSC22D1,activation,GO:BP,supramolecular fiber organization,0.0060644335254089,192,108,16
+TSC22D1,activation,GO:BP,system process,0.0070392519594237,488,108,28
+TSC22D1,activation,GO:BP,circulatory system development,0.0192980970876077,463,108,26
+TSC22D1,activation,GO:BP,striated muscle tissue development,0.0230049716505138,174,108,14
+TSC22D1,activation,GO:BP,cardiac ventricle development,0.0308635011520231,64,108,8
+TSC22D1,activation,GO:BP,heart morphogenesis,0.0310140150796027,121,108,11
+TSC22D1,activation,GO:BP,cardiac muscle cell contraction,0.0310140150796027,23,108,5
+TSC22D1,activation,GO:BP,actin cytoskeleton organization,0.0310140150796027,183,108,14
+TSC22D1,activation,GO:BP,cardiac muscle tissue development,0.0310140150796027,102,108,10
+TSC22D1,activation,GO:BP,cardiac muscle cell apoptotic process,0.0310140150796027,13,108,4
+TSC22D1,activation,GO:BP,cardiac chamber development,0.0310140150796027,83,108,9
+TSC22D1,activation,GO:BP,striated muscle cell apoptotic process,0.0330082276594463,14,108,4
+TSC22D1,activation,GO:BP,regulation of heart contraction,0.0330082276594463,68,108,8
+TSC22D1,activation,GO:BP,muscle cell differentiation,0.037567255153688,168,108,13
+TSC22D1,activation,GO:BP,cardiac muscle cell action potential involved in contraction,0.0395891296599704,15,108,4
+TSC22D1,activation,GO:BP,regulation of actin filament-based movement,0.0395891296599704,15,108,4
+TSC22D1,activation,GO:BP,regulation of actin filament-based process,0.0395891296599704,108,108,10
+TSC22D1,activation,GO:BP,muscle cell migration,0.0416892645010051,40,108,6
+TSC22D1,activation,GO:BP,regulation of system process,0.0479119163751278,175,108,13
+TSC22D1,activation,REAC,Muscle contraction,7.286590937551074e-06,56,108,12
+TSC22D1,activation,REAC,Smooth Muscle Contraction,3.136621894178796e-05,11,108,6
+TSC22D1,activation,REAC,Molecules associated with elastic fibres,0.009411419488277,17,108,5
+TSC22D1,activation,REAC,"Signaling by Rho GTPases, Miro GTPases and RHOBTB3",0.0191162087662772,134,108,12
+TSC22D1,activation,REAC,Signaling by Rho GTPases,0.0191162087662772,133,108,12
+TSC22D1,activation,REAC,Elastic fibre formation,0.0224957115569634,23,108,5
+TSC22D1,activation,REAC,Striated Muscle Contraction,0.0353639987217085,15,108,4
+TSC22D1,activation,WP,Striated muscle contraction,0.0056347853251132,19,108,5
+TSC22D1,repression,GO:BP,response to wounding,8.014194196768166e-08,180,136,27
+TSC22D1,repression,GO:BP,wound healing,2.061251969237283e-07,127,136,22
+TSC22D1,repression,GO:BP,cell adhesion,8.566526983468867e-07,465,136,42
+TSC22D1,repression,GO:BP,collagen fibril organization,1.1788699351235115e-06,37,136,12
+TSC22D1,repression,GO:BP,extracellular matrix organization,3.4261016509590805e-06,128,136,20
+TSC22D1,repression,GO:BP,extracellular structure organization,3.4261016509590805e-06,129,136,20
+TSC22D1,repression,GO:BP,external encapsulating structure organization,3.4261016509590805e-06,128,136,20
+TSC22D1,repression,GO:BP,cell-substrate adhesion,3.763456581620806e-05,135,136,19
+TSC22D1,repression,GO:BP,endodermal cell differentiation,7.982376043443853e-05,21,136,8
+TSC22D1,repression,GO:BP,circulatory system development,0.000102481336563,463,136,37
+TSC22D1,repression,GO:BP,locomotion,0.0002785589772554,383,136,32
+TSC22D1,repression,GO:BP,endoderm formation,0.0002833639287463,25,136,8
+TSC22D1,repression,GO:BP,skeletal system development,0.0004934585084664,213,136,22
+TSC22D1,repression,GO:BP,skin development,0.0004934585084664,92,136,14
+TSC22D1,repression,GO:BP,regulation of cell adhesion,0.0005296064695373,267,136,25
+TSC22D1,repression,GO:BP,cell migration,0.0005464378126631,483,136,36
+TSC22D1,repression,GO:BP,regulation of multicellular organismal development,0.0006796499339849,493,136,36
+TSC22D1,repression,GO:BP,blood vessel development,0.0006796499339849,312,136,27
+TSC22D1,repression,GO:BP,regulation of cell-substrate adhesion,0.0006796499339849,84,136,13
+TSC22D1,repression,GO:BP,blood vessel morphogenesis,0.0011973600130459,268,136,24
+TSC22D1,repression,GO:BP,vasculature development,0.001336123546632,327,136,27
+TSC22D1,repression,GO:BP,angiogenesis,0.0018273700267642,222,136,21
+TSC22D1,repression,GO:BP,cartilage development,0.0022238599688521,111,136,14
+TSC22D1,repression,GO:BP,formation of primary germ layer,0.0027901223533556,48,136,9
+TSC22D1,repression,GO:BP,tube development,0.0027901223533556,447,136,32
+TSC22D1,repression,GO:BP,regulation of cell motility,0.0028465801976606,326,136,26
+TSC22D1,repression,GO:BP,endoderm development,0.0031038511785949,38,136,8
+TSC22D1,repression,GO:BP,connective tissue development,0.0032108464664898,148,136,16
+TSC22D1,repression,GO:BP,transforming growth factor beta production,0.0040924602387369,13,136,5
+TSC22D1,repression,GO:BP,regulation of cell migration,0.0043078180790214,317,136,25
+TSC22D1,repression,GO:BP,regulation of locomotion,0.0043078180790214,337,136,26
+TSC22D1,repression,GO:BP,positive regulation of vasculature development,0.0054435815368907,66,136,10
+TSC22D1,repression,GO:BP,tube morphogenesis,0.0054618956768683,363,136,27
+TSC22D1,repression,GO:BP,regulation of cell population proliferation,0.0057677927361675,492,136,33
+TSC22D1,repression,GO:BP,positive regulation of cellular component organization,0.0067435720013526,309,136,24
+TSC22D1,repression,GO:BP,gastrulation,0.0068409888866379,69,136,10
+TSC22D1,repression,GO:BP,negative regulation of multicellular organismal process,0.0068802320500735,392,136,28
+TSC22D1,repression,GO:BP,anatomical structure formation involved in morphogenesis,0.0069190676067829,435,136,30
+TSC22D1,repression,GO:BP,cell-matrix adhesion,0.0093658572590907,87,136,11
+TSC22D1,repression,GO:BP,regulation of vasculature development,0.0094911216041161,118,136,13
+TSC22D1,repression,GO:BP,collagen metabolic process,0.0097612077165524,36,136,7
+TSC22D1,repression,GO:BP,response to UV,0.0097612077165524,36,136,7
+TSC22D1,repression,GO:BP,positive regulation of angiogenesis,0.0123694507611249,63,136,9
+TSC22D1,repression,GO:BP,positive regulation of cell-substrate adhesion,0.0123694507611249,50,136,8
+TSC22D1,repression,GO:BP,positive regulation of cell adhesion,0.0123694507611249,157,136,15
+TSC22D1,repression,GO:BP,cellular response to growth factor stimulus,0.0123694507611249,267,136,21
+TSC22D1,repression,GO:BP,positive regulation of protein maturation,0.0123694507611249,10,136,4
+TSC22D1,repression,GO:BP,positive regulation of protein processing,0.0123694507611249,10,136,4
+TSC22D1,repression,GO:BP,positive regulation of cell migration,0.0132589466988881,194,136,17
+TSC22D1,repression,GO:BP,canonical Wnt signaling pathway,0.0148277085026638,94,136,11
+TSC22D1,repression,GO:BP,response to peptide,0.0153748958237443,335,136,24
+TSC22D1,repression,GO:BP,response to radiation,0.0155064142667532,95,136,11
+TSC22D1,repression,GO:BP,positive regulation of cell motility,0.0155614232372946,198,136,17
+TSC22D1,repression,GO:BP,negative regulation of locomotion,0.015892606265632,112,136,12
+TSC22D1,repression,GO:BP,regulation of anatomical structure morphogenesis,0.015892606265632,276,136,21
+TSC22D1,repression,GO:BP,regulation of angiogenesis,0.016561716739425,113,136,12
+TSC22D1,repression,GO:BP,response to growth factor,0.0174929320948167,280,136,21
+TSC22D1,repression,GO:BP,positive regulation of locomotion,0.0174929320948167,202,136,17
+TSC22D1,repression,GO:BP,apoptotic cell clearance,0.019414871546471,12,136,4
+TSC22D1,repression,GO:BP,cell growth,0.019414871546471,150,136,14
+TSC22D1,repression,GO:BP,regulation of transforming growth factor beta production,0.019414871546471,12,136,4
+TSC22D1,repression,GO:BP,bone development,0.0208655693036749,101,136,11
+TSC22D1,repression,GO:BP,osteoclast differentiation,0.0226111283873629,44,136,7
+TSC22D1,repression,GO:BP,response to cytokine,0.0231033596666702,330,136,23
+TSC22D1,repression,GO:BP,negative regulation of cell-substrate adhesion,0.0237686208808653,22,136,5
+TSC22D1,repression,GO:BP,zymogen activation,0.0238816988900557,13,136,4
+TSC22D1,repression,GO:BP,cell chemotaxis,0.0273715996792723,106,136,11
+TSC22D1,repression,GO:BP,endothelial cell migration,0.0274193138935537,90,136,10
+TSC22D1,repression,GO:BP,apoptotic signaling pathway,0.0279026189985024,177,136,15
+TSC22D1,repression,GO:BP,negative regulation of cell motility,0.0282954181701779,107,136,11
+TSC22D1,repression,GO:BP,negative regulation of cell adhesion,0.0282954181701779,107,136,11
+TSC22D1,repression,GO:BP,phosphatidylinositol 3-kinase/protein kinase B signal transduction,0.0282954181701779,107,136,11
+TSC22D1,repression,GO:BP,positive regulation of cell population proliferation,0.0283160531165362,276,136,20
+TSC22D1,repression,GO:BP,taxis,0.0288528114637791,142,136,13
+TSC22D1,repression,GO:BP,chemotaxis,0.0288528114637791,142,136,13
+TSC22D1,repression,GO:BP,intracellular signaling cassette,0.0301888727626517,474,136,29
+TSC22D1,repression,GO:BP,endocytosis,0.0307090513132686,162,136,14
+TSC22D1,repression,GO:BP,regulation of protein processing,0.0307090513132686,24,136,5
+TSC22D1,repression,GO:BP,developmental cell growth,0.0307090513132686,77,136,9
+TSC22D1,repression,GO:BP,negative regulation of apoptotic signaling pathway,0.0307090513132686,77,136,9
+TSC22D1,repression,GO:BP,positive regulation of organelle organization,0.0309217456034019,110,136,11
+TSC22D1,repression,GO:BP,regulation of immune system process,0.0309217456034019,410,136,26
+TSC22D1,repression,GO:BP,endochondral bone morphogenesis,0.0310878405760616,36,136,6
+TSC22D1,repression,GO:BP,regulation of protein maturation,0.0332969493179681,25,136,5
+TSC22D1,repression,GO:BP,renal filtration,0.0332969493179681,15,136,4
+TSC22D1,repression,GO:BP,"phagocytosis, engulfment",0.0332969493179681,15,136,4
+TSC22D1,repression,GO:BP,positive regulation of developmental process,0.0337956874028005,459,136,28
+TSC22D1,repression,GO:BP,intrinsic apoptotic signaling pathway in response to DNA damage,0.0342342390927885,37,136,6
+TSC22D1,repression,GO:BP,negative regulation of programmed cell death,0.0353843266918025,265,136,19
+TSC22D1,repression,GO:BP,blood coagulation,0.0357286659737078,65,136,8
+TSC22D1,repression,GO:BP,coagulation,0.0357286659737078,65,136,8
+TSC22D1,repression,GO:BP,regulation of endothelial cell migration,0.0376245224179625,66,136,8
+TSC22D1,repression,GO:BP,Wnt signaling pathway,0.0376245224179625,132,136,12
+TSC22D1,repression,GO:BP,plasma membrane organization,0.0376245224179625,38,136,6
+TSC22D1,repression,GO:BP,negative regulation of immune system process,0.0376245224179625,150,136,13
+TSC22D1,repression,GO:BP,cellular response to endogenous stimulus,0.0376245224179625,419,136,26
+TSC22D1,repression,GO:BP,cellular response to amino acid stimulus,0.0376245224179625,38,136,6
+TSC22D1,repression,GO:BP,blood vessel endothelial cell migration,0.0382079581979454,52,136,7
+TSC22D1,repression,GO:BP,positive regulation of proteolysis,0.0382079581979454,16,136,4
+TSC22D1,repression,GO:BP,regulation of apoptotic signaling pathway,0.0382079581979454,115,136,11
+TSC22D1,repression,GO:BP,phagocytosis,0.0382079581979454,52,136,7
+TSC22D1,repression,GO:BP,response to fluid shear stress,0.0382079581979454,16,136,4
+TSC22D1,repression,GO:BP,hematopoietic stem cell proliferation,0.0382079581979454,16,136,4
+TSC22D1,repression,GO:BP,biological process involved in interspecies interaction between organisms,0.0388041365800362,399,136,25
+TSC22D1,repression,GO:BP,axon extension,0.0398909483060086,39,136,6
+TSC22D1,repression,GO:BP,endothelial cell proliferation,0.0406622626280186,53,136,7
+TSC22D1,repression,GO:BP,extracellular matrix assembly,0.0406622626280186,27,136,5
+TSC22D1,repression,GO:BP,regeneration,0.0409817690453621,68,136,8
+TSC22D1,repression,GO:BP,hemostasis,0.0409817690453621,68,136,8
+TSC22D1,repression,GO:BP,response to light stimulus,0.0409817690453621,68,136,8
+TSC22D1,repression,GO:BP,complement activation,0.0439699856172719,17,136,4
+TSC22D1,repression,GO:BP,cell activation,0.0439699856172719,317,136,21
+TSC22D1,repression,GO:BP,membrane invagination,0.0439699856172719,17,136,4
+TSC22D1,repression,GO:BP,plasma membrane invagination,0.0439699856172719,17,136,4
+TSC22D1,repression,GO:BP,myeloid leukocyte migration,0.0439699856172719,69,136,8
+TSC22D1,repression,GO:BP,negative regulation of apoptotic process,0.0440244863887384,254,136,18
+TSC22D1,repression,GO:BP,positive chemotaxis,0.0446978180910275,28,136,5
+TSC22D1,repression,GO:BP,leukocyte migration,0.0468119883643767,120,136,11
+TSC22D1,repression,GO:BP,negative regulation of cell migration,0.0479275096058961,103,136,10
+TSC22D1,repression,GO:BP,regulation of programmed cell death,0.0490269682285621,432,136,26
+TSC22D1,repression,REAC,Extracellular matrix organization,4.482087640187917e-14,113,136,27
+TSC22D1,repression,REAC,Integrin cell surface interactions,9.487464304380608e-11,39,136,15
+TSC22D1,repression,REAC,Degradation of the extracellular matrix,4.5405420675444213e-10,52,136,16
+TSC22D1,repression,REAC,ECM proteoglycans,4.5405420675444213e-10,25,136,12
+TSC22D1,repression,REAC,Collagen biosynthesis and modifying enzymes,4.8554367735072655e-08,43,136,13
+TSC22D1,repression,REAC,Assembly of collagen fibrils and other multimeric structures,2.063296137725021e-07,33,136,11
+TSC22D1,repression,REAC,Collagen formation,2.063296137725021e-07,49,136,13
+TSC22D1,repression,REAC,Collagen degradation,2.063296137725021e-07,33,136,11
+TSC22D1,repression,REAC,Collagen chain trimerization,1.3654768570021338e-06,31,136,10
+TSC22D1,repression,REAC,Non-integrin membrane-ECM interactions,2.2989020215273333e-05,24,136,8
+TSC22D1,repression,REAC,Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell,9.920112251617688e-05,21,136,7
+TSC22D1,repression,REAC,MET activates PTK2 signaling,9.920112251617688e-05,14,136,6
+TSC22D1,repression,REAC,Signaling by PDGF,0.0001548647802505,31,136,8
+TSC22D1,repression,REAC,NCAM1 interactions,0.0001881063686003,16,136,6
+TSC22D1,repression,REAC,Post-translational protein phosphorylation,0.0001881063686003,42,136,9
+TSC22D1,repression,REAC,MET promotes cell motility,0.0002649261652161,17,136,6
+TSC22D1,repression,REAC,Signaling by MET,0.0004501826168826,27,136,7
+TSC22D1,repression,REAC,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),0.0004790700425111,48,136,9
+TSC22D1,repression,REAC,Regulation of Complement cascade,0.0004869981014061,12,136,5
+TSC22D1,repression,REAC,NCAM signaling for neurite out-growth,0.0006097208670161,20,136,6
+TSC22D1,repression,REAC,Complement cascade,0.0006964103073772,13,136,5
+TSC22D1,repression,REAC,Cell surface interactions at the vascular wall,0.0020457226830948,35,136,7
+TSC22D1,repression,REAC,Hemostasis,0.0020667652239393,151,136,15
+TSC22D1,repression,REAC,"Platelet activation, signaling and aggregation",0.0080756460598358,72,136,9
+TSC22D1,repression,REAC,Chondroitin sulfate/dermatan sulfate metabolism,0.0116779736947825,14,136,4
+TSC22D1,repression,REAC,Signaling by Receptor Tyrosine Kinases,0.0133253915595632,145,136,13
+TSC22D1,repression,REAC,Nervous system development,0.0171723292643994,99,136,10
+TSC22D1,repression,REAC,Immune System,0.0171723292643994,355,136,23
+TSC22D1,repression,REAC,Axon guidance,0.0171723292643994,98,136,10
+TSC22D1,repression,REAC,Platelet degranulation ,0.0171723292643994,39,136,6
+TSC22D1,repression,REAC,Glycosaminoglycan metabolism,0.0180934324424759,40,136,6
+TSC22D1,repression,REAC,Response to elevated platelet cytosolic Ca2+,0.0180934324424759,40,136,6
+TSC22D1,repression,REAC,Developmental Biology,0.0199366923735233,138,136,12
+TSC22D1,repression,REAC,Heparan sulfate/heparin (HS-GAG) metabolism,0.0224530470808698,18,136,4
+TSC22D1,repression,REAC,Activation of Matrix Metalloproteinases,0.0291451810079224,10,136,3
+TSC22D1,repression,REAC,Retinoid metabolism and transport,0.0373800847623622,11,136,3
+TSC22D1,repression,REAC,Metabolism of fat-soluble vitamins,0.0373800847623622,11,136,3
+TSC22D1,repression,REAC,GPVI-mediated activation cascade,0.0465789157680236,12,136,3
+TSC22D1,repression,WP,Focal adhesion PI3K Akt mTOR signaling pathway,0.0041067081888835,118,136,13
+TSC22D1,repression,WP,Focal adhesion,0.0058980622067719,79,136,10
+TSC22D1,repression,WP,Comprehensive IL 17A signaling,0.008454011801829,56,136,8
+TSC22D1,repression,WP,Dysregulated miRNA targeting in insulin PI3K AKT signaling,0.0173658680692523,15,136,4
+TSC22D1,repression,WP,Wnt signaling pathway,0.0219063454169171,28,136,5
+TSC22D1,repression,WP,Endochondral ossification,0.0219063454169171,43,136,6
+TSC22D1,repression,WP,Tyrobp causal network in microglia,0.0219063454169171,29,136,5
+TSC22D1,repression,WP,Prostaglandin synthesis and regulation,0.0219063454169171,17,136,4
+TSC22D1,repression,WP,Oxidative damage response,0.0317443181366522,11,136,3
+TSC22D1,repression,WP,Matrix metalloproteinases,0.0317443181366522,11,136,3
+TSC22D1,repression,WP,Complement and coagulation cascades,0.0390400327296941,23,136,4

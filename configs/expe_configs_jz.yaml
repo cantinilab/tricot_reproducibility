@@ -1,0 +1,48 @@
+defaults:
+  - override hydra/launcher: submitit_slurm
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+  sweep:
+    dir: multirun/${now:%Y-%m-%d_%H-%M-%S}
+  job:
+    chdir: True
+
+  launcher:
+    _target_: hydra_plugins.hydra_submitit_launcher.submitit_launcher.SlurmLauncher
+    submitit_folder: ${hydra.sweep.dir}/.submitit
+    cpus_per_task: 10
+    timeout_min: 300
+
+    tasks_per_node: 1
+    name: ${hydra.job.name}
+    partition: gpu_p2
+    gres: gpu:1
+
+    # redirect slurm output to hydra sweep dir
+    additional_parameters:
+      output: ${hydra.sweep.dir}/slurm_%j.out
+      error: ${hydra.sweep.dir}/slurm_%j.err
+      hint: nomultithread
+      account: ter@v100
+
+
+wandb:
+  project: "testJZ"
+  entity: "clementw-institut-pasteur"
+
+base_dir: /lustre/fswork/projects/rech/ter/usx95ip/temporalGRN/data
+
+dataset: "BCellDonor1"
+seed: 1
+dropout: 0
+
+device: "cuda"
+
+experiment_seed: 8686
+
+save_interactions_csv: False
+
+model:
+  name: "iOTModel"

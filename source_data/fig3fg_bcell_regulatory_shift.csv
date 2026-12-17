@@ -1,0 +1,33 @@
+comparison,display_order,gene,regulatory_shift,absolute_rank,preferred_fate
+D3 to D4: early PB versus ActB,1,PRDM1,-0.006322029,9,early PB
+D3 to D4: early PB versus ActB,2,XBP1,-0.0054108845,10,early PB
+D3 to D4: early PB versus ActB,3,ZNF804A,-0.0048372117,14,early PB
+D3 to D4: early PB versus ActB,4,EGR1,-0.0039705094,19,early PB
+D3 to D4: early PB versus ActB,5,ZNF277,-0.0031596723,30,early PB
+D3 to D4: early PB versus ActB,6,ZBED2,-0.0031564115,31,early PB
+D3 to D4: early PB versus ActB,7,CREB3L2,-0.0030103964,32,early PB
+D3 to D4: early PB versus ActB,8,IRF4,-0.0029470248,35,early PB
+D3 to D4: early PB versus ActB,9,PAX5,0.0063742707,8,ActB
+D3 to D4: early PB versus ActB,10,FOXP1,0.0068915724,7,ActB
+D3 to D4: early PB versus ActB,11,SOX5,0.006957199,6,ActB
+D3 to D4: early PB versus ActB,12,STAT4,0.0072653987,5,ActB
+D3 to D4: early PB versus ActB,13,BACH2,0.0077305096,4,ActB
+D3 to D4: early PB versus ActB,14,IKZF2,0.007915964,3,ActB
+D3 to D4: early PB versus ActB,15,RUNX1,0.007973345,2,ActB
+D3 to D4: early PB versus ActB,16,EBF1,0.009815727,1,ActB
+D5 to D6: PB versus GC,1,PRDM1,-0.27447078,1,PB
+D5 to D6: PB versus GC,2,IRF4,-0.14699723,2,PB
+D5 to D6: PB versus GC,3,XBP1,-0.070046574,5,PB
+D5 to D6: PB versus GC,4,ESR1,-0.057368636,9,PB
+D5 to D6: PB versus GC,5,NCOA3,-0.050559115,11,PB
+D5 to D6: PB versus GC,6,KLF2,-0.04417883,15,PB
+D5 to D6: PB versus GC,7,MEF2B,-0.04400969,16,PB
+D5 to D6: PB versus GC,8,ZNF407,-0.03735202,23,PB
+D5 to D6: PB versus GC,9,BCL6,0.046964344,13,GC
+D5 to D6: PB versus GC,10,MEF2C,0.04998406,12,GC
+D5 to D6: PB versus GC,11,SPIB,0.050765473,10,GC
+D5 to D6: PB versus GC,12,SOX5,0.060582966,8,GC
+D5 to D6: PB versus GC,13,MYB,0.060892954,7,GC
+D5 to D6: PB versus GC,14,ZEB2,0.0676938,6,GC
+D5 to D6: PB versus GC,15,AHR,0.073799044,4,GC
+D5 to D6: PB versus GC,16,PAX5,0.085421994,3,GC

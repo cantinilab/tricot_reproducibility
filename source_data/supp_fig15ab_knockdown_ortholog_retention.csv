@@ -1,0 +1,3 @@
+TF,mouse_model_genes,human_bulk_genes,common_testable_genes,mouse_top1_targets,mouse_top1_targets_common,human_DEGs,human_DEGs_common,mouse_target_fraction_retained,human_DEG_fraction_retained
+TRPS1,3979,19016,2313,408,274,2107,689,0.6715686274509803,0.3270052206929283
+TSC22D1,3979,20226,2109,385,246,1610,472,0.638961038961039,0.29316770186335406

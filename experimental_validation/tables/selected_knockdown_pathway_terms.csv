@@ -1,0 +1,26 @@
+TF,response,source_rank,source,term_id,term_name,FDR,term_size,query_size,intersection_size
+TRPS1,Down after knockdown,2,GO:BP,GO:0030855,epithelial cell differentiation,8.710881819006412e-12,386,1017,70
+TRPS1,Down after knockdown,5,GO:BP,GO:0043062,extracellular structure organization,3.0831388461506784e-11,201,1017,46
+TRPS1,Down after knockdown,8,GO:BP,GO:0061061,muscle structure development,3.75298464707774e-11,434,1017,74
+TRPS1,Down after knockdown,95,GO:BP,GO:0001503,ossification,5.984163147083321e-06,275,1017,44
+TRPS1,Down after knockdown,106,GO:BP,GO:0051216,cartilage development,8.424410639644429e-06,131,1017,27
+TRPS1,Down after knockdown,180,GO:BP,GO:0045667,regulation of osteoblast differentiation,9.271610345961518e-05,92,1017,20
+TRPS1,Down after knockdown,15,REAC,REAC:R-HSA-1474290,Collagen formation,0.0003620567421773,63,1017,16
+TRPS1,Down after knockdown,110,REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.0469932600765674,16,1017,5
+TRPS1,Up after knockdown,3,GO:BP,GO:0043062,extracellular structure organization,1.6892259119197133e-18,201,1073,59
+TRPS1,Up after knockdown,5,GO:BP,GO:0030036,actin cytoskeleton organization,6.503090462332641e-15,489,1073,92
+TRPS1,Up after knockdown,11,GO:BP,GO:0007015,actin filament organization,2.8379838600880718e-11,315,1073,63
+TRPS1,Up after knockdown,475,GO:BP,GO:0002062,chondrocyte differentiation,0.0167597185573951,78,1073,14
+TSC22D1,Down after knockdown,1,GO:BP,GO:0006954,inflammatory response,1.5891982608853919e-10,420,767,70
+TSC22D1,Down after knockdown,2,GO:BP,GO:0048660,regulation of smooth muscle cell proliferation,1.3927880118283305e-07,80,767,23
+TSC22D1,Down after knockdown,114,GO:BP,GO:0043122,regulation of canonical NF-kappaB signal transduction,0.0011942413229298,220,767,31
+TSC22D1,Down after knockdown,165,GO:BP,GO:0070848,response to growth factor,0.0037688652564564,463,767,51
+TSC22D1,Up after knockdown,1,GO:BP,GO:0070848,response to growth factor,4.125262167586617e-09,463,832,74
+TSC22D1,Up after knockdown,5,GO:BP,GO:0071363,cellular response to growth factor stimulus,5.5496454077654963e-08,445,832,69
+TSC22D1,Up after knockdown,6,GO:BP,GO:0034330,cell junction organization,1.1107902622437805e-07,434,832,67
+TSC22D1,Up after knockdown,14,GO:BP,GO:0001944,vasculature development,1.4552374722147318e-06,493,832,70
+TSC22D1,Up after knockdown,15,GO:BP,GO:0016049,cell growth,3.385003147513393e-06,311,832,50
+TSC22D1,Up after knockdown,19,GO:BP,GO:0014812,muscle cell migration,1.0013796496649374e-05,61,832,18
+TSC22D1,Up after knockdown,36,GO:BP,GO:0030198,extracellular matrix organization,6.895662736558107e-05,180,832,32
+TSC22D1,Up after knockdown,62,GO:BP,GO:0044344,cellular response to fibroblast growth factor stimulus,0.000300974320968,78,832,18
+TSC22D1,Up after knockdown,161,GO:BP,GO:0001503,ossification,0.0103329232069999,261,832,34

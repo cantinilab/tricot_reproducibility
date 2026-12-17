@@ -1,0 +1,24 @@
+# Hydra config for running a *single* experiment.
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+  sweep:
+    dir: multirun/${now:%Y-%m-%d_%H-%M-%S}
+  job:
+    chdir: True
+
+base_dir: ${hydra:runtime.cwd}/data
+experiment_seed: 8686
+
+dataset: "CADstanford" 
+seed: 8
+dropout: 0
+device: "cpu"
+save_interactions_csv: False
+
+model:
+  name: "iOTModel"
+
+wandb:
+  project: "TRICOT"
+  entity: null

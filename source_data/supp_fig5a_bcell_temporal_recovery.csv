@@ -1,0 +1,73 @@
+method,gt,tp,transition,normalized_auprc_mean,normalized_auprc_sd,count,dataset
+OTVelo_Correlation,early_only_all,0,D0-D1,1.7475483234993,0.0,5,B-cell
+OTVelo_Correlation,early_only_all,1,D1-D2,2.100719990960942,0.0,5,B-cell
+OTVelo_Correlation,early_only_all,2,D2-D3,1.9776054802175396,0.0,5,B-cell
+OTVelo_Correlation,early_only_all,3,D3-D4,1.552919489708922,0.0,5,B-cell
+OTVelo_Correlation,early_only_all,4,D4-D5,1.292114127548847,0.0,5,B-cell
+OTVelo_Correlation,early_only_all,5,D5-D6,1.1024692334457311,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,0,D0-D1,1.405292877386195,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,1,D1-D2,1.2079292043131786,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,2,D2-D3,1.2845279841128523,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,3,D3-D4,1.6332412819235576,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,4,D4-D5,1.4822438958825996,0.0,5,B-cell
+OTVelo_Correlation,late_only_all,5,D5-D6,2.030467478402096,0.0,5,B-cell
+OTVelo_Granger,early_only_all,0,D0-D1,1.0,0.0,5,B-cell
+OTVelo_Granger,early_only_all,1,D1-D2,1.0,0.0,5,B-cell
+OTVelo_Granger,early_only_all,2,D2-D3,1.0,0.0,5,B-cell
+OTVelo_Granger,early_only_all,3,D3-D4,1.0,0.0,5,B-cell
+OTVelo_Granger,early_only_all,4,D4-D5,1.0,0.0,5,B-cell
+OTVelo_Granger,early_only_all,5,D5-D6,0.9985201237373559,0.0,5,B-cell
+OTVelo_Granger,late_only_all,0,D0-D1,1.0,0.0,5,B-cell
+OTVelo_Granger,late_only_all,1,D1-D2,1.0,0.0,5,B-cell
+OTVelo_Granger,late_only_all,2,D2-D3,1.0,0.0,5,B-cell
+OTVelo_Granger,late_only_all,3,D3-D4,1.0,0.0,5,B-cell
+OTVelo_Granger,late_only_all,4,D4-D5,1.006003688272659,0.0,5,B-cell
+OTVelo_Granger,late_only_all,5,D5-D6,1.214130086844827,0.0,5,B-cell
+TRICOT,early_only_all,0,D0-D1,2.3039209907913394,0.030518155878808417,5,B-cell
+TRICOT,early_only_all,1,D1-D2,2.119693885196109,0.00806927760055463,5,B-cell
+TRICOT,early_only_all,2,D2-D3,1.8826176111976074,0.008283336431603014,5,B-cell
+TRICOT,early_only_all,3,D3-D4,1.709848104228539,0.0057823094007740635,5,B-cell
+TRICOT,early_only_all,4,D4-D5,1.5764464337996262,0.018257721744534595,5,B-cell
+TRICOT,early_only_all,5,D5-D6,1.2868250669776768,0.013695916189916947,5,B-cell
+TRICOT,late_only_all,0,D0-D1,1.4626415493603473,0.006919509951517542,5,B-cell
+TRICOT,late_only_all,1,D1-D2,1.5621796321597703,0.001472842076137144,5,B-cell
+TRICOT,late_only_all,2,D2-D3,1.376581545987391,0.0019313179010488032,5,B-cell
+TRICOT,late_only_all,3,D3-D4,2.2028666670442916,0.005038348673104472,5,B-cell
+TRICOT,late_only_all,4,D4-D5,2.7179164104356004,0.012976220437779075,5,B-cell
+TRICOT,late_only_all,5,D5-D6,2.761152152871494,0.01579289673878383,5,B-cell
+Temporal CoExpression (pearson),early_only_all,0,D0-D1,1.5232672039593618,0.0,5,B-cell
+Temporal CoExpression (pearson),early_only_all,1,D1-D2,1.5125702059612007,0.0,5,B-cell
+Temporal CoExpression (pearson),early_only_all,2,D2-D3,1.426221926999845,0.0,5,B-cell
+Temporal CoExpression (pearson),early_only_all,3,D3-D4,1.5262828048115051,0.0,5,B-cell
+Temporal CoExpression (pearson),early_only_all,4,D4-D5,1.343590619232853,0.0,5,B-cell
+Temporal CoExpression (pearson),early_only_all,5,D5-D6,1.4766055898872106,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,0,D0-D1,1.4765570263057144,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,1,D1-D2,1.2263626568727264,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,2,D2-D3,1.8443957133062017,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,3,D3-D4,1.9347388304705242,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,4,D4-D5,2.346538254564853,0.0,5,B-cell
+Temporal CoExpression (pearson),late_only_all,5,D5-D6,2.6481296059236032,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,0,D0-D1,1.7056029648680613,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,1,D1-D2,1.618002473132806,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,2,D2-D3,1.4315652246586323,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,3,D3-D4,1.5669279573951107,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,4,D4-D5,1.3834888714308873,0.0,5,B-cell
+Temporal CoExpression (spearman),early_only_all,5,D5-D6,1.5178947668191811,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,0,D0-D1,1.5085041130218475,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,1,D1-D2,1.1973476240616632,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,2,D2-D3,1.947388514899167,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,3,D3-D4,1.9056235684232905,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,4,D4-D5,2.3246897052338387,0.0,5,B-cell
+Temporal CoExpression (spearman),late_only_all,5,D5-D6,2.5984919932025834,0.0,5,B-cell
+Temporal GRNBoost2,early_only_all,0,D0-D1,0.9990818845101224,0.009868339255171206,5,B-cell
+Temporal GRNBoost2,early_only_all,1,D1-D2,1.0145602723366405,0.011064490565305847,5,B-cell
+Temporal GRNBoost2,early_only_all,2,D2-D3,0.9917455485588469,0.008909810651504925,5,B-cell
+Temporal GRNBoost2,early_only_all,3,D3-D4,1.0116617007510922,0.009563107962513423,5,B-cell
+Temporal GRNBoost2,early_only_all,4,D4-D5,0.9810490748353079,0.0038345554970802124,5,B-cell
+Temporal GRNBoost2,early_only_all,5,D5-D6,0.9859290889736995,0.003182737359346073,5,B-cell
+Temporal GRNBoost2,late_only_all,0,D0-D1,0.9888462613408968,0.00145959091260747,5,B-cell
+Temporal GRNBoost2,late_only_all,1,D1-D2,0.9972403617606489,0.010697585326325655,5,B-cell
+Temporal GRNBoost2,late_only_all,2,D2-D3,1.086130640513821,0.009643552559718233,5,B-cell
+Temporal GRNBoost2,late_only_all,3,D3-D4,1.3595317766549693,0.01836100466327309,5,B-cell
+Temporal GRNBoost2,late_only_all,4,D4-D5,1.5300213815977226,0.04051225686068826,5,B-cell
+Temporal GRNBoost2,late_only_all,5,D5-D6,1.6270189117522107,0.06536534875869036,5,B-cell

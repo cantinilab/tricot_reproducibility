@@ -1,0 +1,9 @@
+dataset,TF,mean_log_expression,temporal_sd
+B-cell,BATF,0.547938,0.214980
+B-cell,IRF4,0.591742,0.224407
+B-cell,IRF8,0.442492,0.160618
+B-cell,PRDM1,0.211208,0.217486
+B-cell,SPIB,0.422458,0.123613
+Atherosclerosis,Smad3,0.170306,0.038036
+Atherosclerosis,Tcf21,0.051434,0.011981
+Atherosclerosis,Zeb2,0.511396,0.079210

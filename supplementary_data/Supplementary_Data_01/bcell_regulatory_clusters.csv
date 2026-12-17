@@ -1,0 +1,150 @@
+TF,Cluster,Phase,Representative,Peak transition,D0→D1 activated,D0→D1 repressed,D1→D2 activated,D1→D2 repressed,D2→D3 activated,D2→D3 repressed,D3→D4 activated,D3→D4 repressed,D4→D5 activated,D4→D5 repressed,D5→D6 activated,D5→D6 repressed
+ZNF532,3,Early activation,False,D0→D1,4,171,14,6,28,3,3,0,0,0,2,7
+FOXO3,3,Early activation,True,D0→D1,11,104,2,0,2,0,1,1,0,0,7,2
+ZNF831,3,Early activation,False,D0→D1,5,72,0,0,0,0,9,0,1,1,79,62
+DPF3,3,Early activation,False,D0→D1,5,68,0,0,0,2,0,0,10,14,50,48
+ELK3,3,Early activation,False,D0→D1,6,53,21,2,45,35,21,1,25,11,32,26
+FOSB,3,Early activation,True,D0→D1,17,32,0,0,2,2,4,1,6,1,16,16
+SP4,3,Early activation,False,D0→D1,15,19,11,4,1,0,5,1,10,13,0,0
+ZNF331,3,Early activation,False,D0→D1,13,14,15,1,4,3,3,0,0,0,1,1
+BCL11B,3,Early activation,False,D0→D1,1,18,0,0,0,0,0,0,0,0,0,0
+MEIS2,3,Early activation,False,D0→D1,3,10,0,0,0,0,0,0,0,0,0,0
+LEF1,3,Early activation,False,D0→D1,3,5,0,0,2,0,0,1,1,1,0,0
+PBX4,3,Early activation,False,D0→D1,3,5,0,0,0,0,0,0,0,0,0,0
+HESX1,3,Early activation,False,D0→D1,2,3,0,0,0,0,0,0,0,0,0,0
+ZNF215,3,Early activation,False,D0→D1,2,3,0,0,0,0,0,0,0,0,1,0
+ZNF781,3,Early activation,False,D0→D1,0,5,0,0,0,0,0,0,0,0,0,0
+PAX5,5,B-cell identity,True,D0→D1,447,35,327,91,170,114,151,260,110,125,370,336
+EBF1,5,B-cell identity,True,D0→D1,421,46,326,106,305,102,354,278,196,196,227,217
+NR3C1,5,B-cell identity,True,D0→D1,359,11,161,83,107,20,131,69,1,2,36,50
+ZEB1,5,B-cell identity,False,D0→D1,328,15,158,35,313,23,75,31,27,16,57,38
+BACH2,5,B-cell identity,True,D0→D1,311,11,249,112,369,67,142,227,210,229,182,193
+KLF7,5,B-cell identity,False,D0→D1,272,23,3,3,43,3,58,9,75,82,17,11
+LCORL,5,B-cell identity,False,D0→D1,219,4,2,7,0,0,42,4,82,62,15,7
+SCMH1,5,B-cell identity,False,D0→D1,182,4,69,0,94,43,12,95,1,1,23,19
+TET3,5,B-cell identity,False,D0→D1,167,8,32,11,48,36,0,0,38,42,28,30
+TFEC,5,B-cell identity,False,D0→D1,169,5,101,44,27,13,6,5,9,19,71,60
+ZNF407,5,B-cell identity,False,D0→D1,168,6,103,20,62,8,14,6,0,0,59,49
+FOS,5,B-cell identity,False,D0→D1,157,13,5,11,0,0,20,2,93,75,0,0
+JUN,5,B-cell identity,False,D0→D1,118,38,44,1,10,57,21,2,3,11,16,20
+PHF21A,5,B-cell identity,False,D0→D1,150,3,55,17,82,19,54,10,5,1,0,0
+ZBTB10,5,B-cell identity,False,D0→D1,147,5,17,0,2,5,25,5,95,92,23,22
+NR6A1,5,B-cell identity,False,D0→D1,130,9,36,17,8,26,3,1,5,16,0,0
+TET2,5,B-cell identity,False,D0→D1,118,0,52,2,177,26,76,10,33,25,42,44
+KLF2,5,B-cell identity,False,D0→D1,106,6,0,0,0,1,0,0,29,29,64,78
+CREB3L2,5,B-cell identity,False,D0→D1,104,4,3,3,10,1,7,28,143,100,47,23
+MYC,5,B-cell identity,False,D0→D1,93,1,37,8,71,13,4,13,6,2,0,1
+KLF12,5,B-cell identity,False,D0→D1,89,4,35,59,20,12,70,17,18,13,2,0
+ZHX2,5,B-cell identity,False,D0→D1,84,9,51,12,87,10,92,16,0,0,0,0
+NR4A2,5,B-cell identity,False,D0→D1,86,2,0,0,0,5,4,0,1,3,6,11
+RUNX3,5,B-cell identity,False,D0→D1,85,1,19,6,129,20,45,25,0,0,10,21
+HDX,5,B-cell identity,False,D0→D1,71,7,3,0,0,0,15,4,0,0,0,0
+ZNF277,5,B-cell identity,False,D0→D1,69,7,45,2,3,1,6,38,0,0,23,26
+ZNF385D,5,B-cell identity,False,D0→D1,71,3,7,11,0,0,0,0,1,1,1,1
+EGR3,5,B-cell identity,False,D0→D1,60,0,2,0,54,23,13,0,0,0,0,0
+NR3C2,5,B-cell identity,False,D0→D1,34,1,1,0,3,0,20,1,1,2,9,5
+TET1,5,B-cell identity,False,D0→D1,27,0,0,0,0,0,0,0,0,0,0,0
+NR4A1,5,B-cell identity,False,D0→D1,16,0,0,0,0,0,11,0,1,1,0,0
+SOX8,5,B-cell identity,False,D0→D1,7,3,0,0,0,0,0,0,0,0,0,0
+MAF,5,B-cell identity,False,D0→D1,5,3,0,0,0,0,0,0,0,0,0,0
+ZNF396,5,B-cell identity,False,D0→D1,5,3,0,0,0,0,0,0,0,0,0,0
+BNC2,5,B-cell identity,False,D0→D1,4,1,0,0,0,0,0,0,0,0,0,0
+ETV1,5,B-cell identity,False,D0→D1,4,1,0,0,0,0,0,0,0,1,0,0
+SOX5,6,Immune signaling,False,D1→D2,674,81,591,188,418,119,322,328,7,7,247,201
+ZBTB20,6,Immune signaling,False,D1→D2,41,32,346,119,369,61,349,113,165,171,42,30
+REL,6,Immune signaling,True,D1→D2,58,4,339,106,242,221,72,173,101,137,72,88
+FOXP1,6,Immune signaling,True,D1→D2,227,11,379,55,286,37,142,179,14,23,24,22
+NFKB1,6,Immune signaling,True,D1→D2,289,25,261,172,189,75,13,75,28,18,42,60
+NCOA3,6,Immune signaling,False,D1→D2,55,30,283,112,256,24,44,36,24,10,88,90
+MEF2C,6,Immune signaling,True,D1→D2,82,50,294,77,100,22,149,60,11,19,116,97
+JAZF1,6,Immune signaling,False,D1→D2,312,24,298,66,152,27,144,231,25,41,12,17
+ETV6,6,Immune signaling,False,D1→D2,99,4,233,115,358,79,82,140,0,0,9,12
+MEF2A,6,Immune signaling,False,D1→D2,164,31,298,31,179,18,178,53,12,4,11,10
+TCF4,6,Immune signaling,False,D1→D2,37,24,278,37,101,12,105,4,4,10,1,0
+HIVEP1,6,Immune signaling,False,D1→D2,180,12,219,26,247,29,12,1,15,6,14,14
+ZEB2,6,Immune signaling,False,D1→D2,14,4,131,113,298,23,136,25,72,87,200,156
+RFX3,6,Immune signaling,False,D1→D2,214,4,206,35,327,33,91,29,0,0,0,0
+SMYD3,6,Immune signaling,False,D1→D2,117,10,191,19,105,57,83,63,0,0,19,22
+TRPS1,6,Immune signaling,False,D1→D2,143,5,174,29,138,12,13,6,44,62,45,49
+SETBP1,6,Immune signaling,False,D1→D2,14,15,170,28,215,28,199,54,20,27,81,69
+PBX3,6,Immune signaling,False,D1→D2,5,6,166,13,224,22,76,141,12,22,189,185
+HNF1B,6,Immune signaling,False,D1→D2,3,0,115,51,50,45,2,1,1,10,42,37
+HIVEP2,6,Immune signaling,False,D1→D2,97,9,150,9,4,2,95,10,0,0,8,1
+NCOA1,6,Immune signaling,False,D1→D2,126,4,116,25,258,32,15,48,1,0,10,17
+BCL11A,6,Immune signaling,False,D1→D2,57,5,125,15,197,30,13,14,0,1,42,60
+IRF1,6,Immune signaling,False,D1→D2,94,4,83,48,75,35,5,12,0,0,0,0
+L3MBTL4,6,Immune signaling,False,D1→D2,50,9,79,35,16,30,5,32,1,2,3,10
+HIVEP3,6,Immune signaling,False,D1→D2,14,1,75,14,204,53,1,17,33,34,83,60
+ZNF280D,6,Immune signaling,False,D1→D2,15,11,66,3,3,0,28,3,0,2,3,1
+ZNF827,6,Immune signaling,False,D1→D2,17,1,34,23,31,5,0,0,20,25,11,16
+STAT1,6,Immune signaling,False,D1→D2,46,2,26,18,214,30,125,27,1,3,0,0
+ZNF609,6,Immune signaling,False,D1→D2,13,22,31,1,193,8,4,0,0,0,82,81
+BAZ2B,6,Immune signaling,False,D1→D2,2,2,9,21,105,17,16,4,0,0,5,9
+ZBTB38,6,Immune signaling,False,D1→D2,0,2,21,8,3,5,10,3,11,3,0,0
+L3MBTL3,6,Immune signaling,False,D1→D2,8,1,25,0,20,0,11,1,17,22,2,10
+TFDP2,6,Immune signaling,False,D1→D2,1,7,23,0,36,3,6,0,3,1,30,25
+ZNF208,6,Immune signaling,False,D1→D2,0,1,18,2,0,0,0,0,1,0,0,0
+ZNF704,6,Immune signaling,False,D1→D2,0,0,8,1,12,0,1,0,1,2,0,0
+MXI1,6,Immune signaling,False,D1→D2,1,1,8,0,2,0,0,0,0,0,0,0
+TSC22D1,6,Immune signaling,False,D1→D2,2,2,6,0,0,0,0,0,0,0,0,0
+ZNF438,6,Immune signaling,False,D1→D2,1,9,4,0,61,6,5,0,0,0,1,0
+ZNF608,6,Immune signaling,False,D1→D2,0,2,0,0,85,8,4,0,27,17,1,0
+IKZF2,4,Intermediate transition,False,D3→D4,229,8,93,4,136,13,311,109,106,132,36,50
+RUNX1,4,Intermediate transition,True,D3→D4,11,161,136,37,239,83,203,115,10,20,32,36
+STAT4,4,Intermediate transition,True,D3→D4,0,59,7,0,82,41,162,126,0,4,1,6
+ARID5B,4,Intermediate transition,False,D3→D4,191,7,169,50,121,28,202,49,190,156,66,62
+RFX7,4,Intermediate transition,False,D3→D4,0,28,5,5,0,0,167,15,0,0,0,0
+POU2AF1,4,Intermediate transition,True,D3→D4,50,2,48,9,8,13,113,11,17,10,52,39
+ZNF804A,4,Intermediate transition,False,D3→D4,4,23,52,6,11,4,60,58,0,0,0,0
+SCML4,4,Intermediate transition,False,D3→D4,1,14,0,0,0,0,72,11,22,34,0,1
+ZNF235,4,Intermediate transition,False,D3→D4,0,0,1,1,1,0,70,11,1,1,14,6
+THRB,4,Intermediate transition,False,D3→D4,1,1,0,1,4,0,61,11,0,1,0,0
+ZHX3,4,Intermediate transition,False,D3→D4,0,0,1,5,15,12,52,17,0,0,0,4
+POU2F1,4,Intermediate transition,False,D3→D4,2,1,4,29,15,3,39,1,7,4,0,0
+TSHZ2,4,Intermediate transition,False,D3→D4,2,2,0,3,15,9,32,1,0,0,1,1
+ESR2,4,Intermediate transition,False,D3→D4,19,1,10,3,11,4,26,4,23,12,4,1
+ZNF345,4,Intermediate transition,False,D3→D4,2,0,0,0,0,0,6,0,0,0,0,0
+BCL6,2,Late mixed GC,True,D4→D5,24,5,1,0,5,9,30,18,115,147,85,70
+RUNX2,2,Late mixed GC,False,D4→D5,8,3,0,2,0,0,74,8,139,112,96,57
+MBNL2,2,Late mixed GC,False,D4→D5,4,31,1,2,26,5,34,4,109,91,30,17
+MEF2B,2,Late mixed GC,True,D4→D5,1,1,3,3,9,3,20,7,101,70,66,78
+BATF,2,Late mixed GC,True,D4→D5,43,1,21,40,8,82,35,18,86,69,16,35
+SMAD3,2,Late mixed GC,False,D4→D5,6,26,33,2,105,62,121,30,63,83,8,16
+IRF8,2,Late mixed GC,True,D4→D5,1,0,48,4,82,37,62,33,65,76,55,54
+ZFAT,2,Late mixed GC,False,D4→D5,0,0,15,31,3,3,3,0,72,54,22,16
+AHRR,2,Late mixed GC,False,D4→D5,1,1,0,0,24,3,43,8,46,64,22,41
+NR4A3,2,Late mixed GC,False,D4→D5,0,13,19,2,48,3,67,11,47,52,16,12
+ZNF652,2,Late mixed GC,False,D4→D5,10,7,9,10,86,4,6,5,60,35,12,2
+ZNF565,2,Late mixed GC,False,D4→D5,1,0,0,0,54,4,1,1,50,42,0,0
+ATF5,2,Late mixed GC,False,D4→D5,3,35,1,8,0,0,15,11,55,32,0,0
+EGR1,2,Late mixed GC,False,D4→D5,5,1,0,0,3,0,55,26,52,32,28,27
+KDM5B,2,Late mixed GC,False,D4→D5,5,4,13,3,50,3,12,4,34,36,0,0
+E2F5,2,Late mixed GC,False,D4→D5,16,2,18,8,7,7,0,0,32,33,0,0
+EGR2,2,Late mixed GC,False,D4→D5,0,5,0,0,23,8,3,0,29,27,5,8
+ZNF737,2,Late mixed GC,False,D4→D5,3,4,19,0,0,2,1,0,20,29,20,13
+PLAGL1,2,Late mixed GC,False,D4→D5,2,2,3,1,6,3,6,0,19,22,1,4
+SOX2,2,Late mixed GC,False,D4→D5,1,1,0,0,0,0,9,1,23,15,3,1
+CREB5,2,Late mixed GC,False,D4→D5,0,0,4,1,16,8,0,0,10,20,0,0
+RORA,2,Late mixed GC,False,D4→D5,4,0,0,0,0,0,1,0,18,8,1,1
+ZBTB16,2,Late mixed GC,False,D4→D5,1,2,0,0,0,0,0,0,14,10,0,0
+PLAG1,2,Late mixed GC,False,D4→D5,3,4,2,12,1,0,0,0,16,7,0,0
+PPARG,2,Late mixed GC,False,D4→D5,1,3,0,0,0,0,0,0,9,14,0,0
+OVOL2,2,Late mixed GC,False,D4→D5,1,1,0,0,4,28,0,0,5,16,1,3
+NR5A2,2,Late mixed GC,False,D4→D5,3,2,0,0,0,0,0,0,7,11,0,0
+NFIA,2,Late mixed GC,False,D4→D5,2,1,0,0,0,0,0,0,10,6,0,0
+ZNF75D,2,Late mixed GC,False,D4→D5,1,0,3,0,1,0,0,0,3,9,0,0
+TRERF1,2,Late mixed GC,False,D4→D5,1,1,0,0,1,0,2,0,3,7,0,0
+KLF5,2,Late mixed GC,False,D4→D5,1,0,0,0,0,0,0,0,1,5,0,0
+PRDM1,1,Late mixed PB/GC,True,D5→D6,8,3,1,0,1,1,178,74,358,408,434,606
+IRF4,1,Late mixed PB/GC,True,D5→D6,75,1,189,17,25,26,14,33,244,239,307,420
+XBP1,1,Late mixed PB/GC,True,D5→D6,4,86,9,14,14,138,36,112,139,89,218,265
+AHR,1,Late mixed PB/GC,False,D5→D6,92,8,9,4,13,14,27,186,8,20,216,171
+ESR1,1,Late mixed PB/GC,False,D5→D6,0,0,3,0,2,3,6,14,81,62,105,150
+MYB,1,Late mixed PB/GC,False,D5→D6,0,1,0,0,0,0,0,0,4,1,121,90
+SPIB,1,Late mixed PB/GC,True,D5→D6,99,1,71,56,68,13,21,231,3,13,104,81
+SOX4,1,Late mixed PB/GC,False,D5→D6,1,3,0,0,3,1,30,11,4,7,53,41
+ZBED2,1,Late mixed PB/GC,False,D5→D6,1,1,0,0,0,0,7,99,1,1,42,51
+ARID5A,1,Late mixed PB/GC,False,D5→D6,7,5,10,11,37,1,32,26,0,0,42,49
+SATB1,1,Late mixed PB/GC,False,D5→D6,0,3,6,3,3,3,19,5,0,0,33,40
+HES1,1,Late mixed PB/GC,False,D5→D6,0,2,0,1,3,0,0,0,0,0,30,35
+TCF7L2,1,Late mixed PB/GC,False,D5→D6,1,2,2,3,8,4,10,3,8,6,21,15

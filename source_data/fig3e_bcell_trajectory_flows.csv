@@ -1,0 +1,12 @@
+time_index,time,state,next_time_index,next_time,next_state,value
+0,0,Naive,1.0,1.0,ActB,2780
+1,1,ActB,2.0,2.0,ActB,2774
+2,2,ActB,3.0,3.0,ActB,2718
+3,3,ActB,4.0,4.0,ActB,2241
+3,3,ActB,4.0,4.0,early PB,306
+4,4,ActB,5.0,5.0,GC,2009
+4,4,ActB,5.0,5.0,PB,257
+4,4,early PB,5.0,5.0,PB,326
+5,5,GC,6.0,6.0,GC,1696
+5,5,GC,6.0,6.0,PB,458
+5,5,PB,6.0,6.0,PB,594

@@ -1,0 +1,241 @@
+method,transition,mean,std,count,fraction,measure,k,dataset,interaction_type,random_baseline
+CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+Harissa (log1p),GLOBAL,0.0011498658489842,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+Harissa (raw),GLOBAL,0.0011498658489842,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+OTVelo_Correlation,GLOBAL,0.000383288616328,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+OTVelo_Granger,GLOBAL,0.0007665772326561,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+TRICOT,GLOBAL,0.02859333077807586,0.00034282376044458655,5,0.0001,recall,400,B-cell,signed,5e-05
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+Temporal CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,signed,5e-05
+CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.0075,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.0075,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.0025,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,0.005,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.1865,0.002236067977499794,5,0.0001,precision,400,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.0214641625143733,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+CoExpression (spearman),GLOBAL,0.0195477194327328,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+Harissa (log1p),GLOBAL,0.0233806055960138,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+Harissa (raw),GLOBAL,0.015331544653123802,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+OTVelo_Correlation,GLOBAL,0.0061326178612495,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+OTVelo_Granger,GLOBAL,0.0172479877347642,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+TRICOT,GLOBAL,0.11843618244538132,0.0013551298987860003,5,0.001,recall,4000,B-cell,signed,0.0005
+Temporal CoExpression (pearson),GLOBAL,0.016481410502108,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+Temporal CoExpression (spearman),GLOBAL,0.0134151015714833,0.0,5,0.001,recall,4000,B-cell,signed,0.0005
+CoExpression (pearson),GLOBAL,0.014000000000000002,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.012750000000000001,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.01525,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.01,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.004,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,0.01125,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.07725,0.0008838834764831852,5,0.001,precision,4000,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.01075,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.00875,0.0,5,0.001,precision,4000,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.05749329244921421,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+CoExpression (spearman),GLOBAL,0.054043694902261394,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+Harissa (log1p),GLOBAL,0.0781908777309313,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+Harissa (raw),GLOBAL,0.0594097355308547,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+OTVelo_Correlation,GLOBAL,0.0210808738980452,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+OTVelo_Granger,GLOBAL,,,0,0.005,recall,20000,B-cell,signed,0.0025
+TRICOT,GLOBAL,0.24131851284016861,0.004556139384321698,5,0.005,recall,20000,B-cell,signed,0.0025
+Temporal CoExpression (pearson),GLOBAL,0.0751245688003066,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+Temporal CoExpression (spearman),GLOBAL,0.0720582598696818,0.0,5,0.005,recall,20000,B-cell,signed,0.0025
+CoExpression (pearson),GLOBAL,0.0075,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.007049999999999999,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.0102,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.00775,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.00275,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,,,0,0.005,precision,20000,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.03148,0.0005943483826847685,5,0.005,precision,20000,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.0098,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.0094,0.0,5,0.005,precision,20000,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.0862399386738213,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+CoExpression (spearman),GLOBAL,0.0793407435799156,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+Harissa (log1p),GLOBAL,0.1257186661556151,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+Harissa (raw),GLOBAL,0.1008049060942889,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+OTVelo_Correlation,GLOBAL,0.036412418551169,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+OTVelo_Granger,GLOBAL,,,0,0.01,recall,40000,B-cell,signed,0.005
+TRICOT,GLOBAL,0.3028746646224607,0.004219657782912313,5,0.01,recall,40000,B-cell,signed,0.005
+Temporal CoExpression (pearson),GLOBAL,0.12035262552702179,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+Temporal CoExpression (spearman),GLOBAL,0.1100038328861632,0.0,5,0.01,recall,40000,B-cell,signed,0.005
+CoExpression (pearson),GLOBAL,0.005625,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.005175,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.0082,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.006575,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.002375,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,,,0,0.01,precision,40000,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.019755,0.0002752271788904575,5,0.01,precision,40000,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.00785,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.007174999999999999,0.0,5,0.01,precision,40000,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.1625143733231123,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+CoExpression (spearman),GLOBAL,0.1498658489842851,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+Harissa (log1p),GLOBAL,0.20620927558451513,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+Harissa (raw),GLOBAL,0.1682637025680337,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+OTVelo_Correlation,GLOBAL,0.0939057110003833,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+OTVelo_Granger,GLOBAL,,,0,0.025,recall,100000,B-cell,signed,0.0125
+TRICOT,GLOBAL,0.3916443081640475,0.005896917472575592,5,0.025,recall,100000,B-cell,signed,0.0125
+Temporal CoExpression (pearson),GLOBAL,0.21617477960904558,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+Temporal CoExpression (spearman),GLOBAL,0.1931774626293599,0.0,5,0.025,recall,100000,B-cell,signed,0.0125
+CoExpression (pearson),GLOBAL,0.00424,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.00391,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.00538,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.00439,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.00245,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,,,0,0.025,precision,100000,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.010218,0.00015385057685949713,5,0.025,precision,100000,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.00564,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.00504,0.0,5,0.025,precision,100000,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.2525871981602146,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+CoExpression (spearman),GLOBAL,0.22652357224990421,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+Harissa (log1p),GLOBAL,0.2901494825603679,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+Harissa (raw),GLOBAL,0.2510540436949022,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+OTVelo_Correlation,GLOBAL,0.1674971253353775,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+OTVelo_Granger,GLOBAL,,,0,0.05,recall,200000,B-cell,signed,0.025
+TRICOT,GLOBAL,0.4702951322345726,0.004901001093347826,5,0.05,recall,200000,B-cell,signed,0.025
+Temporal CoExpression (pearson),GLOBAL,0.3142966653890379,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+Temporal CoExpression (spearman),GLOBAL,0.286316596397087,0.0,5,0.05,recall,200000,B-cell,signed,0.025
+CoExpression (pearson),GLOBAL,0.003295,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+CoExpression (spearman),GLOBAL,0.002955,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+Harissa (log1p),GLOBAL,0.003785,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+Harissa (raw),GLOBAL,0.003275,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+OTVelo_Correlation,GLOBAL,0.002185,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+OTVelo_Granger,GLOBAL,,,0,0.05,precision,200000,B-cell,signed,0.000326125
+TRICOT,GLOBAL,0.006135,6.393355926272216e-05,5,0.05,precision,200000,B-cell,signed,0.000326125
+Temporal CoExpression (pearson),GLOBAL,0.0041,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+Temporal CoExpression (spearman),GLOBAL,0.003735,0.0,5,0.05,precision,200000,B-cell,signed,0.000326125
+CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+GRNBoost2,GLOBAL,0.00321962437715594,0.001661899838150945,5,0.0001,recall,400,B-cell,unsigned,0.0001
+Harissa (log1p),GLOBAL,0.0011498658489842,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+Harissa (raw),GLOBAL,0.0011498658489842,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+OTVelo_Correlation,GLOBAL,0.000383288616328,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+OTVelo_Granger,GLOBAL,0.0007665772326561,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+TRICOT,GLOBAL,0.028976619394403956,0.00034282376044458737,5,0.0001,recall,400,B-cell,unsigned,0.0001
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+Temporal CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,recall,400,B-cell,unsigned,0.0001
+Temporal GRNBoost2,GLOBAL,0.0019164430816404,0.0006638753574430431,5,0.0001,recall,400,B-cell,unsigned,0.0001
+CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,0.020999999999999998,0.010839741694339398,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.0075,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.0075,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.0025,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,0.005,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.189,0.002236067977499794,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.0,0.0,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.0125,0.004330127018922193,5,0.0001,precision,400,B-cell,unsigned,0.00065225
+CoExpression (pearson),GLOBAL,0.0214641625143733,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+CoExpression (spearman),GLOBAL,0.0195477194327328,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+GRNBoost2,GLOBAL,0.015178229206592519,0.006172017933492993,5,0.001,recall,4000,B-cell,unsigned,0.001
+Harissa (log1p),GLOBAL,0.0237638942123418,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+Harissa (raw),GLOBAL,0.0157148332694518,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+OTVelo_Correlation,GLOBAL,0.0061326178612495,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+OTVelo_Granger,GLOBAL,0.0172479877347642,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+TRICOT,GLOBAL,0.12541203526255265,0.00198053057612322,5,0.001,recall,4000,B-cell,unsigned,0.001
+Temporal CoExpression (pearson),GLOBAL,0.0168646991184361,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+Temporal CoExpression (spearman),GLOBAL,0.0134151015714833,0.0,5,0.001,recall,4000,B-cell,unsigned,0.001
+Temporal GRNBoost2,GLOBAL,0.025527021847451082,0.00875963345964442,5,0.001,recall,4000,B-cell,unsigned,0.001
+CoExpression (pearson),GLOBAL,0.014000000000000002,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.012750000000000001,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,0.0099,0.004025698697120787,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.0155,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.01025,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.004,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,0.01125,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.08180000000000001,0.00129180106827638,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.011,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.00875,0.0,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.01665,0.005713470924053082,5,0.001,precision,4000,B-cell,unsigned,0.00065225
+CoExpression (pearson),GLOBAL,0.06094288999616711,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+CoExpression (spearman),GLOBAL,0.05749329244921421,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+GRNBoost2,GLOBAL,0.044078190877730884,0.006622135892361446,5,0.005,recall,20000,B-cell,unsigned,0.005
+Harissa (log1p),GLOBAL,0.088922958988118,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+Harissa (raw),GLOBAL,0.0689919509390571,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+OTVelo_Correlation,GLOBAL,0.024530471444998,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+OTVelo_Granger,GLOBAL,,,0,0.005,recall,20000,B-cell,unsigned,0.005
+TRICOT,GLOBAL,0.26285933307780757,0.0045786548590319495,5,0.005,recall,20000,B-cell,unsigned,0.005
+Temporal CoExpression (pearson),GLOBAL,0.0793407435799156,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+Temporal CoExpression (spearman),GLOBAL,0.076657723265619,0.0,5,0.005,recall,20000,B-cell,unsigned,0.005
+Temporal GRNBoost2,GLOBAL,0.0610195477194327,0.0098967169275094,5,0.005,recall,20000,B-cell,unsigned,0.005
+CoExpression (pearson),GLOBAL,0.00795,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.0075,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,0.00575,0.0008638576271585499,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.0116,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.009,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.0032,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,,,0,0.005,precision,20000,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.03429,0.0005972855263607196,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.01035,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.01,0.0,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.00796,0.0012910267231935981,5,0.005,precision,20000,B-cell,unsigned,0.00065225
+CoExpression (pearson),GLOBAL,0.0935224223840552,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+CoExpression (spearman),GLOBAL,0.0908394020697585,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+GRNBoost2,GLOBAL,0.06025297048677648,0.0037101862906339807,5,0.01,recall,40000,B-cell,unsigned,0.01
+Harissa (log1p),GLOBAL,0.1517822920659256,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+Harissa (raw),GLOBAL,0.1238022230739747,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+OTVelo_Correlation,GLOBAL,0.0482943656573399,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+OTVelo_Granger,GLOBAL,,,0,0.01,recall,40000,B-cell,unsigned,0.01
+TRICOT,GLOBAL,0.3381372173246454,0.00413170194809104,5,0.01,recall,40000,B-cell,unsigned,0.01
+Temporal CoExpression (pearson),GLOBAL,0.1276351092372556,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+Temporal CoExpression (spearman),GLOBAL,0.12035262552702179,0.0,5,0.01,recall,40000,B-cell,unsigned,0.01
+Temporal GRNBoost2,GLOBAL,0.08455346876197772,0.011781371838060944,5,0.01,recall,40000,B-cell,unsigned,0.01
+CoExpression (pearson),GLOBAL,0.0061,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.005925,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,0.00393,0.00024199690080660131,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.0099,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.008075,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.00315,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,,,0,0.01,precision,40000,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.022054999999999998,0.00026949025956423783,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.008325,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.00785,0.0,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.005515,0.0007684399781375252,5,0.01,precision,40000,B-cell,unsigned,0.00065225
+CoExpression (pearson),GLOBAL,0.1874281333844384,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+CoExpression (spearman),GLOBAL,0.181678804139517,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+GRNBoost2,GLOBAL,0.09697201993100799,0.006048192348815445,5,0.025,recall,100000,B-cell,unsigned,0.025
+Harissa (log1p),GLOBAL,0.2617861249520889,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+Harissa (raw),GLOBAL,0.21847451130701406,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+OTVelo_Correlation,GLOBAL,0.1376006132617861,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+OTVelo_Granger,GLOBAL,,,0,0.025,recall,100000,B-cell,unsigned,0.025
+TRICOT,GLOBAL,0.46193944039862017,0.0032114005466697257,5,0.025,recall,100000,B-cell,unsigned,0.025
+Temporal CoExpression (pearson),GLOBAL,0.2430049827520122,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+Temporal CoExpression (spearman),GLOBAL,0.2226906860866232,0.0,5,0.025,recall,100000,B-cell,unsigned,0.025
+Temporal GRNBoost2,GLOBAL,0.12771176696052125,0.008982375061361137,5,0.025,recall,100000,B-cell,unsigned,0.025
+CoExpression (pearson),GLOBAL,0.00489,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.00474,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,0.00253,0.00015779733838059494,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.00683,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.0057,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.0035900000000000003,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,,,0,0.025,precision,100000,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.012052,8.378544026261357e-05,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.00634,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.00581,0.0,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.0033320000000000003,0.00023435016535091246,5,0.025,precision,100000,B-cell,unsigned,0.00065225
+CoExpression (pearson),GLOBAL,0.3043311613645075,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+CoExpression (spearman),GLOBAL,0.2909160597930241,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+GRNBoost2,GLOBAL,,,0,0.05,recall,200000,B-cell,unsigned,0.05
+Harissa (log1p),GLOBAL,0.3775392870831736,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+Harissa (raw),GLOBAL,0.3300114986584898,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+OTVelo_Correlation,GLOBAL,0.2629359908010732,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+OTVelo_Granger,GLOBAL,,,0,0.05,recall,200000,B-cell,unsigned,0.05
+TRICOT,GLOBAL,0.5836719049444231,0.007995955422249292,5,0.05,recall,200000,B-cell,unsigned,0.05
+Temporal CoExpression (pearson),GLOBAL,0.371023380605596,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+Temporal CoExpression (spearman),GLOBAL,0.3453430433116136,0.0,5,0.05,recall,200000,B-cell,unsigned,0.05
+Temporal GRNBoost2,GLOBAL,0.1730931391337677,0.008717604460532099,5,0.05,recall,200000,B-cell,unsigned,0.05
+CoExpression (pearson),GLOBAL,0.00397,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+CoExpression (spearman),GLOBAL,0.0037950000000000006,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+GRNBoost2,GLOBAL,,,0,0.05,precision,200000,B-cell,unsigned,0.00065225
+Harissa (log1p),GLOBAL,0.004925,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+Harissa (raw),GLOBAL,0.004305,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+OTVelo_Correlation,GLOBAL,0.00343,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+OTVelo_Granger,GLOBAL,,,0,0.05,precision,200000,B-cell,unsigned,0.00065225
+TRICOT,GLOBAL,0.007614,0.00010430723848324258,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+Temporal CoExpression (pearson),GLOBAL,0.00484,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+Temporal CoExpression (spearman),GLOBAL,0.004505,0.0,5,0.05,precision,200000,B-cell,unsigned,0.00065225
+Temporal GRNBoost2,GLOBAL,0.002258,0.00011372115018764106,5,0.05,precision,200000,B-cell,unsigned,0.00065225

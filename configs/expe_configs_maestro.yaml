@@ -1,0 +1,40 @@
+defaults:
+  - override hydra/launcher: submitit_slurm
+
+hydra:
+  run:
+    dir: outputs/${now:%Y-%m-%d_%H-%M-%S}
+  sweep:
+    dir: multirun/${now:%Y-%m-%d_%H-%M-%S}
+  job:
+    chdir: True
+
+  launcher:
+    _target_: hydra_plugins.hydra_submitit_launcher.submitit_launcher.SlurmLauncher
+    submitit_folder: ${hydra.sweep.dir}/.submitit
+    array_parallelism: 50
+    cpus_per_task: 10
+    timeout_min: 600
+    tasks_per_node: 1
+    mem_gb: 128
+    name: ${hydra.job.name}
+    partition: ml4ig
+    additional_parameters:
+      output: ${hydra.sweep.dir}/slurm_%j.out
+      error: ${hydra.sweep.dir}/slurm_%j.err
+
+base_dir: "/pasteur/appa/homes/cweinrei/ml4ig_hot/temporalGRN/data"
+
+wandb:
+  project: "testMestro"
+  entity: "clementw-institut-pasteur"
+
+dataset: "CADstanford"
+seed: 1
+dropout: 0
+device: "cpu"
+experiment_seed: 8686
+save_interactions_csv: False
+
+model:
+  name: "iOTModel"

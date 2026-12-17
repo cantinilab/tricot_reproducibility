@@ -1,0 +1,1513 @@
+gamma,epsilon0,value,n,metric,status,dataset,reference_cost
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.0003333333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.010333333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.04933333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.0705,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.07791666666666668,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,8.333333333333333e-05,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.0027500000000000003,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.020666666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.0665,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.07883333333333332,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.07741666666666668,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,8.333333333333333e-05,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.00175,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.03575,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.076,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.0775,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.07608333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.00016666666666666666,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.07291666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.07858333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.07541666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.0705,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.05741666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.07508333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.071,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.06216666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,8.333333333333333e-05,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.025333333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.06583333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.06483333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.05816666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.05125,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.00015,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.0021249999999999997,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.008525,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.013808333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.016408333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.018625,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,0.0003416666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.0031249999999999997,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.011183333333333332,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.016566666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.018991666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.01995,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,0.0011833333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.001825,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.013941666666666666,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.018433333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.019858333333333335,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.0205,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.0015833333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.00023333333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.018483333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.019766666666666665,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.02035,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.02074166666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.00095,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,4.1666666666666665e-05,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.017258333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.02035,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.020633333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.020458333333333332,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,0.001,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.012791666666666666,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.019366666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.020466666666666664,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.020116666666666668,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.019508333333333332,3,Precision - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.0010783333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.00153,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.00375,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.004693333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.0052833333333333335,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.005753333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,0.0009816666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.0019283333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.004295,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.0052633333333333325,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.0058449999999999995,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.006186666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,0.00145,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.0019916666666666668,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.004916666666666666,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.005745,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.006156666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.00648,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.0018866666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.0006266666666666666,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.005801666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.006085,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.006430000000000001,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.006801666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.00158,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,0.0007300000000000001,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.005733333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.006351666666666668,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.006846666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.007215,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,0.0015199999999999999,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.004945000000000001,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.006343333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.006923333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.007333333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.007493333333333334,3,Precision - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,2.319539608220079,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,2.5934464949549856,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,2.2823496567987607,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,2.0954995024361893,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,2.2725948941347873,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,2.3883231599195587,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,2.567465033280936,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,2.5143017667116596,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,2.3347168541208885,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,2.3234501086678767,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,2.423000642536793,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,2.5037484315133742,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,2.596872530010472,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,2.502937439162967,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,2.3108215357460264,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,2.410059563850531,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,2.49231044673633,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,2.537930708867334,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,2.8042013945635738,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,2.366554757523354,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,2.4480609172647294,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,2.464748782891291,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,2.546446617496459,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,2.592241612913067,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,2.6864898521987235,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,2.2184960033920222,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,2.4226934028738882,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,2.5444432370360244,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,2.590166075468933,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,2.6670108478594248,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,2.581785858366532,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,2.3984830217868756,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,2.4647161388993344,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,2.610514579754318,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,2.6902335607916794,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,2.7136830091637574,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.0005110514884374334,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.015842596141561232,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.07563562028874403,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.10808738980452276,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.11945828542225623,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,0.00012776287210933333,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.004216174779608966,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.031685192283122464,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.10195477194327324,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.12086367701545926,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.11869170818960002,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,0.00012776287210933333,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.0026830203142966,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.054810272134917536,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.11651973936374083,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.11881947106170941,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.11664750223585023,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.00025552574421866666,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.11179251309569438,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.12048038839913117,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.1156253992589753,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.1080873898045228,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.08802861888335246,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.11511434777053786,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.10885396703717894,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.09531110259358623,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,0.00012776287210933333,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.0388399131212469,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.10093266896639834,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.09939951450108597,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.08917848473233674,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.0785741663472594,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.0022997316979685,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.03257953238788803,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.13070141816788036,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.2117030790852178,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.25156509518333964,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.2855500191644308,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,0.005238277756483933,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.047911077041011836,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.1714577743707678,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.2539925897534176,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.2911715855372428,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.3058643158298198,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,0.018142327839529765,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.027980068991950897,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.21374728503896767,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.28261147310591545,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.30445892423661686,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.31429666538903794,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.024274945700779302,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.0035773604190622,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.2833780503385716,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.3030535326434138,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.31199693369106934,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.31800178868020956,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.014564967420467602,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,0.0006388143605467666,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.26459690813849496,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.31199693369106934,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.31634087134278777,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.3136578510284911,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,0.015331544653123733,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.19611600868787527,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.2969209147821643,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.3137856139006005,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.30841957327200714,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.2990928836080235,3,Recall - top 1%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.08266257825475913,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,1.0,0.11728631659639703,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,3.0,0.28746646224607125,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,6.0,0.35978024785997187,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,12.0,0.4050083045866871,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,24.0,0.44103743452152805,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,0.1,0.07525233167241593,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,1.0,0.14782164303053527,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,3.0,0.3292449214258336,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,6.0,0.4034751501213747,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,12.0,0.4480643924875431,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.25,24.0,0.4742557812699629,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,0.1,0.11115369873514751,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,1.0,0.15267663217069116,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,3.0,0.3769004727226268,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,6.0,0.44039862016098114,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,12.0,0.4719560495719944,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.5,24.0,0.4967420467612112,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,0.1,0.14462757122780115,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,1.0,0.0480388399131212,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,3.0,0.4447425578126996,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,6.0,0.46646224607129166,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,12.0,0.4929091605979303,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+1.0,24.0,0.5214002810783187,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,0.1,0.12111920275967798,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,1.0,0.05596013798390179,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,3.0,0.4395042800562156,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,6.0,0.48690430560879006,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,12.0,0.5248498786252714,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+2.0,24.0,0.5530854733614412,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,0.1,0.11651973936374087,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,1.0,0.379072441548486,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,3.0,0.4862654912482432,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,6.0,0.5307269707423022,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,12.0,0.562156637281206,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+6.0,24.0,0.5744218730037051,3,Recall - top 5%,complete,B-cell,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.00825,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.004666666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.005750000000000001,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.0030833333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.0065,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.008749999999999999,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.007166666666666666,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.006416666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Precision - top 0.1%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.008,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.012166666666666666,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.013416666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.008583333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Precision - top 0.1%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.014416666666666668,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.01525,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.014916666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.009916666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.00025,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.011333333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.014416666666666668,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.013083333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.014416666666666666,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.013333333333333334,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.0003333333333333333,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.018416666666666665,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.015416666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.01375,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.012166666666666666,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.005666666666666667,3,Precision - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,1.6666666666666667e-05,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,8.333333333333334e-06,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.005908333333333332,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.004016666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.0044666666666666665,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.004533333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.00035833333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.00012499999999999998,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.0064,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.0054333333333333326,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.005883333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.005866666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.0010416666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Precision - top 1%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.007741666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.006283333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.008058333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.006641666666666666,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Precision - top 1%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,0.0006833333333333332,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.007375,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.007933333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.008308333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.00675,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.0009916666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.005483333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.00795,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.0074,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.007025,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.006408333333333333,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.0011166666666666666,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.011066666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.00795,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.0064,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.005908333333333334,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.004691666666666667,3,Precision - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,0.0006749999999999999,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,0.0006116666666666666,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.003663333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.0027116666666666665,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.0028816666666666665,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.0031683333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.0012416666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.0006516666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.00324,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.0029033333333333337,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.0033933333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.0035283333333333334,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.0014666666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Precision - top 5%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.0035583333333333335,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.0035533333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.004164999999999999,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.003986666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Precision - top 5%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,0.0009533333333333334,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.0038516666666666664,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.0042383333333333335,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.004026666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.003928333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.0012916666666666667,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.0031566666666666666,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.004118333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.003905,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.003968333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.0040349999999999995,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.0015133333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.004358333333333333,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.003955,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.003831666666666666,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.0040683333333333335,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.003933333333333334,3,Precision - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,2.3850070259450757,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,2.3880529136428517,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,2.9711717095224657,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,1.762189216657507,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,1.902512225209053,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,2.0624655888378824,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,2.462868866809343,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,2.4349616709831676,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,1.619250477733445,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,1.824455105781303,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,1.9566891786471323,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,2.1409273787118654,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,2.586661626069241,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Mean per-TF AUPRC / random,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,1.8941486174738333,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,2.0069989456906456,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,2.162645824964746,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,2.180193501010686,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Mean per-TF AUPRC / random,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,2.3360284926783916,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,2.1324220207226467,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,2.2081896795233864,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,2.1522304238504852,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,2.1802175167006044,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,2.598243218359553,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,2.783782767989496,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,2.203066500847297,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,2.1790548747910043,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,2.221644404172943,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,2.214460498279411,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,2.6490272719656467,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,2.221400889609884,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,2.1903441924349116,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,2.1820243412690785,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,2.1858664249181254,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,2.1223860183951575,3,Mean per-TF AUPRC / random,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.0126485243388271,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.0071547208381244,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.008815638175546134,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.004727226268046467,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.0099655040245304,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.013415101571483267,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.010987607001405332,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.009837741152421033,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Recall - top 0.1%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.012265235722499,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.018653379327967266,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.0205698224096077,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.013159575827264567,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Recall - top 0.1%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,0.00012776287210933333,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.022102976874920067,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.023380605596013765,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.0228695541075763,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.015203781781014366,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.000383288616328,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.017375750606873568,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.0221029768749201,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.02005877092117027,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.022102976874920133,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.020442059537498367,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.0005110514884373666,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.02823559473616963,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.0236361313402325,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.021080873898045197,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.018653379327967234,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.008687875303436733,3,Recall - top 0.1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,0.0002555257442187,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,0.00012776287210933333,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.09058387632553977,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.061581704356713896,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.06848089945061964,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.06950300242749453,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.005493803500702633,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.0019164430816403998,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.09812188577999226,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.08330139261530593,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.09020058770921167,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.08994506196499297,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.015970359013670568,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Recall - top 1%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.11869170818960002,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.09633320557046117,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.12354669732975594,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.10182700907116386,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Recall - top 1%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,0.010476555512967866,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.113070141816788,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.12163025424811547,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.12737958349303688,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.10348792640858563,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.015203781781014369,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.08406796984796217,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.12188577999233417,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.11345343043311606,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.10770410118819466,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.09824964865210163,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.017120224862654864,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.16966909416123668,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.12188577999233415,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.0981218857799923,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.09058387632553977,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.07193049699757244,3,Recall - top 1%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,0.0517439632042928,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,1.0,0.046888974064136925,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,3.0,0.2808227928963843,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,6.0,0.20787019292193687,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,12.0,0.22090200587709208,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,24.0,0.24287721987990285,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,0.1,0.09518333972147686,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,1.0,0.04995528299476167,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,3.0,0.2483710233806056,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,6.0,0.2225629232145138,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,12.0,0.2601252076146671,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.25,24.0,0.27047400025552576,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,0.1,0.11243132745624113,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,1.0,,1,Recall - top 5%,failed,B-cell,Heat diffusion w/ stationary
+0.5,3.0,0.27277373195349436,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,6.0,0.2723904433371662,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,12.0,0.31927941740130317,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.5,24.0,0.3056087900856011,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,0.1,,2,Recall - top 5%,failed,B-cell,Heat diffusion w/ stationary
+1.0,1.0,0.07308036284655674,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,3.0,0.2952599974447425,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,6.0,0.3249009837741152,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,12.0,0.30867509901622586,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+1.0,24.0,0.3011370895617733,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,0.1,0.09901622588475785,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,1.0,0.2419828797751373,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,3.0,0.3157020569822409,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,6.0,0.2993484093522422,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,12.0,0.30420339849239814,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+2.0,24.0,0.30931391337677266,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,0.1,0.1160086878753034,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,1.0,0.3340999105659895,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,3.0,0.30318129551552314,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,6.0,0.29372684297943014,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,12.0,0.31186917081896,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+6.0,24.0,0.30152037817810146,3,Recall - top 5%,complete,B-cell,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,1.0,0.0004166666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,3.0,0.008666666666666668,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,6.0,0.007583333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,12.0,0.0030833333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,24.0,0.0015833333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,1.0,0.0004166666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,3.0,0.013416666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,6.0,0.004916666666666666,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,12.0,0.002,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.25,24.0,0.0025833333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,3.0,0.013083333333333334,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,6.0,0.002916666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,12.0,0.0027500000000000003,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.5,24.0,0.0030000000000000005,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,0.1,8.333333333333333e-05,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,1.0,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,3.0,0.00375,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,6.0,0.0026666666666666666,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,12.0,0.0025,3,Precision - top 0.1%,complete,B-cell,Euclidean
+1.0,24.0,0.004166666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,0.1,0.0,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,1.0,0.002,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,3.0,0.0018333333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,6.0,0.002916666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,12.0,0.00425,3,Precision - top 0.1%,complete,B-cell,Euclidean
+2.0,24.0,0.005916666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,0.1,0.00016666666666666666,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,1.0,0.009416666666666665,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,3.0,0.003833333333333333,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,6.0,0.005666666666666667,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,12.0,0.007,3,Precision - top 0.1%,complete,B-cell,Euclidean
+6.0,24.0,0.0135,3,Precision - top 0.1%,complete,B-cell,Euclidean
+0.1,0.1,0.0,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,1.0,0.0010583333333333332,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,3.0,0.005741666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,6.0,0.005141666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,12.0,0.0036000000000000003,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,24.0,0.003566666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,0.1,0.00011666666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,1.0,0.0009666666666666668,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,3.0,0.00735,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,6.0,0.004808333333333334,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,12.0,0.0037916666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.25,24.0,0.003783333333333333,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,0.1,0.0009666666666666666,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,1.0,5.833333333333333e-05,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,3.0,0.008641666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,6.0,0.0038833333333333337,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,12.0,0.004366666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+0.5,24.0,0.004166666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,0.1,0.0014000000000000002,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,1.0,0.00045000000000000004,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,3.0,0.0048,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,6.0,0.0039250000000000005,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,12.0,0.004091666666666666,3,Precision - top 1%,complete,B-cell,Euclidean
+1.0,24.0,0.004841666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,0.1,0.002333333333333333,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,1.0,0.001675,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,3.0,0.004033333333333333,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,6.0,0.004108333333333333,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,12.0,0.004816666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+2.0,24.0,0.0059833333333333336,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,0.1,0.0013916666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,1.0,0.007333333333333333,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,3.0,0.004491666666666667,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,6.0,0.005466666666666666,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,12.0,0.0066166666666666665,3,Precision - top 1%,complete,B-cell,Euclidean
+6.0,24.0,0.007233333333333334,3,Precision - top 1%,complete,B-cell,Euclidean
+0.1,0.1,0.00047999999999999996,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,1.0,0.00106,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,3.0,0.0030933333333333334,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,6.0,0.0033666666666666667,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,12.0,0.0030666666666666668,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,24.0,0.003335,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,0.1,0.0009966666666666668,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,1.0,0.0012900000000000001,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,3.0,0.0033966666666666663,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,6.0,0.0033866666666666663,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,12.0,0.0033733333333333337,3,Precision - top 5%,complete,B-cell,Euclidean
+0.25,24.0,0.003541666666666667,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,0.1,0.0014433333333333331,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,1.0,0.00036500000000000004,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,3.0,0.004085,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,6.0,0.0033383333333333333,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,12.0,0.00388,3,Precision - top 5%,complete,B-cell,Euclidean
+0.5,24.0,0.0035600000000000002,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,0.1,0.0017800000000000001,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,1.0,0.0009066666666666667,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,3.0,0.0034183333333333336,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,6.0,0.0036816666666666664,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,12.0,0.003575,3,Precision - top 5%,complete,B-cell,Euclidean
+1.0,24.0,0.003748333333333333,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,0.1,0.0023566666666666666,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,1.0,0.0020733333333333333,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,3.0,0.003545,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,6.0,0.00353,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,12.0,0.0037983333333333337,3,Precision - top 5%,complete,B-cell,Euclidean
+2.0,24.0,0.0038666666666666663,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,0.1,0.0017566666666666668,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,1.0,0.0040283333333333326,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,3.0,0.00371,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,6.0,0.0038566666666666667,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,12.0,0.004106666666666667,3,Precision - top 5%,complete,B-cell,Euclidean
+6.0,24.0,0.004228333333333333,3,Precision - top 5%,complete,B-cell,Euclidean
+0.1,0.1,2.472187038367757,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,1.0,2.4255613585975584,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,3.0,2.5317687147868444,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,6.0,2.6090054947558574,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,12.0,2.147200528307876,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,24.0,2.408570060398388,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,0.1,2.4188253836205216,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,1.0,2.575372245356855,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,3.0,2.7365923894400175,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,6.0,2.1616148591558635,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,12.0,2.359868842000583,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.25,24.0,2.4122816898149835,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,0.1,2.579408293352536,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,1.0,2.241658303509587,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,3.0,2.632502901955306,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,6.0,2.2966705671497976,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,12.0,2.399057511619006,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.5,24.0,2.429916750019991,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,0.1,2.695683631102366,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,1.0,2.270095907470296,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,3.0,2.2296325496622407,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,6.0,2.3770124507121166,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,12.0,2.4283075052073806,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+1.0,24.0,2.430858591838814,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,0.1,2.5542180357284736,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,1.0,2.2671020299976803,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,3.0,2.3345233751480747,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,6.0,2.4019304184629835,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,12.0,2.444845066605272,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+2.0,24.0,2.408010421161961,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,0.1,2.66085377919261,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,1.0,2.258129986608269,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,3.0,2.425538349282846,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,6.0,2.4288931330497876,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,12.0,2.4000482454329166,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+6.0,24.0,2.3669709754657178,3,Mean per-TF AUPRC / random,complete,B-cell,Euclidean
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,1.0,0.0006388143605468,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,3.0,0.013287338699373935,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,6.0,0.011626421361952168,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,12.0,0.004727226268046433,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,24.0,0.002427494570077867,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,1.0,0.0006388143605467666,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,3.0,0.020569822409607735,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,6.0,0.007538009454452501,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,12.0,0.0030663089306247004,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.25,24.0,0.003960649035390266,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,3.0,0.02005877092117027,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,6.0,0.004471700523827733,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,12.0,0.004216174779608999,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.5,24.0,0.0045994633959371,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,0.1,0.00012776287210933333,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,1.0,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,3.0,0.005749329244921366,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,6.0,0.004088411907499634,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,12.0,0.0038328861632809,3,Recall - top 0.1%,complete,B-cell,Euclidean
+1.0,24.0,0.0063881436054682335,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,0.1,0.0,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,1.0,0.0030663089306247004,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,3.0,0.0028107831864059665,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,6.0,0.004471700523827733,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,12.0,0.0065159064775776,3,Recall - top 0.1%,complete,B-cell,Euclidean
+2.0,24.0,0.009071163919764834,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,0.1,0.0002555257442187,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,1.0,0.014437204548358234,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,3.0,0.005877092117030767,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,6.0,0.008687875303436733,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,12.0,0.010732081257186601,3,Recall - top 0.1%,complete,B-cell,Euclidean
+6.0,24.0,0.0206975852817171,3,Recall - top 0.1%,complete,B-cell,Euclidean
+0.1,0.1,0.0,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,1.0,0.0162258847578893,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,3.0,0.08802861888335246,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,6.0,0.07882969209147817,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,12.0,0.05519356075124563,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,24.0,0.05468250926280816,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,0.1,0.0017886802095310333,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,1.0,0.014820493164686298,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,3.0,0.1126868532004599,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,6.0,0.0737191772071036,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,12.0,0.05813210680976103,3,Recall - top 1%,complete,B-cell,Euclidean
+0.25,24.0,0.058004343937651665,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,0.1,0.014820493164686302,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,1.0,0.0008943401047655,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,3.0,0.13249009837741146,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,6.0,0.05953749840296407,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,12.0,0.06694774498530723,3,Recall - top 1%,complete,B-cell,Euclidean
+0.5,24.0,0.06388143605468244,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,0.1,0.021464162514373265,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,1.0,0.006899195093905634,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,3.0,0.0735914143349942,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,6.0,0.0601763127635109,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,12.0,0.06273157020569817,3,Recall - top 1%,complete,B-cell,Euclidean
+1.0,24.0,0.074230228695541,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,0.1,0.035773604190622164,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,1.0,0.025680337293982298,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,3.0,0.06183723010093264,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,6.0,0.0629870959499169,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,12.0,0.07384694007921294,3,Recall - top 1%,complete,B-cell,Euclidean
+2.0,24.0,0.09173374217452407,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,0.1,0.021336399642263932,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,1.0,0.11243132745624113,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,3.0,0.0688641880669477,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,6.0,0.08381244410374343,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,12.0,0.10144372045483575,3,Recall - top 1%,complete,B-cell,Euclidean
+6.0,24.0,0.1108981729909288,3,Recall - top 1%,complete,B-cell,Euclidean
+0.1,0.1,0.03679570716749706,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,1.0,0.0812571866615561,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,3.0,0.23712789063498144,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,6.0,0.25808100166091724,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,12.0,0.23508368468123156,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,24.0,0.2556535070908394,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,0.1,0.07640219752140023,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,1.0,0.09888846301264848,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,3.0,0.26038073335888584,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,6.0,0.2596141561262297,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,12.0,0.2585920531493548,3,Recall - top 5%,complete,B-cell,Euclidean
+0.25,24.0,0.27149610323240064,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,0.1,0.11064264724671007,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,1.0,0.027980068991950904,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,3.0,0.31314679954005364,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,6.0,0.2559090328350581,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,12.0,0.29743196627060176,3,Recall - top 5%,complete,B-cell,Euclidean
+0.5,24.0,0.2729014948256037,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,0.1,0.13645074741280183,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,1.0,0.0695030024274945,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,3.0,0.26204165069630764,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,6.0,0.28222818448958725,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,12.0,0.27405136067458796,3,Recall - top 5%,complete,B-cell,Euclidean
+1.0,24.0,0.2873386993739619,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,0.1,0.18065670116264207,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,1.0,0.15893701290405007,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,3.0,0.27175162897661936,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,6.0,0.2706017631276351,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,12.0,0.2911715855372428,3,Recall - top 5%,complete,B-cell,Euclidean
+2.0,24.0,0.2964098632937268,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,0.1,0.1346620672032707,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,1.0,0.3088028618883352,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,3.0,0.28440015331544655,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,6.0,0.29564328606107065,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,12.0,0.3148077168774754,3,Recall - top 5%,complete,B-cell,Euclidean
+6.0,24.0,0.32413440654145903,3,Recall - top 5%,complete,B-cell,Euclidean
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.0005,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.00125,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.0006666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.0007500000000000001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.0003333333333333333,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.0006666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.00016666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.0007500000000000001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.0003333333333333333,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.0007500000000000001,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.00025,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.0,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,0.00044999999999999993,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.0007083333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.0013416666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.0012916666666666667,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,8.333333333333334e-06,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,5.833333333333333e-05,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,0.0007416666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.001075,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.0012416666666666667,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.001075,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.00023333333333333336,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,0.0001,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.0005833333333333333,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.0010833333333333335,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.001075,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.000775,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.0,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.00014166666666666665,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.0005583333333333333,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.0009916666666666667,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.0008249999999999999,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.00065,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,6.666666666666666e-05,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.00024166666666666664,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.0006,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.0009083333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.00065,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.000575,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.00019166666666666667,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.0002833333333333333,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.0007916666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.0006749999999999999,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.00055,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.000475,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.0006833333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.00022666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,0.000565,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.0007583333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.0010166666666666666,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.0010516666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,0.0005066666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,0.00030333333333333335,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,0.0007916666666666666,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.0009816666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.001065,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.0010983333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.0005766666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,0.0002866666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.0007866666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.0010016666666666665,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.0010833333333333335,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.0010783333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.00022,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.00043666666666666664,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.0008183333333333332,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.0010683333333333332,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.001085,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.000985,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,0.0003533333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.000435,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.0008449999999999999,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.0010566666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.0009916666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.0008933333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.0006166666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.000525,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.00099,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.0009583333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.0008466666666666666,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.0007433333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,1.3613743690382183,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,1.344747474727356,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,1.2434158160399291,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,1.2958603563683975,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,1.3752915602552,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,1.3975489427213568,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,1.3254881684929296,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,1.3546410633660024,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,1.3203387538382543,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,1.2986793530751173,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,1.4000089132804663,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,1.4263806704685444,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,1.3300281102244274,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,1.3572390251057092,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,1.2772525841512963,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,1.3668427151131228,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,1.4242334220446837,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,1.4308624179219167,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,1.3916961708600473,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,1.310297444283207,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,1.33314337890113,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,1.4409624247621524,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,1.4305522458669764,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,1.4331219138508218,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,1.3202010139428448,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,1.2958068703553411,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,1.325039997640013,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,1.426622920716847,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,1.4338360972237911,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,1.435272846088982,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,1.3452344231126643,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,1.3900482329871622,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,1.4209609631423177,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,1.4326847905377198,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,1.436409083434927,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,1.440175296178338,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.0008620689655172001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.0021551724137931,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.0017241379310344001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.0011494252873562665,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.0012931034482758,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.0017241379310344001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.0005747126436781333,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.0011494252873562665,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.0017241379310344001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.0017241379310344001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.00028735632183906663,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.0012931034482758,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.0017241379310344001,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.0005747126436781333,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.0012931034482758,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.00043103448275860003,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.0,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,0.0077586206896551,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.0122126436781609,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.023132183908045934,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.022270114942528663,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,0.00014367816091953332,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,0.0010057471264367666,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,0.012787356321839033,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.018534482758620668,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.02140804597701147,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.0185344827586206,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.0040229885057470995,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,0.0017241379310344333,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.010057471264367767,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.018678160919540165,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.018534482758620633,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.0133620689655172,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.0,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.0024425287356321665,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.009626436781609167,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.017097701149425267,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.0142241379310344,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.0112068965517241,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,0.0011494252873563,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.004166666666666634,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.010344827586206867,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.015660919540229867,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.0112068965517241,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.0099137931034482,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.0033045977011493667,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.004885057471264333,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.013649425287356265,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.011637931034482699,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.0094827586206896,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.0081896551724137,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.058908045977011436,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,1.0,0.019540229885057433,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,3.0,0.0487068965517241,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,6.0,0.06537356321839076,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,12.0,0.0876436781609195,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,24.0,0.09066091954022983,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,0.1,0.04367816091954017,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,1.0,0.026149425287356268,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,3.0,0.06824712643678156,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,6.0,0.08462643678160915,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,12.0,0.09181034482758614,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.25,24.0,0.09468390804597697,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,0.1,0.04971264367816086,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,1.0,0.024712643678160867,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,3.0,0.06781609195402294,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,6.0,0.08635057471264362,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,12.0,0.0933908045977011,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.5,24.0,0.09295977011494246,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,0.1,0.01896551724137927,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,1.0,0.037643678160919465,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,3.0,0.07054597701149419,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,6.0,0.09209770114942527,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,12.0,0.09353448275862068,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+1.0,24.0,0.08491379310344822,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,0.1,0.030459770114942497,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,1.0,0.03749999999999997,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,3.0,0.07284482758620683,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,6.0,0.09109195402298846,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,12.0,0.08548850574712641,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+2.0,24.0,0.07701149425287353,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,0.1,0.053160919540229834,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,1.0,0.04525862068965514,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,3.0,0.08534482758620687,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,6.0,0.08261494252873557,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,12.0,0.0729885057471264,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+6.0,24.0,0.06408045977011487,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/o stationary
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.0003333333333333333,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.00016666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.0003333333333333333,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.0004166666666666667,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.0003333333333333333,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.00016666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,9.166666666666667e-05,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.00030833333333333337,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.0003416666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.00015833333333333332,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,9.999999999999999e-05,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.00018333333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.0002666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.00035,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.00046666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.00010833333333333333,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.00015,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.0002,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.00015,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.000175,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.00044166666666666665,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.000275,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,9.166666666666667e-05,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.0,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.00025833333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,0.0003,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,0.000275,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,0.00011666666666666667,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.0002,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,8.333333333333334e-06,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.0004083333333333333,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.00038333333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,0.0002,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.00015,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.0001,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.0005416666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,0.000175,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.00016666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.000125,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.0001,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.00013333333333333334,3,Precision - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.0006016666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,0.00015,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.00046999999999999993,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.00049,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.000385,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,0.00039,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.0007383333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.00034333333333333335,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.0005866666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.0005966666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.000435,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.0003966666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.00063,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.0003366666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.0004383333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.0006316666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.0004816666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,0.000385,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.00023166666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.00045333333333333337,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,0.0004983333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,0.0005066666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,0.000435,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.0004083333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,0.00021166666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.0005966666666666667,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.0004983333333333334,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,0.00041833333333333333,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.00040166666666666665,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.00034,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.00098,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,0.00036,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.00044833333333333335,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.00045333333333333337,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.0003466666666666666,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.00029166666666666664,3,Precision - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,1.3572051363602935,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,1.3631380756658222,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,1.3273844988303882,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,1.2306546003464154,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,1.305131253952858,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,1.2748938501486178,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,1.3705668246516272,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,1.343773287820768,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,1.2613749141596715,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,1.2143568322693257,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,1.3024424065806368,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,1.2775824016465165,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,1.3446580741592626,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,1.3429619579793959,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,1.2697291470092782,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,1.2859013175474974,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,1.2893334731381587,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,1.2767370560821962,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,1.4133586674222183,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,1.3317549773804946,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,1.2503711801195356,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,1.3043588161278754,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,1.2728715001217015,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,1.2738119760615738,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,1.3170051549733808,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,1.3075204770897322,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,1.2749637962222977,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,1.2905511480546492,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,1.2917130708039388,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,1.275310799518066,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,1.3655782135005172,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,1.2864591489372745,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,1.2961392894546488,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,1.295037694072944,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,1.2664013411132595,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,1.288612819587561,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.0005747126436781333,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.00028735632183906663,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.0005747126436781333,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.0007183908045976668,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.0005747126436781333,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.00028735632183906663,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,0.0015804597701149,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.005316091954022933,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.005890804597701066,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.0027298850574712335,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,0.0017241379310344333,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.0031609195402298664,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.0045977011494252335,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.006034482758620633,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.008045977011494168,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.0018678160919539666,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.0025862068965516664,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.003448275862068933,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.0025862068965516664,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.0030172413793102663,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.0076149425287356,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.004741379310344767,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,0.0015804597701148664,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.0,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.0044540229885057,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,0.0051724137931034,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,0.0047413793103448,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,0.0020114942528735,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.0034482758620689,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,0.00014367816091953332,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.007040229885057433,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.0066091954022988,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,0.0034482758620689,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.0025862068965517,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.0017241379310344333,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.009339080459770067,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,0.0030172413793102663,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.0028735632183907334,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.0021551724137930666,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.0017241379310344333,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.0022988505747126,3,Recall - top 1%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.05186781609195396,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,1.0,0.012931034482758568,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,3.0,0.0405172413793103,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,6.0,0.0422413793103448,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,12.0,0.033189655172413735,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,24.0,0.03362068965517236,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,0.1,0.06364942528735627,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,1.0,0.029597701149425237,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,3.0,0.05057471264367813,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,6.0,0.05143678160919533,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,12.0,0.03749999999999997,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.25,24.0,0.034195402298850534,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,0.1,0.05431034482758617,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,1.0,0.029022988505747065,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,3.0,0.037787356321839,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,6.0,0.05445402298850569,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,12.0,0.0415229885057471,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.5,24.0,0.03318965517241376,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,0.1,0.019971264367816068,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,1.0,0.0390804597701149,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,3.0,0.0429597701149425,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,6.0,0.04367816091954017,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,12.0,0.03749999999999993,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+1.0,24.0,0.035201149425287334,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,0.1,0.018247126436781568,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,1.0,0.05143678160919533,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,3.0,0.042959770114942473,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,6.0,0.036063218390804536,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,12.0,0.03462643678160913,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+2.0,24.0,0.029310344827586137,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,0.1,0.0844827586206896,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,1.0,0.0310344827586206,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,3.0,0.03864942528735627,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,6.0,0.039080459770114866,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,12.0,0.02988505747126433,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+6.0,24.0,0.025143678160919503,3,Recall - top 5%,complete,Atherosclerosis,Heat diffusion w/ stationary
+0.1,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Precision - top 0.1%,failed,Atherosclerosis,Euclidean
+0.1,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.00016666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,3.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,3.0,8.333333333333333e-05,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.00016666666666666666,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,0.1,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Precision - top 0.1%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.0,3,Precision - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,0.1,1.6666666666666667e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.0,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Precision - top 1%,failed,Atherosclerosis,Euclidean
+0.1,6.0,6.666666666666666e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.1,12.0,5.833333333333333e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0001333333333333333,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,0.1,5.833333333333333e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.00013333333333333334,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.00022500000000000002,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,6.0,9.166666666666667e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.000125,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.000125,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.00010833333333333333,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,1.0,2.4999999999999998e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,3.0,0.000275,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.00016666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.0001333333333333333,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.000175,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,0.1,2.4999999999999998e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.0001,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,3.0,0.00025,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.00014166666666666668,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.00016666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.00015833333333333332,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.0,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.00022500000000000002,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.00014166666666666665,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.00015833333333333332,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.00014166666666666665,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.000175,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+6.0,0.1,3.3333333333333335e-05,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Precision - top 1%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.00015,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.00016666666666666666,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.00025,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.00022500000000000002,3,Precision - top 1%,complete,Atherosclerosis,Euclidean
+0.1,0.1,0.0005183333333333333,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.00020833333333333335,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Precision - top 5%,failed,Atherosclerosis,Euclidean
+0.1,6.0,0.00038333333333333334,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.1,12.0,0.00036333333333333335,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0004033333333333334,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,0.1,0.000475,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.0005266666666666667,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.000395,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,6.0,0.0003666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.00041,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.0004333333333333333,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.00046666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,1.0,0.0005883333333333334,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,3.0,0.0005149999999999999,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.00045000000000000004,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.00043,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.0004566666666666667,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,0.1,0.00021666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.00030833333333333337,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,3.0,0.00045499999999999995,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.0004266666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.00047,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.00045499999999999995,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.000145,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.00041833333333333333,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.00043,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.00044500000000000003,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.00044666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.00044333333333333334,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+6.0,0.1,0.00017833333333333332,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Precision - top 5%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.00048666666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.00046000000000000007,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.00043666666666666664,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.0004266666666666666,3,Precision - top 5%,complete,Atherosclerosis,Euclidean
+0.1,0.1,1.346973636757183,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.1,1.0,1.3276882390588611,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Mean per-TF AUPRC / random,failed,Atherosclerosis,Euclidean
+0.1,6.0,1.2772407064196944,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.1,12.0,1.268817517178966,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.1,24.0,1.2780930986749135,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,0.1,1.350092530881426,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,1.0,1.3644098709699348,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,3.0,1.3064981918621346,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,6.0,1.2858308418058322,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,12.0,1.3068705938087388,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.25,24.0,1.3187671889691577,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,0.1,1.3378529549391935,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,1.0,1.389088085158547,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,3.0,1.2765158315664704,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,6.0,1.289814300950095,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,12.0,1.3106283697852719,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.5,24.0,1.3233455792870696,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,0.1,1.3462781881131738,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,1.0,1.3498260524849686,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,3.0,1.256925250886491,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,6.0,1.3175345604999773,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,12.0,1.3222952446682752,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+1.0,24.0,1.318732281553559,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,0.1,1.3418474679371937,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,1.0,1.2879090070765842,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,3.0,1.320571522239178,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,6.0,1.3079626585594823,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,12.0,1.320345916024581,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+2.0,24.0,1.316754530402637,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+6.0,0.1,1.342830017914537,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Mean per-TF AUPRC / random,failed,Atherosclerosis,Euclidean
+6.0,3.0,1.3218275070737036,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+6.0,6.0,1.3207742517221632,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+6.0,12.0,1.313120717969363,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+6.0,24.0,1.3214891589904731,3,Mean per-TF AUPRC / random,complete,Atherosclerosis,Euclidean
+0.1,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Recall - top 0.1%,failed,Atherosclerosis,Euclidean
+0.1,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.00028735632183906663,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,3.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,3.0,0.00014367816091953332,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.00028735632183906663,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,0.1,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Recall - top 0.1%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.0,3,Recall - top 0.1%,complete,Atherosclerosis,Euclidean
+0.1,0.1,0.00028735632183906663,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.0,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Recall - top 1%,failed,Atherosclerosis,Euclidean
+0.1,6.0,0.0011494252873562665,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.1,12.0,0.0010057471264367332,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0022988505747126332,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,0.1,0.0010057471264367666,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.0022988505747126,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.003879310344827533,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,6.0,0.0015804597701149332,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.0021551724137931,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.0021551724137931,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.0018678160919539998,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,1.0,0.00043103448275860003,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,3.0,0.0047413793103448,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.0028735632183907664,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.0022988505747126332,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.0030172413793103,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,0.1,0.00043103448275860003,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.0017241379310344665,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,3.0,0.004310344827586167,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.002442528735632167,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.0028735632183907664,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.0027298850574712335,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.0,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.003879310344827566,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.0024425287356321665,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.0027298850574712335,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.0024425287356321665,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.0030172413793103,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+6.0,0.1,0.0005747126436781333,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Recall - top 1%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.0025862068965517,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.0028735632183907664,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.004310344827586167,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.0038793103448275332,3,Recall - top 1%,complete,Atherosclerosis,Euclidean
+0.1,0.1,0.04468390804597697,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.1,1.0,0.0179597701149425,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.1,3.0,,2,Recall - top 5%,failed,Atherosclerosis,Euclidean
+0.1,6.0,0.03304597701149423,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.1,12.0,0.03132183908045973,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.1,24.0,0.0347701149425287,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,0.1,0.04094827586206893,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,1.0,0.04540229885057467,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,3.0,0.03405172413793097,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,6.0,0.031609195402298805,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,12.0,0.03534482758620686,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.25,24.0,0.037356321839080435,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,0.1,0.040229885057471194,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,1.0,0.05071839080459767,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,3.0,0.0443965517241379,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,6.0,0.0387931034482758,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,12.0,0.0370689655172413,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+0.5,24.0,0.039367816091954,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,0.1,0.0186781609195402,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,1.0,0.0265804597701149,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,3.0,0.0392241379310344,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,6.0,0.036781609195402264,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,12.0,0.040517241379310336,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+1.0,24.0,0.039224137931034436,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,0.1,0.012499999999999968,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,1.0,0.036063218390804536,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,3.0,0.037068965517241335,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,6.0,0.0383620689655172,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,12.0,0.038505747126436736,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+2.0,24.0,0.038218390804597664,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+6.0,0.1,0.015373563218390765,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+6.0,1.0,,2,Recall - top 5%,failed,Atherosclerosis,Euclidean
+6.0,3.0,0.0419540229885057,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+6.0,6.0,0.039655172413793065,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+6.0,12.0,0.0376436781609195,3,Recall - top 5%,complete,Atherosclerosis,Euclidean
+6.0,24.0,0.036781609195402264,3,Recall - top 5%,complete,Atherosclerosis,Euclidean

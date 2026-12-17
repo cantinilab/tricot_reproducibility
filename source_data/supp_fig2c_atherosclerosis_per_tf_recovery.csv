@@ -1,0 +1,88 @@
+method,tf,mean,std,count,random_auprc,dataset,interaction_type
+CoExpression (pearson),Smad3,0.3728118552572335,0.0,5,0.286,Atherosclerosis,unsigned
+CoExpression (pearson),Tcf21,0.6372888730853237,0.0,5,0.5365,Atherosclerosis,unsigned
+CoExpression (pearson),Zeb2,0.393700720859592,0.0,5,0.3375,Atherosclerosis,unsigned
+CoExpression (spearman),Smad3,0.3682843232078482,0.0,5,0.286,Atherosclerosis,unsigned
+CoExpression (spearman),Tcf21,0.6434476617411159,0.0,5,0.5365,Atherosclerosis,unsigned
+CoExpression (spearman),Zeb2,0.3925563055254875,0.0,5,0.3375,Atherosclerosis,unsigned
+GRNBoost2,Smad3,0.28336702873054265,0.00041898479612885903,5,0.286,Atherosclerosis,unsigned
+GRNBoost2,Tcf21,0.5352280559265812,0.0017098385519388308,5,0.5365,Atherosclerosis,unsigned
+GRNBoost2,Zeb2,0.33425349803326476,0.0012118622370459952,5,0.3375,Atherosclerosis,unsigned
+Harissa (log1p),Smad3,0.3556215581406172,0.0,5,0.286,Atherosclerosis,unsigned
+Harissa (log1p),Tcf21,0.7147486125825727,0.0,5,0.5365,Atherosclerosis,unsigned
+Harissa (log1p),Zeb2,0.3953317361018267,0.0,5,0.3375,Atherosclerosis,unsigned
+Harissa (raw),Smad3,0.3264784374443801,0.0,5,0.286,Atherosclerosis,unsigned
+Harissa (raw),Tcf21,0.6924309113983191,0.0,5,0.5365,Atherosclerosis,unsigned
+Harissa (raw),Zeb2,0.3345524641585473,0.0,5,0.3375,Atherosclerosis,unsigned
+OTVelo_Correlation,Smad3,0.4149194978403174,0.0,5,0.286,Atherosclerosis,unsigned
+OTVelo_Correlation,Tcf21,0.6964966310647285,0.0,5,0.5365,Atherosclerosis,unsigned
+OTVelo_Correlation,Zeb2,0.4434872740433818,0.0,5,0.3375,Atherosclerosis,unsigned
+OTVelo_Granger,Smad3,0.286,0.0,5,0.286,Atherosclerosis,unsigned
+OTVelo_Granger,Tcf21,0.5365,0.0,5,0.5365,Atherosclerosis,unsigned
+OTVelo_Granger,Zeb2,0.3375,0.0,5,0.3375,Atherosclerosis,unsigned
+TRICOT,Smad3,0.4650829331410386,0.006041760237245674,5,0.286,Atherosclerosis,unsigned
+TRICOT,Tcf21,0.7361167919401355,0.001763692242959438,5,0.5365,Atherosclerosis,unsigned
+TRICOT,Zeb2,0.4278278507913898,0.0006020779748992896,5,0.3375,Atherosclerosis,unsigned
+Temporal CoExpression (pearson),Smad3,0.360190677199673,0.0,5,0.286,Atherosclerosis,unsigned
+Temporal CoExpression (pearson),Tcf21,0.6450401419808064,0.0,5,0.5365,Atherosclerosis,unsigned
+Temporal CoExpression (pearson),Zeb2,0.3805374582326524,0.0,5,0.3375,Atherosclerosis,unsigned
+Temporal CoExpression (spearman),Smad3,0.3472114722411008,0.0,5,0.286,Atherosclerosis,unsigned
+Temporal CoExpression (spearman),Tcf21,0.6485893478926367,0.0,5,0.5365,Atherosclerosis,unsigned
+Temporal CoExpression (spearman),Zeb2,0.3766849072059239,0.0,5,0.3375,Atherosclerosis,unsigned
+Temporal GRNBoost2,Smad3,0.27283323670168047,0.0031871282632756383,5,0.286,Atherosclerosis,unsigned
+Temporal GRNBoost2,Tcf21,0.5205149022287302,0.0037204504144337956,5,0.5365,Atherosclerosis,unsigned
+Temporal GRNBoost2,Zeb2,0.3298071391792785,0.005977689380366549,5,0.3375,Atherosclerosis,unsigned
+CoExpression (pearson),Smad3,0.1443687973888647,0.0,5,0.207,Atherosclerosis,positive
+CoExpression (pearson),Tcf21,0.1982585528011534,0.0,5,0.1925,Atherosclerosis,positive
+CoExpression (pearson),Zeb2,0.1955797331228342,0.0,5,0.11000000000000001,Atherosclerosis,positive
+CoExpression (spearman),Smad3,0.1449364073247884,0.0,5,0.207,Atherosclerosis,positive
+CoExpression (spearman),Tcf21,0.2101724174670594,0.0,5,0.1925,Atherosclerosis,positive
+CoExpression (spearman),Zeb2,0.1956415563254632,0.0,5,0.11000000000000001,Atherosclerosis,positive
+Harissa (log1p),Smad3,0.1919121784186498,0.0,5,0.207,Atherosclerosis,positive
+Harissa (log1p),Tcf21,0.22431361346852147,0.0,5,0.1925,Atherosclerosis,positive
+Harissa (log1p),Zeb2,0.20623489901243816,0.0,5,0.11000000000000001,Atherosclerosis,positive
+Harissa (raw),Smad3,0.2185774354048998,0.0,5,0.207,Atherosclerosis,positive
+Harissa (raw),Tcf21,0.1855197719592464,0.0,5,0.1925,Atherosclerosis,positive
+Harissa (raw),Zeb2,0.194197088403447,0.0,5,0.11000000000000001,Atherosclerosis,positive
+OTVelo_Correlation,Smad3,0.1366168980831002,0.0,5,0.207,Atherosclerosis,positive
+OTVelo_Correlation,Tcf21,0.1382518361669708,0.0,5,0.1925,Atherosclerosis,positive
+OTVelo_Correlation,Zeb2,0.2153922712922328,0.0,5,0.11000000000000001,Atherosclerosis,positive
+OTVelo_Granger,Smad3,0.207,0.0,5,0.207,Atherosclerosis,positive
+OTVelo_Granger,Tcf21,0.1925,0.0,5,0.1925,Atherosclerosis,positive
+OTVelo_Granger,Zeb2,0.11000000000000001,0.0,5,0.11000000000000001,Atherosclerosis,positive
+TRICOT,Smad3,0.16484700013973125,0.003202744948893037,5,0.207,Atherosclerosis,positive
+TRICOT,Tcf21,0.3190321914163476,0.0010167388868071317,5,0.1925,Atherosclerosis,positive
+TRICOT,Zeb2,0.1523768309562911,0.0007089418405209778,5,0.11000000000000001,Atherosclerosis,positive
+Temporal CoExpression (pearson),Smad3,0.1521509491773799,0.0,5,0.207,Atherosclerosis,positive
+Temporal CoExpression (pearson),Tcf21,0.2217856342983541,0.0,5,0.1925,Atherosclerosis,positive
+Temporal CoExpression (pearson),Zeb2,0.1979202235869125,0.0,5,0.11000000000000001,Atherosclerosis,positive
+Temporal CoExpression (spearman),Smad3,0.151855822700269,0.0,5,0.207,Atherosclerosis,positive
+Temporal CoExpression (spearman),Tcf21,0.22242860364758582,0.0,5,0.1925,Atherosclerosis,positive
+Temporal CoExpression (spearman),Zeb2,0.1915600654568701,0.0,5,0.11000000000000001,Atherosclerosis,positive
+CoExpression (pearson),Smad3,0.0529032609526511,0.0,5,0.079,Atherosclerosis,negative
+CoExpression (pearson),Tcf21,0.448745689389994,0.0,5,0.344,Atherosclerosis,negative
+CoExpression (pearson),Zeb2,0.2316054691788671,0.0,5,0.22749999999999998,Atherosclerosis,negative
+CoExpression (spearman),Smad3,0.0519101110863602,0.0,5,0.079,Atherosclerosis,negative
+CoExpression (spearman),Tcf21,0.43515552699426274,0.0,5,0.344,Atherosclerosis,negative
+CoExpression (spearman),Zeb2,0.22589418413100343,0.0,5,0.22749999999999998,Atherosclerosis,negative
+Harissa (log1p),Smad3,0.0796590891478553,0.0,5,0.079,Atherosclerosis,negative
+Harissa (log1p),Tcf21,0.40505877029606163,0.0,5,0.344,Atherosclerosis,negative
+Harissa (log1p),Zeb2,0.2732851655365446,0.0,5,0.22749999999999998,Atherosclerosis,negative
+Harissa (raw),Smad3,0.0695766857150054,0.0,5,0.079,Atherosclerosis,negative
+Harissa (raw),Tcf21,0.4320794743613141,0.0,5,0.344,Atherosclerosis,negative
+Harissa (raw),Zeb2,0.2746069360723239,0.0,5,0.22749999999999998,Atherosclerosis,negative
+OTVelo_Correlation,Smad3,0.05580409929105999,0.0,5,0.079,Atherosclerosis,negative
+OTVelo_Correlation,Tcf21,0.2912944973579914,0.0,5,0.344,Atherosclerosis,negative
+OTVelo_Correlation,Zeb2,0.2845314605207135,0.0,5,0.22749999999999998,Atherosclerosis,negative
+OTVelo_Granger,Smad3,0.079,0.0,5,0.079,Atherosclerosis,negative
+OTVelo_Granger,Tcf21,0.344,0.0,5,0.344,Atherosclerosis,negative
+OTVelo_Granger,Zeb2,0.22749999999999998,0.0,5,0.22749999999999998,Atherosclerosis,negative
+TRICOT,Smad3,0.0779045166091839,0.002878531537395865,5,0.079,Atherosclerosis,negative
+TRICOT,Tcf21,0.5132910050166914,0.003481660857847305,5,0.344,Atherosclerosis,negative
+TRICOT,Zeb2,0.2075540883548684,0.0004062074286061098,5,0.22749999999999998,Atherosclerosis,negative
+Temporal CoExpression (pearson),Smad3,0.05576881334614821,0.0,5,0.079,Atherosclerosis,negative
+Temporal CoExpression (pearson),Tcf21,0.4535464933029176,0.0,5,0.344,Atherosclerosis,negative
+Temporal CoExpression (pearson),Zeb2,0.2260016435663515,0.0,5,0.22749999999999998,Atherosclerosis,negative
+Temporal CoExpression (spearman),Smad3,0.0551153907498915,0.0,5,0.079,Atherosclerosis,negative
+Temporal CoExpression (spearman),Tcf21,0.43013782743697015,0.0,5,0.344,Atherosclerosis,negative
+Temporal CoExpression (spearman),Zeb2,0.2224281091413325,0.0,5,0.22749999999999998,Atherosclerosis,negative

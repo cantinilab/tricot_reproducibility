@@ -1,0 +1,79 @@
+method,transition,mean,std,count,fraction,measure,k,dataset,random_baseline,tf
+Harissa (log1p),GLOBAL,0.0,0.0,5,0.0001,signed recall,400.0,Atherosclerosis,5e-05,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.0001,signed recall,400.0,Atherosclerosis,5e-05,
+OTVelo_Granger,GLOBAL,0.0,0.0,5,0.0001,signed recall,400.0,Atherosclerosis,5e-05,
+TRICOT,GLOBAL,0.0,0.0,5,0.0001,signed recall,400.0,Atherosclerosis,5e-05,
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,signed recall,400.0,Atherosclerosis,5e-05,
+Harissa (log1p),GLOBAL,0.0,0.0,5,0.0001,signed precision,400.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.0001,signed precision,400.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,0.0,0.0,5,0.0001,signed precision,400.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.0,0.0,5,0.0001,signed precision,400.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.0,0.0,5,0.0001,signed precision,400.0,Atherosclerosis,0.00029,
+Harissa (log1p),GLOBAL,0.0004310344827586,0.0,5,0.001,signed recall,4000.0,Atherosclerosis,0.0005,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.001,signed recall,4000.0,Atherosclerosis,0.0005,
+OTVelo_Granger,GLOBAL,,,0,0.001,signed recall,4000.0,Atherosclerosis,0.0005,
+TRICOT,GLOBAL,0.0017241379310344,0.0,5,0.001,signed recall,4000.0,Atherosclerosis,0.0005,
+Temporal CoExpression (pearson),GLOBAL,0.0004310344827586,0.0,5,0.001,signed recall,4000.0,Atherosclerosis,0.0005,
+Harissa (log1p),GLOBAL,0.00025,0.0,5,0.001,signed precision,4000.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.001,signed precision,4000.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,,,0,0.001,signed precision,4000.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.001,0.0,5,0.001,signed precision,4000.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.00025,0.0,5,0.001,signed precision,4000.0,Atherosclerosis,0.00029,
+Harissa (log1p),GLOBAL,0.0008620689655172,0.0,5,0.005,signed recall,20000.0,Atherosclerosis,0.0025,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.005,signed recall,20000.0,Atherosclerosis,0.0025,
+OTVelo_Granger,GLOBAL,,,0,0.005,signed recall,20000.0,Atherosclerosis,0.0025,
+TRICOT,GLOBAL,0.0084482758620689,0.0003855289616379261,5,0.005,signed recall,20000.0,Atherosclerosis,0.0025,
+Temporal CoExpression (pearson),GLOBAL,0.0008620689655172,0.0,5,0.005,signed recall,20000.0,Atherosclerosis,0.0025,
+Harissa (log1p),GLOBAL,0.0001,0.0,5,0.005,signed precision,20000.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,0.0,0.0,5,0.005,signed precision,20000.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,,,0,0.005,signed precision,20000.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.00098,4.47213595499958e-05,5,0.005,signed precision,20000.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.0001,0.0,5,0.005,signed precision,20000.0,Atherosclerosis,0.00029,
+Harissa (log1p),GLOBAL,0.0021551724137931,0.0,5,0.01,signed recall,40000.0,Atherosclerosis,0.005,
+OTVelo_Correlation,GLOBAL,0.0012931034482758,0.0,5,0.01,signed recall,40000.0,Atherosclerosis,0.005,
+OTVelo_Granger,GLOBAL,,,0,0.01,signed recall,40000.0,Atherosclerosis,0.005,
+TRICOT,GLOBAL,0.018189655172413742,0.0008291113819685888,5,0.01,signed recall,40000.0,Atherosclerosis,0.005,
+Temporal CoExpression (pearson),GLOBAL,0.0030172413793103,0.0,5,0.01,signed recall,40000.0,Atherosclerosis,0.005,
+Harissa (log1p),GLOBAL,0.000125,0.0,5,0.01,signed precision,40000.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,7.5e-05,0.0,5,0.01,signed precision,40000.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,,,0,0.01,signed precision,40000.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.001055,4.8088460154178295e-05,5,0.01,signed precision,40000.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.000175,0.0,5,0.01,signed precision,40000.0,Atherosclerosis,0.00029,
+Harissa (log1p),GLOBAL,0.0125,0.0,5,0.025,signed recall,100000.0,Atherosclerosis,0.0125,
+OTVelo_Correlation,GLOBAL,0.005603448275862,0.0,5,0.025,signed recall,100000.0,Atherosclerosis,0.0125,
+OTVelo_Granger,GLOBAL,,,0,0.025,signed recall,100000.0,Atherosclerosis,0.0125,
+TRICOT,GLOBAL,0.051810344827586174,0.0008291113819685977,5,0.025,signed recall,100000.0,Atherosclerosis,0.0125,
+Temporal CoExpression (pearson),GLOBAL,0.021551724137931,0.0,5,0.025,signed recall,100000.0,Atherosclerosis,0.0125,
+Harissa (log1p),GLOBAL,0.00029,0.0,5,0.025,signed precision,100000.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,0.00013,0.0,5,0.025,signed precision,100000.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,,,0,0.025,signed precision,100000.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.001202,1.9235384061671264e-05,5,0.025,signed precision,100000.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.0005,0.0,5,0.025,signed precision,100000.0,Atherosclerosis,0.00029,
+Harissa (log1p),GLOBAL,0.0409482758620689,0.0,5,0.05,signed recall,200000.0,Atherosclerosis,0.025,
+OTVelo_Correlation,GLOBAL,0.0237068965517241,0.0,5,0.05,signed recall,200000.0,Atherosclerosis,0.025,
+OTVelo_Granger,GLOBAL,,,0,0.05,signed recall,200000.0,Atherosclerosis,0.025,
+TRICOT,GLOBAL,0.09387931034482754,0.0010290807229580393,5,0.05,signed recall,200000.0,Atherosclerosis,0.025,
+Temporal CoExpression (pearson),GLOBAL,0.05086206896551719,0.0,5,0.05,signed recall,200000.0,Atherosclerosis,0.025,
+Harissa (log1p),GLOBAL,0.000475,0.0,5,0.05,signed precision,200000.0,Atherosclerosis,0.00029,
+OTVelo_Correlation,GLOBAL,0.000275,0.0,5,0.05,signed precision,200000.0,Atherosclerosis,0.00029,
+OTVelo_Granger,GLOBAL,,,0,0.05,signed precision,200000.0,Atherosclerosis,0.00029,
+TRICOT,GLOBAL,0.0010890000000000001,1.193733638631336e-05,5,0.05,signed precision,200000.0,Atherosclerosis,0.00029,
+Temporal CoExpression (pearson),GLOBAL,0.00059,0.0,5,0.05,signed precision,200000.0,Atherosclerosis,0.00029,
+Harissa (log1p),,0.3556215581406172,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+Harissa (log1p),,0.7147486125825727,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+Harissa (log1p),,0.3953317361018267,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2
+OTVelo_Correlation,,0.4149194978403174,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+OTVelo_Correlation,,0.6964966310647285,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+OTVelo_Correlation,,0.4434872740433818,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2
+OTVelo_Granger,,0.286,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+OTVelo_Granger,,0.5365,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+OTVelo_Granger,,0.3375,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2
+TRICOT,,0.4650829331410386,0.006041760237245674,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+TRICOT,,0.7361167919401355,0.001763692242959438,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+TRICOT,,0.4278278507913898,0.0006020779748992896,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2
+Temporal CoExpression (pearson),,0.360190677199673,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+Temporal CoExpression (pearson),,0.6450401419808064,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+Temporal CoExpression (pearson),,0.3805374582326524,0.0,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2
+Temporal GRNBoost2,,0.27283323670168047,0.0031871282632756383,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.286,Smad3
+Temporal GRNBoost2,,0.5205149022287302,0.0037204504144337956,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.5365,Tcf21
+Temporal GRNBoost2,,0.3298071391792785,0.005977689380366549,5,,per-TF unsigned AUPRC,,Atherosclerosis,0.3375,Zeb2

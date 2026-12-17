@@ -1,0 +1,66 @@
+summary,method,mean,std,count,interaction_type,random_baseline
+Best inferred matrix,Temporal CoExpression (pearson),1.826611975145878,0.05387364679351699,10,all,1.0
+Best inferred matrix,Temporal CoExpression (spearman),1.9645077753808504,0.0526626111092969,10,all,1.0
+Best inferred matrix,Temporal GRNBoost2,1.9622577222735356,0.029753370158919414,10,all,1.0
+Best inferred matrix,Temporal Genie3,2.092364289992737,0.03909613794382727,10,all,1.0
+Best inferred matrix,OTVelo_Correlation,1.8412121293338548,0.13169305607987894,10,all,1.0
+Best inferred matrix,OTVelo_Granger,1.6611424971560436,0.14301028568775423,10,all,1.0
+Best inferred matrix,DoubleOT,1.982519839146093,0.11345438995843878,10,all,1.0
+Best inferred matrix,TRICOT,2.192862731026479,0.0786871587651635,10,all,1.0
+Global network,Temporal CoExpression (pearson),1.6420245088912637,0.02472039907014224,10,all,1.0
+Global network,Temporal CoExpression (spearman),1.7185999370397265,0.05359119160591207,10,all,1.0
+Global network,CoExpression (pearson),1.6404382135225326,0.022148361377825627,10,all,1.0
+Global network,CoExpression (spearman),1.7776222136937438,0.051293011924359914,10,all,1.0
+Global network,GRNBoost2,1.7617182165454721,0.027222170311822474,10,all,1.0
+Global network,Temporal GRNBoost2,1.8520912285557465,0.037834924121533865,10,all,1.0
+Global network,Genie3,1.9528895043524517,0.014388269315136702,10,all,1.0
+Global network,Temporal Genie3,1.9927272762333317,0.03315311095127757,10,all,1.0
+Global network,Harissa (log1p),1.5864821478556217,0.0684819399040294,10,all,1.0
+Global network,OTVelo_Correlation,1.7697206515039081,0.11632993740053565,10,all,1.0
+Global network,OTVelo_Granger,1.8159521692218878,0.10890341564605203,10,all,1.0
+Global network,DoubleOT,1.7197780971769252,0.04755274995432575,10,all,1.0
+Global network,TRICOT,2.0167615057101527,0.037842116646586564,10,all,1.0
+Mean over inferred matrices,Temporal CoExpression (pearson),1.6710193344880786,0.020075492401134622,10,all,1.0
+Mean over inferred matrices,Temporal CoExpression (spearman),1.697952221644698,0.028597399780417965,10,all,1.0
+Mean over inferred matrices,Temporal GRNBoost2,1.7701308892814183,0.015088405763079328,10,all,1.0
+Mean over inferred matrices,Temporal Genie3,1.9388341859337515,0.024240583662038073,10,all,1.0
+Mean over inferred matrices,OTVelo_Correlation,1.4668517983249687,0.03396035630414833,10,all,1.0
+Mean over inferred matrices,OTVelo_Granger,1.1561566181229652,0.026080224411282552,10,all,1.0
+Mean over inferred matrices,DoubleOT,1.6692464257898394,0.025218983120741313,10,all,1.0
+Mean over inferred matrices,TRICOT,1.9622244792487642,0.03238029248234728,10,all,1.0
+Best inferred matrix,Temporal CoExpression (pearson),3.201360376084017,0.1905045775112034,10,negative,1.0
+Best inferred matrix,Temporal CoExpression (spearman),3.0972670114748597,0.23846109660932005,10,negative,1.0
+Best inferred matrix,OTVelo_Correlation,2.5920315140584016,0.2360484669164299,10,negative,1.0
+Best inferred matrix,OTVelo_Granger,1.9217840252206044,0.09832440629217522,10,negative,1.0
+Best inferred matrix,TRICOT,3.3543674169233895,0.129465237954598,10,negative,1.0
+Global network,Temporal CoExpression (pearson),2.8649865534045604,0.04516682802668026,10,negative,1.0
+Global network,Temporal CoExpression (spearman),2.8690039375096004,0.04864363744073166,10,negative,1.0
+Global network,CoExpression (pearson),2.904519990455222,0.07885897292876455,10,negative,1.0
+Global network,CoExpression (spearman),2.942819141364006,0.050885689543513385,10,negative,1.0
+Global network,Harissa (log1p),2.426861621822979,0.16549375248922807,10,negative,1.0
+Global network,OTVelo_Correlation,2.783988400811401,0.1525420453171781,10,negative,1.0
+Global network,OTVelo_Granger,2.425005392038885,0.11282706153436466,10,negative,1.0
+Global network,TRICOT,3.2961461282946543,0.15605945833463536,10,negative,1.0
+Mean over inferred matrices,Temporal CoExpression (pearson),2.735340617563417,0.07120690011289892,10,negative,1.0
+Mean over inferred matrices,Temporal CoExpression (spearman),2.669573214057953,0.06692070259439034,10,negative,1.0
+Mean over inferred matrices,OTVelo_Correlation,1.9125940269159052,0.1096187462050766,10,negative,1.0
+Mean over inferred matrices,OTVelo_Granger,1.271839327535588,0.025328679725243868,10,negative,1.0
+Mean over inferred matrices,TRICOT,3.0056207368397763,0.05961463281229323,10,negative,1.0
+Best inferred matrix,Temporal CoExpression (pearson),3.9778361632623316,0.22720408121965002,10,positive,1.0
+Best inferred matrix,Temporal CoExpression (spearman),3.8729743725222647,0.1529811946555708,10,positive,1.0
+Best inferred matrix,OTVelo_Correlation,3.4093309247936765,0.6419536675839349,10,positive,1.0
+Best inferred matrix,OTVelo_Granger,3.1075358610865007,0.6078115417371396,10,positive,1.0
+Best inferred matrix,TRICOT,4.751915221800542,0.25198612111730434,10,positive,1.0
+Global network,Temporal CoExpression (pearson),3.1211560476061235,0.07315238584228971,10,positive,1.0
+Global network,Temporal CoExpression (spearman),3.4263383596819166,0.09459316683086008,10,positive,1.0
+Global network,CoExpression (pearson),2.887491588099584,0.03288984487064451,10,positive,1.0
+Global network,CoExpression (spearman),3.5892505232063505,0.22721288923440658,10,positive,1.0
+Global network,Harissa (log1p),3.2542906161805734,0.4285699744966508,10,positive,1.0
+Global network,OTVelo_Correlation,3.0778050786858775,0.27137247208357973,10,positive,1.0
+Global network,OTVelo_Granger,3.2771486033819412,0.6094269901813655,10,positive,1.0
+Global network,TRICOT,3.9411532479292433,0.1626046670983407,10,positive,1.0
+Mean over inferred matrices,Temporal CoExpression (pearson),3.348647063673514,0.0981084258568594,10,positive,1.0
+Mean over inferred matrices,Temporal CoExpression (spearman),3.2975438923808005,0.1283846411861489,10,positive,1.0
+Mean over inferred matrices,OTVelo_Correlation,2.3090214635852897,0.27841529240743057,10,positive,1.0
+Mean over inferred matrices,OTVelo_Granger,1.51507982767245,0.10256028178487381,10,positive,1.0
+Mean over inferred matrices,TRICOT,3.7116137958806092,0.1321271196246021,10,positive,1.0

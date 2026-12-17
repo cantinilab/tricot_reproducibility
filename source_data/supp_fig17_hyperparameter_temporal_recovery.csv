@@ -1,0 +1,1009 @@
+tp,transition,ground_truth,varied_parameter,fixed_parameter,fixed_value,parameter_value,value,n,series,dataset,reference_cost
+0,D0-D1,early,epsilon,gamma,0.5,0.1,0.07926456155516987,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,0.1,0.0677036944085083,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,0.1,0.07482222568585517,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,0.1,0.10460641977782266,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,0.1,0.06790075966495986,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,0.1,0.09741749041692671,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,1.0,0.06245991598498474,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,1.0,0.07757274532385823,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,1.0,0.07343093232646963,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,1.0,0.08629364401255979,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,1.0,0.04854376432476604,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,1.0,0.04623552305797626,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,3.0,0.08787160062326564,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,3.0,0.07889734304177003,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,3.0,0.06598181526077461,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,3.0,0.06086161859770203,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,3.0,0.052882901098985864,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,3.0,0.047846882816293734,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,6.0,0.08892585022182507,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,6.0,0.0795453391353426,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,6.0,0.06911916955546626,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,6.0,0.0632885795064782,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,6.0,0.056820378150673236,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,6.0,0.046203284576362004,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,12.0,0.08717059849902616,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,12.0,0.07995830552625717,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,12.0,0.07099831913839506,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,12.0,0.06456020372690859,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,12.0,0.05947032146650453,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,12.0,0.04862577570396193,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,24.0,0.08217815317323039,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,24.0,0.08062709349585663,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,24.0,0.07065388294050433,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,24.0,0.06333050738172206,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,24.0,0.060322542172508736,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,24.0,0.05084807159459273,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,0.1,0.1675123435811969,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,0.1,0.2292629097247341,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,0.1,0.188385324765133,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,0.1,0.21012248747579942,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,0.1,0.2327618997675871,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,0.1,0.22632508944806887,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,1.0,0.17604780327773273,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,1.0,0.17051565198457816,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,1.0,0.1661615136606588,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,1.0,0.21704715003065442,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,1.0,0.2587689470256553,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,1.0,0.27824802071301086,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,3.0,0.18231931020279624,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,3.0,0.18453025761512962,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,3.0,0.1710091013169214,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,3.0,0.24469228451774871,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,3.0,0.30431846879400265,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,3.0,0.30140109518794755,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,6.0,0.1787936021234956,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,6.0,0.1881062236112271,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,6.0,0.17133193065553423,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,6.0,0.2581662396256048,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,6.0,0.32198576212533403,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,6.0,0.3239390057070446,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,12.0,0.17709641125904305,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,12.0,0.1889667329003892,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,12.0,0.16656798517563978,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,12.0,0.26646669051939104,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,12.0,0.3285686024885028,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,12.0,0.3341284662333042,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,24.0,0.17528885986920148,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,24.0,0.18975616187796662,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,24.0,0.1620337329492208,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,24.0,0.2685779549280072,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,24.0,0.3329253016434417,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,24.0,0.3394050567097007,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.1,0.08820039996639577,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.1,0.07848166974875674,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.1,0.0637759922225855,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.1,0.06368925564865084,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.1,0.0522498552561679,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.1,0.04329172598270397,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.25,0.0883318209044297,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.25,0.07938832745923563,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.25,0.06876950320364224,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.25,0.06398061499424103,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.25,0.05756804509599006,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.25,0.04643196440910947,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.5,0.08717059849902616,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.5,0.07995830552625717,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.5,0.07099831913839506,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.5,0.06456020372690859,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.5,0.05947032146650453,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.5,0.04862577570396193,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,1.0,0.08279720977325,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,1.0,0.0803230707562612,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,1.0,0.0705991576319519,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,1.0,0.06342561118785521,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,1.0,0.06036548420131697,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,1.0,0.05088668744057857,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,2.0,0.07708260675696094,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,2.0,0.084418283855897,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,2.0,0.07032372470988223,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,2.0,0.0630409927963745,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,2.0,0.059518517869160736,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,2.0,0.053645944368150796,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,6.0,0.07209814558055364,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,6.0,0.08308270269719266,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,6.0,0.06987782566893484,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,6.0,0.06425523177855706,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,6.0,0.05806199830412093,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,6.0,0.05807587282655766,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+1,D1-D2,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+2,D2-D3,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+3,D3-D4,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+4,D4-D5,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+5,D5-D6,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.1,0.1832734447948747,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.1,0.18385073372331395,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.1,0.17116860963879635,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.1,0.25460974099755895,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.1,0.30833796894754933,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.1,0.30301742999521314,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.25,0.180108540198077,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.25,0.18818770581821034,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.25,0.17113336261839704,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.25,0.26279616615282514,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.25,0.32306625039202697,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.25,0.3249936044918647,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.5,0.17709641125904305,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.5,0.1889667329003892,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.5,0.16656798517563978,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.5,0.26646669051939104,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.5,0.3285686024885028,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.5,0.3341284662333042,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,1.0,0.17548991388879887,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,1.0,0.18955545268829121,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,1.0,0.16219569706732206,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,1.0,0.26889391639359383,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,1.0,0.33204682771701693,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,1.0,0.3398979711531993,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,2.0,0.17393955791839577,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,2.0,0.188326601152642,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,2.0,0.15787275938457768,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,2.0,0.2693756161343331,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,2.0,0.33088259739894976,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,2.0,0.3418048764016441,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,6.0,0.1764929276991901,3.0,recovery,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,6.0,0.1860907492337449,3.0,recovery,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,6.0,0.15357824526390584,3.0,recovery,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,6.0,0.26253068189540874,3.0,recovery,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,6.0,0.32909266530821407,3.0,recovery,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,6.0,0.3469189342850482,3.0,recovery,B-cell,Heat diffusion w/o stationary
+0,D0-D1,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+1,D1-D2,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+2,D2-D3,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+3,D3-D4,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+4,D4-D5,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+5,D5-D6,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/o stationary
+0,D0-D1,early,epsilon,gamma,0.5,0.1,0.07834444471785414,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,0.1,0.06947404707262696,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,0.1,0.08276492871412433,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,0.1,0.1046623301431266,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,0.1,0.07204402765994462,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,0.1,0.09749621837114704,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,3.0,0.0881949060344331,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,3.0,0.07142741114901523,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,3.0,0.06553577451569884,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,3.0,0.0632185585313977,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,3.0,0.05082724468535663,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,3.0,0.046077316839509,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,6.0,0.08266215871105957,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,6.0,0.07144536817756036,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,6.0,0.0671104137635788,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,6.0,0.0665036262927134,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,6.0,0.0523942127465816,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,6.0,0.0472535075069934,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,12.0,0.0749447054905586,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,12.0,0.07071525197563747,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,12.0,0.06960752466821184,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,12.0,0.0673755776674934,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,12.0,0.0548737170009124,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,12.0,0.05124264064438566,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,24.0,0.0677024088789034,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,24.0,0.0712956405869761,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,24.0,0.0675502815615167,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,24.0,0.06839760640230304,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,24.0,0.056319663444532764,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,24.0,0.051831458104520965,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,0.1,0.17292805543039216,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,0.1,0.2261907763023121,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,0.1,0.20337907647040077,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,0.1,0.202713182612689,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,0.1,0.22590266844492954,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,0.1,0.22485816452422294,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,1.0,,1.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,3.0,0.16112731361607596,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,3.0,0.18910002843035081,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,3.0,0.18428010302295525,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,3.0,0.2635464218916671,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,3.0,0.3186163336317926,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,3.0,0.2366482398720935,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,6.0,0.1588322157130953,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,6.0,0.19194042274033882,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,6.0,0.17567785664506977,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,6.0,0.27118541766231546,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,6.0,0.325654940773622,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,6.0,0.2849266037412654,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,12.0,0.15971731145630033,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,12.0,0.19525466820405368,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,12.0,0.1720466664423762,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,12.0,0.2639243662884448,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,12.0,0.3270084798353284,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,12.0,0.3140353172809857,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,24.0,0.15727537333106356,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,24.0,0.19729436640953033,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,24.0,0.16593700618270868,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,24.0,0.2587214435369621,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,24.0,0.3171592296509289,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,24.0,0.3294282353146563,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.1,0.08285451841712933,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.1,0.07093133939416897,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.1,0.06358038881877413,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.1,0.061026603844838434,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.1,0.0543836438736375,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.1,0.04366776798123451,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.25,0.0763571734624469,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.25,0.07141202018972037,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.25,0.0690744142301089,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.25,0.06497283367375467,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.25,0.050271168416242795,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.25,0.04709935923051047,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,0.5,0.0749447054905586,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,0.5,0.07071525197563747,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,0.5,0.06960752466821184,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,0.5,0.0673755776674934,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,0.5,0.0548737170009124,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,0.5,0.05124264064438566,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,1.0,0.07125942194119354,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,1.0,0.06932771831287787,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,1.0,0.06800721773296307,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,1.0,0.06933079103149246,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,1.0,0.0546338082755437,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,1.0,0.0525014451934768,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,2.0,0.06907639150757307,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,2.0,0.0686810136392045,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,2.0,0.06857603208796487,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,2.0,0.06960338666659627,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,2.0,0.05488545368349527,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,2.0,0.0552618546098858,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,6.0,0.06658491383757924,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,6.0,0.06783837217572884,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,6.0,0.06977879973012709,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,6.0,0.0702466022300716,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,6.0,0.05477656764704664,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,6.0,0.0581345749622472,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+1,D1-D2,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+2,D2-D3,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+3,D3-D4,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+4,D4-D5,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+5,D5-D6,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.1,0.15902710915602486,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.1,0.18589576689626167,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.1,0.18066418424328298,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.1,0.24473751236122396,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.1,0.3001484376120595,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.1,0.27799255575474774,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.25,0.159639491417631,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.25,0.1912877037521735,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.25,0.18139413571413177,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.25,0.2655743598417873,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.25,0.2426505669464378,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.25,0.2876900925543044,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,0.5,0.15971731145630033,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,0.5,0.19525466820405368,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,0.5,0.1720466664423762,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,0.5,0.2639243662884448,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,0.5,0.3270084798353284,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,0.5,0.3140353172809857,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,1.0,0.15871756584728317,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,1.0,0.19717634543010834,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,1.0,0.1671390653387972,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,1.0,0.25708452397897835,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,1.0,0.31533078996011016,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,1.0,0.3158620539003986,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,2.0,0.15752237207829642,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,2.0,0.19571441217799976,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,2.0,0.1590733105387634,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,2.0,0.24663297952258278,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,2.0,0.29922243545008304,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,2.0,0.3411811163037701,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,6.0,0.1577219321440109,3.0,recovery,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,6.0,0.19711221048393057,3.0,recovery,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,6.0,0.1540631705862864,3.0,recovery,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,6.0,0.23430864371151983,3.0,recovery,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,6.0,0.2949978335104799,3.0,recovery,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,6.0,0.34142035682498345,3.0,recovery,B-cell,Heat diffusion w/ stationary
+0,D0-D1,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+1,D1-D2,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+2,D2-D3,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+3,D3-D4,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+4,D4-D5,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+5,D5-D6,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Heat diffusion w/ stationary
+0,D0-D1,early,epsilon,gamma,0.5,0.1,0.07412419961143063,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,0.1,0.06855965629855987,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,0.1,0.0806979813206482,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,0.1,0.10511970700253948,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,0.1,0.0643602324869298,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,0.1,0.09630347225516271,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,1.0,0.0761740653471384,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,1.0,0.08668841687008166,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,1.0,0.061809158671763,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,1.0,0.08980095870866146,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,1.0,0.051702548262292564,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,1.0,0.04053540650744333,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,3.0,0.0669111769495493,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,3.0,0.06638042217603697,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,3.0,0.07649508870402456,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,3.0,0.06772606068924093,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,3.0,0.05749886145198004,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,3.0,0.055871236047962465,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,6.0,0.06735666516058493,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,6.0,0.06562234236759523,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,6.0,0.07683652525598139,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,6.0,0.0713795512465018,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,6.0,0.0622662430731864,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,6.0,0.05842395261521766,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,12.0,0.06641140537157807,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,12.0,0.0638900689543536,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,12.0,0.07518840640073314,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,12.0,0.06860124005377206,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,12.0,0.06170722284540813,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,12.0,0.06064230257825817,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,24.0,0.06571030992718004,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,24.0,0.06333667211584397,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,24.0,0.07278314783433328,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,24.0,0.06707339203405603,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,24.0,0.0601830589572531,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,24.0,0.06108088315979263,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+1,D1-D2,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+2,D2-D3,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+3,D3-D4,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+4,D4-D5,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+5,D5-D6,early,epsilon,gamma,0.5,,0.0377,,random,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,0.1,0.1732872333735328,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,0.1,0.22538182086664027,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,0.1,0.190339242651232,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,0.1,0.21093839139878265,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,0.1,0.23868861964820365,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,0.1,0.23727099487460337,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,1.0,0.17544666956702712,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,1.0,0.19134217382883204,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,1.0,0.14926934690993646,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,1.0,0.23363477791195386,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,1.0,0.26602389208854044,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,1.0,0.23160253968213984,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,3.0,0.16532980887941842,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,3.0,0.18056539480459236,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,3.0,0.17589849804448665,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,3.0,0.2226272560768838,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,3.0,0.2560350243471743,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,3.0,0.2842449076088297,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,6.0,0.16609642176003722,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,6.0,0.18576573317407286,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,6.0,0.17482306212514306,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,6.0,0.2364790274543386,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,6.0,0.30372977923700956,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,6.0,0.2720877210722015,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,12.0,0.16763243769287747,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,12.0,0.19184682788855878,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,12.0,0.171272030215975,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,12.0,0.2410079338579176,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,12.0,0.3145880546326094,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,12.0,0.3022059790738947,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,24.0,0.16864271362844774,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,24.0,0.1971047165234301,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,24.0,0.16828117100772208,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,24.0,0.242583358362225,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,24.0,0.322929019610988,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,24.0,0.33315974871167,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+1,D1-D2,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+2,D2-D3,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+3,D3-D4,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+4,D4-D5,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+5,D5-D6,late,epsilon,gamma,0.5,,0.121,,random,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,0.1,0.0665281167807654,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,0.1,0.06745066645468346,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,0.1,0.0760416644709432,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,0.1,0.06978454317011566,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,0.1,0.0623178186511599,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,0.1,0.053530029633679636,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,0.25,0.06669486489587349,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,0.25,0.06528625571118529,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,0.25,0.07685180552796783,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,0.25,0.0713012176316739,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,0.25,0.06198688486514187,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,0.25,0.05847236321787347,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,0.5,0.06641140537157807,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,0.5,0.0638900689543536,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,0.5,0.07518840640073314,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,0.5,0.06860124005377206,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,0.5,0.06170722284540813,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,0.5,0.06064230257825817,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,1.0,0.06502261985114251,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,1.0,0.06315630461081166,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,1.0,0.07449138832176797,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,1.0,0.06839594369260876,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,1.0,0.06032869521262,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,1.0,0.061854694766988995,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,2.0,0.06510095499090417,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,2.0,0.06365890546765694,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,2.0,0.06929030900051493,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,2.0,0.0668255773298632,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,2.0,0.0589535472293338,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,2.0,0.060700875766988203,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,6.0,0.06404681938194993,3.0,recovery,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,6.0,0.06313948166335646,3.0,recovery,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,6.0,0.0660720055366082,3.0,recovery,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,6.0,0.0673144514450862,3.0,recovery,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,6.0,0.05679161770225366,3.0,recovery,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,6.0,0.061047742645783935,3.0,recovery,B-cell,Euclidean
+0,D0-D1,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+1,D1-D2,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+2,D2-D3,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+3,D3-D4,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+4,D4-D5,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+5,D5-D6,early,gamma,epsilon,12.0,,0.0377,,random,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,0.1,0.16492438210509008,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,0.1,0.17988869927151455,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,0.1,0.17816357002745387,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,0.1,0.22816758584218325,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,0.1,0.28864953573612956,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,0.1,0.21980521252318763,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,0.25,0.16563901325743507,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,0.25,0.185952154937152,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,0.25,0.17491027954809565,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,0.25,0.2379619077986256,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,0.25,0.3012817848706791,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,0.25,0.2681129422023026,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,0.5,0.16763243769287747,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,0.5,0.19184682788855878,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,0.5,0.171272030215975,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,0.5,0.2410079338579176,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,0.5,0.3145880546326094,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,0.5,0.3022059790738947,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,1.0,0.16869832266274132,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,1.0,0.19543758205637007,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,1.0,0.17162759099940295,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,1.0,0.2374274966525128,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,1.0,0.3217590258658577,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,1.0,0.3316489341343287,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,2.0,0.16652034069376545,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,2.0,0.20179522538859698,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,2.0,0.1670071918303335,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,2.0,0.24396641257743112,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,2.0,0.3218446971059714,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,2.0,0.3384352149109578,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,6.0,0.16341334561001167,3.0,recovery,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,6.0,0.20307536574302468,3.0,recovery,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,6.0,0.16400172577810165,3.0,recovery,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,6.0,0.23445069513807013,3.0,recovery,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,6.0,0.30928916661257483,3.0,recovery,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,6.0,0.3399314728757108,3.0,recovery,B-cell,Euclidean
+0,D0-D1,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+1,D1-D2,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+2,D2-D3,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+3,D3-D4,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+4,D4-D5,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+5,D5-D6,late,gamma,epsilon,12.0,,0.121,,random,B-cell,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,0.1,0.12085222552913207,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,0.1,0.11408488340021063,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,0.1,0.09658438029583656,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,0.1,0.08909196223661765,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,0.1,0.08807493747954766,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,0.1,0.08155022125168693,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,1.0,0.09763128325824316,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,1.0,0.09280737466495982,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,1.0,0.07685843448031893,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,1.0,0.08730836249738166,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,1.0,0.08860326604907154,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,1.0,0.0761188004190995,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,3.0,0.10323364205336712,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,3.0,0.10658128282131829,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,3.0,0.11844099622705924,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,3.0,0.09809304408292203,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,3.0,0.0792290704466527,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,3.0,0.07066229485981367,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,6.0,0.10318234006513598,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,6.0,0.12773029331008734,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,6.0,0.12628204166191212,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,6.0,0.09340685282765944,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,6.0,0.08299416850782153,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,6.0,0.07274353342792003,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,12.0,0.10631921638484022,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,12.0,0.12961740346438153,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,12.0,0.11716330485053363,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,12.0,0.0940629308878697,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,12.0,0.0843628982825615,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,12.0,0.0737240905954557,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,24.0,0.10835773046428793,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,24.0,0.13040197450766583,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,24.0,0.1110634563292323,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,24.0,0.09431714534338226,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,24.0,0.085518621291903,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,24.0,0.0733809202910858,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,0.1,0.21629367468668137,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,0.1,0.2288614053609359,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,0.1,0.25238488362450506,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,0.1,0.2734683633240356,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,0.1,0.24553045480301328,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,0.1,0.24095075356131912,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,1.0,0.24174121556635406,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,1.0,0.21538133825145944,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,1.0,0.2523809176803267,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,1.0,0.2738244976464284,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,1.0,0.23850491559058162,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,1.0,0.25136204870696166,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,3.0,0.24735049647414595,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,3.0,0.2104507688877367,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,3.0,0.22274233977042365,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,3.0,0.24611108863621456,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,3.0,0.26834657444111937,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,3.0,0.26930247299056587,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,6.0,0.2432118858394939,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,6.0,0.20447795831242285,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,6.0,0.21641756608558552,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,6.0,0.24862395164709258,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,6.0,0.2741567262467061,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,6.0,0.28849929548290065,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,12.0,0.2384482423840916,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,12.0,0.20510378229117232,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,12.0,0.2237567735238782,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,12.0,0.2563497917584816,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,12.0,0.2692087203314286,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,12.0,0.29630559405351425,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,24.0,0.2368711750899409,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,24.0,0.20659888047077943,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,24.0,0.22965431443992534,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,24.0,0.2559897793319424,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,24.0,0.2675866504257438,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,24.0,0.29344375941084444,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.1,0.10087040849964612,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.1,0.12489990350168145,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.1,0.13610229659874953,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.1,0.09931734926143833,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.1,0.0788665610365911,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.1,0.07348672870322066,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.25,0.1032334988625956,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.25,0.12779382100213274,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.25,0.12772609946253835,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.25,0.09534079444637711,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.25,0.08185527844779412,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.25,0.07359609289861187,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.5,0.10631921638484022,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.5,0.12961740346438153,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.5,0.11716330485053363,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.5,0.0940629308878697,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.5,0.0843628982825615,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.5,0.0737240905954557,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,1.0,0.10819439446634006,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,1.0,0.13015343173396532,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,1.0,0.10992046700387607,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,1.0,0.09391241989489517,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,1.0,0.08567553515520436,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,1.0,0.07338597973643175,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,2.0,0.1098923181768433,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,2.0,0.1288402159700062,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,2.0,0.10777803253901759,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,2.0,0.09183365865999356,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,2.0,0.08545715153920168,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,2.0,0.07330549233374946,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,6.0,0.11267179499189907,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,6.0,0.12394638599452801,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,6.0,0.1043033578403334,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,6.0,0.08570642221684614,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,6.0,0.08465806080597034,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,6.0,0.07357000432889706,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.1,0.24677602221456382,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.1,0.20602386368821213,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.1,0.20911674984108877,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.1,0.24838280470389765,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.1,0.2818409927486349,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.1,0.29743398372921953,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.25,0.2427753750279733,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.25,0.2044894126997042,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.25,0.21529983130695693,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.25,0.2538646385481535,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.25,0.2754898553388077,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.25,0.29744250657681914,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.5,0.2384482423840916,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.5,0.20510378229117232,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.5,0.2237567735238782,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.5,0.2563497917584816,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.5,0.2692087203314286,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.5,0.29630559405351425,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,1.0,0.23713144771781577,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,1.0,0.206996853968353,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,1.0,0.23088371490567103,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,1.0,0.25551945614604443,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,1.0,0.26665275721047416,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,1.0,0.2935920232353316,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,2.0,0.23397508086491495,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,2.0,0.20803846354458674,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,2.0,0.2340952414841482,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,2.0,0.26079950638864396,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,2.0,0.26632338024322527,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,2.0,0.290634598243164,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,6.0,0.22787505582221387,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,6.0,0.21028569919404497,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,6.0,0.23519194894209228,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,6.0,0.2753192149751387,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,6.0,0.27162945189109183,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,6.0,0.2891822207632656,3.0,recovery,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+1,W3-W5,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+2,W5-W7,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+3,W7-W9,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+4,W9-W12,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+5,W12-W16,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/o stationary
+0,W0-W3,early,epsilon,gamma,0.5,0.1,0.11849434946108571,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,0.1,0.10640425179729669,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,0.1,0.09798929325325496,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,0.1,0.08795317829684253,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,0.1,0.0891803435091052,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,0.1,0.09315291460286257,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,1.0,0.09187642865101166,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,1.0,0.10541456913498526,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,1.0,0.09448285662864514,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,1.0,0.08781206813018577,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,1.0,0.08330267742391946,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,1.0,0.08026721642074518,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,3.0,0.10037624254024091,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,3.0,0.1079853912344632,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,3.0,0.09084824124632607,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,3.0,0.08588656894068077,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,3.0,0.08127737171713523,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,3.0,0.06765903009383327,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,6.0,0.10167405097995447,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,6.0,0.10746951931067587,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,6.0,0.08779241087578747,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,6.0,0.08355343751398418,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,6.0,0.08263505326888906,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,6.0,0.06689111406784687,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,12.0,0.10140733302718626,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,12.0,0.1044457762873328,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,12.0,0.0855186489210623,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,12.0,0.08090318567164116,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,12.0,0.08018940204592893,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,12.0,0.06778302949362934,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,24.0,0.10186692939510134,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,24.0,0.10375661830967042,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,24.0,0.08230726530685505,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,24.0,0.08141487179827633,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,24.0,0.08307820150081736,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,24.0,0.0690938117735006,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,0.1,0.21920407647521714,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,0.1,0.2330730250187658,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,0.1,0.24260416722987962,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,0.1,0.2751867212266362,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,0.1,0.24715786667041958,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,0.1,0.25175572336931545,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,1.0,0.23126748259990967,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,1.0,0.22390877724097114,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,1.0,0.253264770534815,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,1.0,0.28153004446553426,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,1.0,0.2235745609979107,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,1.0,0.2432587397092111,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,3.0,0.2458652547361839,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,3.0,0.225098951688505,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,3.0,0.2539166038597625,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,3.0,0.2547637950039045,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,3.0,0.259019402521355,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,3.0,0.23071401351254658,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,6.0,0.24363810696705332,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,6.0,0.22368785759500262,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,6.0,0.2621042781822845,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,6.0,0.2609048559145601,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,6.0,0.2395144787075247,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,6.0,0.2594652898682477,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,12.0,0.2380076601975927,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,12.0,0.2230342914149619,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,12.0,0.2665267891858143,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,12.0,0.2637967604184768,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,12.0,0.25077682946484253,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,12.0,0.26883839550059774,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,24.0,0.23431160587791688,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,24.0,0.2249920743556184,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,24.0,0.2688849230865326,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,24.0,0.26043501115095125,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,24.0,0.2498688074931037,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,24.0,0.26438270740167336,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.1,0.09964985613077319,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.1,0.10675976689416421,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.1,0.09310733279447385,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.1,0.08994278504940069,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.1,0.07689937535075174,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.1,0.0659526746013336,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.25,0.10199011611635721,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.25,0.10700433719927627,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.25,0.08545696319526214,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.25,0.08213532219632236,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.25,0.08051175703959411,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.25,0.06748252209781992,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,0.5,0.10140733302718626,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,0.5,0.1044457762873328,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,0.5,0.0855186489210623,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,0.5,0.08090318567164116,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,0.5,0.08018940204592893,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,0.5,0.06778302949362934,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,1.0,0.10154374112110272,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,1.0,0.10357578833602189,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,1.0,0.08490854827022021,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,1.0,0.0834595985536478,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,1.0,0.08270702712089037,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,1.0,0.0683938848828754,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,2.0,0.10005575542090424,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,2.0,0.0980168710598519,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,2.0,0.0837273467408877,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,2.0,0.08196771834314986,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,2.0,0.08234137635229137,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,2.0,0.06818956405075793,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,6.0,0.09951351101323484,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,6.0,0.09852213820808037,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,6.0,0.08551669375621129,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,6.0,0.08566302045546707,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,6.0,0.07651307293763072,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,6.0,0.06936787903740667,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.1,0.24521352778784897,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.1,0.22096465156177927,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.1,0.24852529876339258,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.1,0.24964741000459725,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.1,0.26132138853367143,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.1,0.24653515170769968,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.25,0.2432810085320195,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.25,0.22398905669426247,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.25,0.25692718006883825,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.25,0.25969217500282143,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.25,0.2691238040953986,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.25,0.2568424830560625,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,0.5,0.2380076601975927,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,0.5,0.2230342914149619,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,0.5,0.2665267891858143,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,0.5,0.2637967604184768,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,0.5,0.25077682946484253,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,0.5,0.26883839550059774,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,1.0,0.23544473851682746,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,1.0,0.2237711024715614,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,1.0,0.27042762136790505,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,1.0,0.26343882733428564,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,1.0,0.2555672465960676,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,1.0,0.2558606710948739,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,2.0,0.2336462778333482,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,2.0,0.2265981701115233,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,2.0,0.2677352241802244,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,2.0,0.27107146049811187,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,2.0,0.25654733122042767,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,2.0,0.269790382717199,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,6.0,0.22783082877355101,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,6.0,0.22699599839991466,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,6.0,0.2615296684632961,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,6.0,0.2791106108127332,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,6.0,0.2730800624351568,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,6.0,0.2744104289268592,3.0,recovery,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+1,W3-W5,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+2,W5-W7,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+3,W7-W9,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+4,W9-W12,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+5,W12-W16,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Heat diffusion w/ stationary
+0,W0-W3,early,epsilon,gamma,0.5,0.1,0.11999668595209494,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,0.1,0.10758845290998376,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,0.1,0.09997797105208246,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,0.1,0.09925338779099672,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,0.1,0.09503782564840262,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,0.1,0.08590498160810206,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,1.0,0.11121466200895387,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,1.0,0.08064594693005937,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,1.0,0.093833899556579,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,1.0,0.09497911313435643,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,1.0,0.0804760701392499,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,1.0,0.07212552173879692,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,3.0,0.08662181476557074,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,3.0,0.0825699111763228,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,3.0,0.08077602270346994,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,3.0,0.08086315525613197,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,3.0,0.07888360039509414,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,3.0,0.07774112912558094,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,6.0,0.08435451523808533,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,6.0,0.08287247971710517,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,6.0,0.07979672895501466,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,6.0,0.08182798985481747,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,6.0,0.08013664158403981,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,6.0,0.0717799058042865,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,12.0,0.08648629433485013,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,12.0,0.08381986075867225,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,12.0,0.08004456850186283,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,12.0,0.08148250144533004,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,12.0,0.07919624602356913,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,12.0,0.07335858553741853,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,24.0,0.08880618919953977,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,24.0,0.08904091823930933,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,24.0,0.07975351535410494,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,24.0,0.081222884029521,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,24.0,0.0784075298491213,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,24.0,0.0752064373667042,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+1,W3-W5,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+2,W5-W7,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+3,W7-W9,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+4,W9-W12,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+5,W12-W16,early,epsilon,gamma,0.5,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,0.1,0.21617191058563412,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,0.1,0.23652498756248916,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,0.1,0.24330752077313134,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,0.1,0.2634318202083137,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,0.1,0.2516326527073021,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,0.1,0.24095711063871805,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,1.0,0.21760047255825385,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,1.0,0.25296521393465615,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,1.0,0.250016918153887,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,1.0,0.2660925950012633,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,1.0,0.23131198353731883,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,1.0,0.23794708291811187,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,3.0,0.2384656983168908,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,3.0,0.25164494437128443,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,3.0,0.2452632315362908,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,3.0,0.25929608597234455,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,3.0,0.2527041215953806,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,3.0,0.23007480293253293,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,6.0,0.24637879409566055,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,6.0,0.2537536553011735,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,6.0,0.2503287818429784,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,6.0,0.2595393849611552,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,6.0,0.250494844345068,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,6.0,0.25099279285817283,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,12.0,0.24568743301275373,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,12.0,0.2529672754408314,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,12.0,0.25151599290437393,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,12.0,0.2600659685302415,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,12.0,0.2573008905356411,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,12.0,0.25609896504066126,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,24.0,0.2431519391244754,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,24.0,0.24900588947644767,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,24.0,0.25375856417658965,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,24.0,0.262460672769493,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,24.0,0.25953482113091436,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,24.0,0.2566713821919346,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+1,W3-W5,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+2,W5-W7,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+3,W7-W9,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+4,W9-W12,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+5,W12-W16,late,epsilon,gamma,0.5,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,0.1,0.0840559412461852,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,0.1,0.08302566659133004,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,0.1,0.07863499251662213,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,0.1,0.08338366666364226,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,0.1,0.07734279442013563,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,0.1,0.07102778564829777,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,0.25,0.08495840111556896,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,0.25,0.08289842282637629,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,0.25,0.07946807988636986,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,0.25,0.08323015403372692,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,0.25,0.07781644597302302,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,0.25,0.07210081139063797,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,0.5,0.08648629433485013,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,0.5,0.08381986075867225,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,0.5,0.08004456850186283,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,0.5,0.08148250144533004,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,0.5,0.07919624602356913,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,0.5,0.07335858553741853,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,1.0,0.08916178635842507,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,1.0,0.08783590031543291,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,1.0,0.07976435528669017,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,1.0,0.08099888775073877,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,1.0,0.0784786445571605,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,1.0,0.0761876958490073,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,2.0,0.09055512259095416,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,2.0,0.09000327156647193,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,2.0,0.07955134828880667,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,2.0,0.0789047415401561,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,2.0,0.07811805568740803,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,2.0,0.07526118080689607,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,6.0,0.08992718622201012,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,6.0,0.09234513626995679,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,6.0,0.07967311851967197,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,6.0,0.0776264758130856,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,6.0,0.07902020175133449,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,6.0,0.07569997593163283,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+1,W3-W5,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+2,W5-W7,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+3,W7-W9,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+4,W9-W12,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+5,W12-W16,early,gamma,epsilon,12.0,,0.0763333333333333,,random,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,0.1,0.24035447205856109,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,0.1,0.24911131373925685,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,0.1,0.2491377872397871,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,0.1,0.25671215530852165,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,0.1,0.24751570292087643,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,0.1,0.248190642341752,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,0.25,0.24552919297546238,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,0.25,0.2534393889171403,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,0.25,0.25077703853480776,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,0.25,0.2598896882745068,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,0.25,0.2578414330387035,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,0.25,0.25536449179744974,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,0.5,0.24568743301275373,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,0.5,0.2529672754408314,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,0.5,0.25151599290437393,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,0.5,0.2600659685302415,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,0.5,0.2573008905356411,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,0.5,0.25609896504066126,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,1.0,0.24284235215446726,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,1.0,0.24883666049249378,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,1.0,0.2528792602197219,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,1.0,0.26115483020273267,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,1.0,0.2624254341939754,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,1.0,0.25917808794001124,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,2.0,0.24254423745947729,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,2.0,0.247150719008535,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,2.0,0.2548974234498889,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,2.0,0.26408771649259194,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,2.0,0.26208480866093575,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,2.0,0.2562283870344293,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,6.0,0.23772246642585027,3.0,recovery,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,6.0,0.24304104981963423,3.0,recovery,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,6.0,0.25608851704178587,3.0,recovery,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,6.0,0.26748970560618673,3.0,recovery,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,6.0,0.26403195471610275,3.0,recovery,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,6.0,0.2541237135888122,3.0,recovery,Atherosclerosis,Euclidean
+0,W0-W3,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+1,W3-W5,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+2,W5-W7,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+3,W7-W9,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+4,W9-W12,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean
+5,W12-W16,late,gamma,epsilon,12.0,,0.1938333333333333,,random,Atherosclerosis,Euclidean

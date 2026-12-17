@@ -1,0 +1,848 @@
+source,term_id,term_name,FDR,term_size,query_size,intersection_size
+GO:BP,GO:0002181,cytoplasmic translation,9.2594625141056e-21,182,1073,59
+GO:BP,GO:0043062,extracellular structure organization,1.6892259119197133e-18,201,1073,59
+GO:BP,GO:0030198,extracellular matrix organization,1.6892259119197133e-18,201,1073,59
+GO:BP,GO:0045229,external encapsulating structure organization,1.6892259119197133e-18,201,1073,59
+GO:BP,GO:0030036,actin cytoskeleton organization,6.503090462332641e-15,489,1073,92
+GO:BP,GO:0009611,response to wounding,6.844776293286893e-15,346,1073,74
+GO:BP,GO:0048514,blood vessel morphogenesis,7.878721491154639e-14,434,1073,83
+GO:BP,GO:0031589,cell-substrate adhesion,1.7726407466841957e-12,237,1073,55
+GO:BP,GO:0001525,angiogenesis,2.984191492044099e-12,379,1073,73
+GO:BP,GO:0003013,circulatory system process,2.500576250121347e-11,322,1073,64
+GO:BP,GO:0007015,actin filament organization,2.8379838600880718e-11,315,1073,63
+GO:BP,GO:0030155,regulation of cell adhesion,3.088338288957238e-11,474,1073,82
+GO:BP,GO:0042060,wound healing,4.0125933377939946e-11,263,1073,56
+GO:BP,GO:0040017,positive regulation of locomotion,7.777306385562474e-11,397,1073,72
+GO:BP,GO:0030335,positive regulation of cell migration,9.551409522969683e-11,382,1073,70
+GO:BP,GO:2000147,positive regulation of cell motility,1.0194074155028928e-10,391,1073,71
+GO:BP,GO:0034330,cell junction organization,5.713522419881792e-10,476,1073,79
+GO:BP,GO:0008015,blood circulation,5.851659183025152e-10,266,1073,54
+GO:BP,GO:0006508,proteolysis,6.97041392094109e-10,434,1073,74
+GO:BP,GO:2000146,negative regulation of cell motility,6.3851607559044315e-09,212,1073,45
+GO:BP,GO:0031639,plasminogen activation,2.4057522523652724e-08,15,1073,11
+GO:BP,GO:0040013,negative regulation of locomotion,2.4934988097661953e-08,221,1073,45
+GO:BP,GO:0051017,actin filament bundle assembly,2.5442172223330327e-08,119,1073,31
+GO:BP,GO:0050886,endocrine process,2.6055187660190205e-08,43,1073,18
+GO:BP,GO:0006897,endocytosis,2.6717085921207842e-08,461,1073,73
+GO:BP,GO:0043065,positive regulation of apoptotic process,2.9927425126587215e-08,364,1073,62
+GO:BP,GO:0043068,positive regulation of programmed cell death,3.3849192650939105e-08,374,1073,63
+GO:BP,GO:0061572,actin filament bundle organization,3.753478689374426e-08,121,1073,31
+GO:BP,GO:1901342,regulation of vasculature development,3.830350339652373e-08,201,1073,42
+GO:BP,GO:0061564,axon development,4.4572759033934215e-08,316,1073,56
+GO:BP,GO:0010810,regulation of cell-substrate adhesion,4.5930444193558024e-08,150,1073,35
+GO:BP,GO:0070848,response to growth factor,4.5942315556095235e-08,495,1073,76
+GO:BP,GO:0071363,cellular response to growth factor stimulus,4.7860841807009456e-08,477,1073,74
+GO:BP,GO:0010755,regulation of plasminogen activation,6.303430245757677e-08,13,1073,10
+GO:BP,GO:0030336,negative regulation of cell migration,6.715068514922338e-08,205,1073,42
+GO:BP,GO:0030199,collagen fibril organization,7.885618495149734e-08,51,1073,19
+GO:BP,GO:0045765,regulation of angiogenesis,1.788971979878103e-07,196,1073,40
+GO:BP,GO:0007229,integrin-mediated signaling pathway,2.163150520549243e-07,77,1073,23
+GO:BP,GO:0042445,hormone metabolic process,4.655092123163731e-07,106,1073,27
+GO:BP,GO:0051050,positive regulation of transport,6.267401469558828e-07,469,1073,70
+GO:BP,GO:0007162,negative regulation of cell adhesion,6.677562010150326e-07,166,1073,35
+GO:BP,GO:0032963,collagen metabolic process,6.68530970618603e-07,69,1073,21
+GO:BP,GO:0034329,cell junction assembly,7.408219765912835e-07,281,1073,49
+GO:BP,GO:0061061,muscle structure development,7.638891690004654e-07,434,1073,66
+GO:BP,GO:0048771,tissue remodeling,8.45685715528559e-07,116,1073,28
+GO:BP,GO:0007160,cell-matrix adhesion,9.28639829838814e-07,153,1073,33
+GO:BP,GO:0048729,tissue morphogenesis,9.365068660751066e-07,381,1073,60
+GO:BP,GO:0120039,plasma membrane bounded cell projection morphogenesis,9.46323162261392e-07,418,1073,64
+GO:BP,GO:1990778,protein localization to cell periphery,1.0748902703484242e-06,242,1073,44
+GO:BP,GO:0048858,cell projection morphogenesis,1.3431144025194748e-06,422,1073,64
+GO:BP,GO:0120035,regulation of plasma membrane bounded cell projection organization,1.3969391461435177e-06,432,1073,65
+GO:BP,GO:0048812,neuron projection morphogenesis,1.3969391461435177e-06,404,1073,62
+GO:BP,GO:0031638,zymogen activation,1.3969391461435177e-06,24,1073,12
+GO:BP,GO:0030162,regulation of proteolysis,1.4523162570634168e-06,105,1073,26
+GO:BP,GO:0006935,chemotaxis,1.4909100991818117e-06,245,1073,44
+GO:BP,GO:0008217,regulation of blood pressure,1.4909100991818117e-06,85,1073,23
+GO:BP,GO:0042330,taxis,1.4909100991818117e-06,245,1073,44
+GO:BP,GO:0031344,regulation of cell projection organization,1.5611157798425167e-06,443,1073,66
+GO:BP,GO:0044057,regulation of system process,1.662638492272216e-06,263,1073,46
+GO:BP,GO:0060627,regulation of vesicle-mediated transport,2.187110000472066e-06,327,1073,53
+GO:BP,GO:0007409,axonogenesis,2.233176988244306e-06,283,1073,48
+GO:BP,GO:0003044,regulation of systemic arterial blood pressure mediated by a chemical signal,2.664057937416697e-06,21,1073,11
+GO:BP,GO:0001501,skeletal system development,2.905377684950903e-06,321,1073,52
+GO:BP,GO:0030855,epithelial cell differentiation,3.2144641952267924e-06,386,1073,59
+GO:BP,GO:0030100,regulation of endocytosis,4.1123452042881145e-06,187,1073,36
+GO:BP,GO:0003073,regulation of systemic arterial blood pressure,4.3180801612579416e-06,41,1073,15
+GO:BP,GO:0016485,protein processing,4.825533838615052e-06,126,1073,28
+GO:BP,GO:0001990,regulation of systemic arterial blood pressure by hormone,5.001914343139609e-06,18,1073,10
+GO:BP,GO:1904018,positive regulation of vasculature development,5.08451650780567e-06,119,1073,27
+GO:BP,GO:0003205,cardiac chamber development,5.3011284238034584e-06,112,1073,26
+GO:BP,GO:1903034,regulation of response to wounding,5.448852336468119e-06,98,1073,24
+GO:BP,GO:0003018,vascular process in circulatory system,6.7989166837790584e-06,151,1073,31
+GO:BP,GO:0060537,muscle tissue development,7.081339611651962e-06,259,1073,44
+GO:BP,GO:0050877,nervous system process,9.8875361496465e-06,476,1073,67
+GO:BP,GO:0051896,regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,1.0516046489995978e-05,178,1073,34
+GO:BP,GO:0050808,synapse organization,1.117556830880767e-05,308,1073,49
+GO:BP,GO:0009100,glycoprotein metabolic process,1.3870555296858135e-05,222,1073,39
+GO:BP,GO:0051604,protein maturation,1.571807183633311e-05,358,1073,54
+GO:BP,GO:0044092,negative regulation of molecular function,1.6985401231046455e-05,250,1073,42
+GO:BP,GO:0072659,protein localization to plasma membrane,1.7965421149150234e-05,199,1073,36
+GO:BP,GO:0072657,protein localization to membrane,1.946383306670958e-05,296,1073,47
+GO:BP,GO:0003206,cardiac chamber morphogenesis,1.9492120865978497e-05,77,1073,20
+GO:BP,GO:0043542,endothelial cell migration,2.257455147765555e-05,176,1073,33
+GO:BP,GO:0070613,regulation of protein processing,2.2814225991438893e-05,30,1073,12
+GO:BP,GO:0085029,extracellular matrix assembly,2.2814225991438893e-05,30,1073,12
+GO:BP,GO:0010817,regulation of hormone levels,2.2814225991438893e-05,253,1073,42
+GO:BP,GO:0030001,metal ion transport,2.608619725798666e-05,412,1073,59
+GO:BP,GO:0044089,positive regulation of cellular component biogenesis,2.7082284144230578e-05,346,1073,52
+GO:BP,GO:0048667,cell morphogenesis involved in neuron differentiation,2.7405563374869047e-05,365,1073,54
+GO:BP,GO:0050818,regulation of coagulation,2.7908076557815545e-05,47,1073,15
+GO:BP,GO:0001991,regulation of systemic arterial blood pressure by circulatory renin-angiotensin,2.8160048459176357e-05,13,1073,8
+GO:BP,GO:0045766,positive regulation of angiogenesis,2.90893146199838e-05,115,1073,25
+GO:BP,GO:0090288,negative regulation of cellular response to growth factor stimulus,3.063689816682119e-05,66,1073,18
+GO:BP,GO:0007596,blood coagulation,3.253483019994277e-05,131,1073,27
+GO:BP,GO:0051248,negative regulation of protein metabolic process,3.878964098914726e-05,437,1073,61
+GO:BP,GO:0003158,endothelium development,3.955145525889593e-05,102,1073,23
+GO:BP,GO:0032970,regulation of actin filament-based process,4.034353640918999e-05,268,1073,43
+GO:BP,GO:0050817,coagulation,4.36018545931833e-05,133,1073,27
+GO:BP,GO:0051051,negative regulation of transport,4.42378467467193e-05,260,1073,42
+GO:BP,GO:0007507,heart development,4.733445071311236e-05,401,1073,57
+GO:BP,GO:0042692,muscle cell differentiation,4.816697336608825e-05,252,1073,41
+GO:BP,GO:0031032,actomyosin structure organization,4.919464032885653e-05,134,1073,27
+GO:BP,GO:0007599,hemostasis,4.919464032885653e-05,134,1073,27
+GO:BP,GO:0006816,calcium ion transport,4.919464032885653e-05,217,1073,37
+GO:BP,GO:0008285,negative regulation of cell population proliferation,5.011037853137439e-05,441,1073,61
+GO:BP,GO:0006066,alcohol metabolic process,5.218486332115026e-05,209,1073,36
+GO:BP,GO:0015850,organic hydroxy compound transport,5.59508098419486e-05,135,1073,27
+GO:BP,GO:0061041,regulation of wound healing,5.98018012628748e-05,76,1073,19
+GO:BP,GO:0006869,lipid transport,6.204718287546405e-05,246,1073,40
+GO:BP,GO:0001667,ameboidal-type cell migration,6.453390415418541e-05,177,1073,32
+GO:BP,GO:1903317,regulation of protein maturation,6.513492855063431e-05,33,1073,12
+GO:BP,GO:0031099,regeneration,6.582246285077952e-05,98,1073,22
+GO:BP,GO:0043269,regulation of monoatomic ion transport,6.734592196537187e-05,203,1073,35
+GO:BP,GO:1903522,regulation of blood circulation,6.902442300908187e-05,121,1073,25
+GO:BP,GO:0045861,negative regulation of proteolysis,7.491930184120433e-05,39,1073,13
+GO:BP,GO:0045216,cell-cell junction organization,7.977926507568503e-05,122,1073,25
+GO:BP,GO:0051046,regulation of secretion,8.320171450473841e-05,323,1073,48
+GO:BP,GO:0071674,mononuclear cell migration,8.897374797070535e-05,115,1073,24
+GO:BP,GO:0003382,epithelial cell morphogenesis,8.936998230143287e-05,19,1073,9
+GO:BP,GO:0061684,chaperone-mediated autophagy,8.936998230143287e-05,11,1073,7
+GO:BP,GO:0006954,inflammatory response,8.953253388299337e-05,470,1073,63
+GO:BP,GO:0007178,cell surface receptor protein serine/threonine kinase signaling pathway,9.730141391980689e-05,251,1073,40
+GO:BP,GO:0050878,regulation of body fluid levels,9.81321587999602e-05,198,1073,34
+GO:BP,GO:0035904,aorta development,0.0001012925853328,46,1073,14
+GO:BP,GO:0003081,regulation of systemic arterial blood pressure by renin-angiotensin,0.0001016958238398,15,1073,8
+GO:BP,GO:0030509,BMP signaling pathway,0.0001047259971996,101,1073,22
+GO:BP,GO:0014706,striated muscle tissue development,0.000104908843621,243,1073,39
+GO:BP,GO:0141091,transforming growth factor beta receptor superfamily signaling pathway,0.000104908843621,234,1073,38
+GO:BP,GO:0043491,phosphatidylinositol 3-kinase/protein kinase B signal transduction,0.0001105282549642,208,1073,35
+GO:BP,GO:0006898,receptor-mediated endocytosis,0.00011567762881,174,1073,31
+GO:BP,GO:1900046,regulation of hemostasis,0.0001298121218115,41,1073,13
+GO:BP,GO:0010812,negative regulation of cell-substrate adhesion,0.0001298121218115,41,1073,13
+GO:BP,GO:0030193,regulation of blood coagulation,0.0001298121218115,41,1073,13
+GO:BP,GO:0010038,response to metal ion,0.0001355616932092,184,1073,32
+GO:BP,GO:0090287,regulation of cellular response to growth factor stimulus,0.0001359509741272,219,1073,36
+GO:BP,GO:0000165,MAPK cascade,0.0001366185368199,467,1073,62
+GO:BP,GO:1905517,macrophage migration,0.0001400903020443,30,1073,11
+GO:BP,GO:0003231,cardiac ventricle development,0.0001431704764692,81,1073,19
+GO:BP,GO:0002064,epithelial cell development,0.0001526989777276,135,1073,26
+GO:BP,GO:0044283,small molecule biosynthetic process,0.0001631391438893,361,1073,51
+GO:BP,GO:0042391,regulation of membrane potential,0.0001710746247628,195,1073,33
+GO:BP,GO:0060840,artery development,0.0001738359120437,75,1073,18
+GO:BP,GO:0010876,lipid localization,0.0001742168186178,258,1073,40
+GO:BP,GO:0010955,negative regulation of protein processing,0.0001772608164967,12,1073,7
+GO:BP,GO:0042177,negative regulation of protein catabolic process,0.0001846381184013,105,1073,22
+GO:BP,GO:0071773,cellular response to BMP stimulus,0.0001846381184013,105,1073,22
+GO:BP,GO:0071772,response to BMP,0.0001846381184013,105,1073,22
+GO:BP,GO:0050900,leukocyte migration,0.0001901911250594,205,1073,34
+GO:BP,GO:0071248,cellular response to metal ion,0.0002026581275635,98,1073,21
+GO:BP,GO:0006516,glycoprotein catabolic process,0.0002143516761855,26,1073,10
+GO:BP,GO:0043408,regulation of MAPK cascade,0.0002174832824356,385,1073,53
+GO:BP,GO:0006936,muscle contraction,0.0002287810421097,172,1073,30
+GO:BP,GO:0050673,epithelial cell proliferation,0.0002289481750213,280,1073,42
+GO:BP,GO:0090066,regulation of anatomical structure size,0.0002312295194539,318,1073,46
+GO:BP,GO:0010959,regulation of metal ion transport,0.0002537667108242,173,1073,30
+GO:BP,GO:0050678,regulation of epithelial cell proliferation,0.0002537667108242,226,1073,36
+GO:BP,GO:0010975,regulation of neuron projection development,0.0002591649127335,291,1073,43
+GO:BP,GO:0072577,endothelial cell apoptotic process,0.0002759506640405,44,1073,13
+GO:BP,GO:0045785,positive regulation of cell adhesion,0.0002807329357514,292,1073,43
+GO:BP,GO:0016486,peptide hormone processing,0.0003229495061315,22,1073,9
+GO:BP,GO:1903318,negative regulation of protein maturation,0.0003314690136306,13,1073,7
+GO:BP,GO:0001894,tissue homeostasis,0.0003326719140712,150,1073,27
+GO:BP,GO:0060249,anatomical structure homeostasis,0.0003326719140712,150,1073,27
+GO:BP,GO:0034308,primary alcohol metabolic process,0.0003510071980918,45,1073,13
+GO:BP,GO:0010594,regulation of endothelial cell migration,0.0003597184925373,134,1073,25
+GO:BP,GO:0007600,sensory perception,0.0003606135683647,194,1073,32
+GO:BP,GO:0060348,bone development,0.0003903004169163,143,1073,26
+GO:BP,GO:0003015,heart process,0.0004179758411672,127,1073,24
+GO:BP,GO:0048678,response to axon injury,0.0004473425246946,46,1073,13
+GO:BP,GO:0031346,positive regulation of cell projection organization,0.000452220667121,251,1073,38
+GO:BP,GO:0003007,heart morphogenesis,0.0004571722924031,170,1073,29
+GO:BP,GO:0008347,glial cell migration,0.0004733696590873,40,1073,12
+GO:BP,GO:1903036,positive regulation of response to wounding,0.0004733696590873,40,1073,12
+GO:BP,GO:0060485,mesenchyme development,0.0004828294498309,206,1073,33
+GO:BP,GO:0015918,sterol transport,0.0004997889751379,74,1073,17
+GO:BP,GO:0007169,cell surface receptor protein tyrosine kinase signaling pathway,0.0004997889751379,428,1073,56
+GO:BP,GO:0045807,positive regulation of endocytosis,0.0005080727658907,89,1073,19
+GO:BP,GO:0007416,synapse assembly,0.000528586891742,129,1073,24
+GO:BP,GO:0060326,cell chemotaxis,0.0005381788674747,163,1073,28
+GO:BP,GO:1901798,positive regulation of signal transduction by p53 class mediator,0.0005833234595663,29,1073,10
+GO:BP,GO:0050804,modulation of chemical synaptic transmission,0.0005851846993707,245,1073,37
+GO:BP,GO:0030200,heparan sulfate proteoglycan catabolic process,0.0005851846993707,10,1073,6
+GO:BP,GO:0070141,response to UV-A,0.0005851846993707,10,1073,6
+GO:BP,GO:0007156,homophilic cell-cell adhesion,0.0006112626068282,68,1073,16
+GO:BP,GO:0008202,steroid metabolic process,0.0006112626068282,173,1073,29
+GO:BP,GO:0099177,regulation of trans-synaptic signaling,0.0006328486516773,246,1073,37
+GO:BP,GO:0007186,G protein-coupled receptor signaling pathway,0.0006328486516773,342,1073,47
+GO:BP,GO:0045446,endothelial cell differentiation,0.0006380900519945,83,1073,18
+GO:BP,GO:0003012,muscle system process,0.0006591801898334,228,1073,35
+GO:BP,GO:0140448,signaling receptor ligand precursor processing,0.0006622191757653,24,1073,9
+GO:BP,GO:0055001,muscle cell development,0.0007032542946962,107,1073,21
+GO:BP,GO:0001508,action potential,0.0007214105500276,69,1073,16
+GO:BP,GO:0033627,cell adhesion mediated by integrin,0.0007279117298153,55,1073,14
+GO:BP,GO:0044093,positive regulation of molecular function,0.000772953308269,385,1073,51
+GO:BP,GO:1901888,regulation of cell junction assembly,0.0007748744993529,158,1073,27
+GO:BP,GO:0032940,secretion by cell,0.000778859628614,477,1073,60
+GO:BP,GO:0035150,regulation of tube size,0.0007954922385502,77,1073,17
+GO:BP,GO:0035296,regulation of tube diameter,0.0007954922385502,77,1073,17
+GO:BP,GO:0097746,blood vessel diameter maintenance,0.0007954922385502,77,1073,17
+GO:BP,GO:0005975,carbohydrate metabolic process,0.0008112788955829,366,1073,49
+GO:BP,GO:0009617,response to bacterium,0.0008296310572329,317,1073,44
+GO:BP,GO:0099537,trans-synaptic signaling,0.0008519970576227,357,1073,48
+GO:BP,GO:0051048,negative regulation of secretion,0.0008683203584347,93,1073,19
+GO:BP,GO:0032956,regulation of actin cytoskeleton organization,0.0009337055285802,242,1073,36
+GO:BP,GO:0042063,gliogenesis,0.0009397401683945,205,1073,32
+GO:BP,GO:0051146,striated muscle cell differentiation,0.0009468957477331,178,1073,29
+GO:BP,GO:0010811,positive regulation of cell-substrate adhesion,0.0009595320848245,86,1073,18
+GO:BP,GO:0097553,calcium ion transmembrane import into cytosol,0.0009911968571174,94,1073,19
+GO:BP,GO:0007411,axon guidance,0.0009989696894164,135,1073,24
+GO:BP,GO:0007204,positive regulation of cytosolic calcium ion concentration,0.0010287789664145,57,1073,14
+GO:BP,GO:0048259,regulation of receptor-mediated endocytosis,0.0010539377654927,79,1073,17
+GO:BP,GO:0060341,regulation of cellular localization,0.001081484147887,371,1073,49
+GO:BP,GO:0097529,myeloid leukocyte migration,0.0010853058491296,119,1073,22
+GO:BP,GO:0097485,neuron projection guidance,0.0011078045280578,136,1073,24
+GO:BP,GO:0007268,chemical synaptic transmission,0.0011451052013907,352,1073,47
+GO:BP,GO:0098916,anterograde trans-synaptic signaling,0.0011451052013907,352,1073,47
+GO:BP,GO:0060047,heart contraction,0.0012158109288181,120,1073,22
+GO:BP,GO:0003279,cardiac septum development,0.0012158109288181,80,1073,17
+GO:BP,GO:0070588,calcium ion transmembrane transport,0.0012297984046358,172,1073,28
+GO:BP,GO:0061448,connective tissue development,0.0012297984046358,190,1073,30
+GO:BP,GO:0003229,ventricular cardiac muscle tissue development,0.0012866571676893,32,1073,10
+GO:BP,GO:0051924,regulation of calcium ion transport,0.0013618215175374,121,1073,22
+GO:BP,GO:0034765,regulation of monoatomic ion transmembrane transport,0.0014184326944408,147,1073,25
+GO:BP,GO:0070372,regulation of ERK1 and ERK2 cascade,0.0014543867054512,156,1073,26
+GO:BP,GO:0051346,negative regulation of hydrolase activity,0.0015765274482694,39,1073,11
+GO:BP,GO:2000351,regulation of endothelial cell apoptotic process,0.0015765274482694,39,1073,11
+GO:BP,GO:0045428,regulation of nitric oxide biosynthetic process,0.0015765274482694,39,1073,11
+GO:BP,GO:0043410,positive regulation of MAPK cascade,0.0016189006665064,259,1073,37
+GO:BP,GO:0043270,positive regulation of monoatomic ion transport,0.0016189006665064,82,1073,17
+GO:BP,GO:0030574,collagen catabolic process,0.0016423837979915,27,1073,9
+GO:BP,GO:0110053,regulation of actin filament organization,0.0017448108995928,194,1073,30
+GO:BP,GO:0034762,regulation of transmembrane transport,0.0017543086449466,222,1073,33
+GO:BP,GO:0002252,immune effector process,0.0017543086449466,309,1073,42
+GO:BP,GO:0002009,morphogenesis of an epithelium,0.0017561320639503,319,1073,43
+GO:BP,GO:0030048,actin filament-based movement,0.0017712856805248,75,1073,16
+GO:BP,GO:0042984,regulation of amyloid precursor protein biosynthetic process,0.0018111247110226,12,1073,6
+GO:BP,GO:0042983,amyloid precursor protein biosynthetic process,0.0018111247110226,12,1073,6
+GO:BP,GO:2001046,positive regulation of integrin-mediated signaling pathway,0.0018111247110226,12,1073,6
+GO:BP,GO:0007517,muscle organ development,0.0019376750265866,214,1073,32
+GO:BP,GO:0080164,regulation of nitric oxide metabolic process,0.0019439743859472,40,1073,11
+GO:BP,GO:0086065,cell communication involved in cardiac conduction,0.0019479044597173,22,1073,8
+GO:BP,GO:1902903,regulation of supramolecular fiber organization,0.0020629320615203,282,1073,39
+GO:BP,GO:1900024,regulation of substrate adhesion-dependent cell spreading,0.0020852935923094,47,1073,12
+GO:BP,GO:0050801,monoatomic ion homeostasis,0.0020970121950005,302,1073,41
+GO:BP,GO:0014909,smooth muscle cell migration,0.0020970121950005,54,1073,13
+GO:BP,GO:0043086,negative regulation of catalytic activity,0.0020982489534038,169,1073,27
+GO:BP,GO:0052547,regulation of peptidase activity,0.0021510832599128,28,1073,9
+GO:BP,GO:1904062,regulation of monoatomic cation transmembrane transport,0.0021773397520774,134,1073,23
+GO:BP,GO:0051897,positive regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,0.0021973822598356,117,1073,21
+GO:BP,GO:1903530,regulation of secretion by cell,0.0022264655231908,303,1073,41
+GO:BP,GO:1904375,regulation of protein localization to cell periphery,0.0022963089539648,109,1073,20
+GO:BP,GO:0009410,response to xenobiotic stimulus,0.002343280480141,226,1073,33
+GO:BP,GO:0051899,membrane depolarization,0.0023794702821345,41,1073,11
+GO:BP,GO:0071675,regulation of mononuclear cell migration,0.0023834921390605,85,1073,17
+GO:BP,GO:0055082,intracellular chemical homeostasis,0.002549884713578,376,1073,48
+GO:BP,GO:0001935,endothelial cell proliferation,0.002549884713578,110,1073,20
+GO:BP,GO:0030177,positive regulation of Wnt signaling pathway,0.002549884713578,110,1073,20
+GO:BP,GO:0098876,vesicle-mediated transport to the plasma membrane,0.002549884713578,127,1073,22
+GO:BP,GO:0030316,osteoclast differentiation,0.0025593550980452,70,1073,15
+GO:BP,GO:0090092,regulation of transmembrane receptor protein serine/threonine kinase signaling pathway,0.0026174302572904,190,1073,29
+GO:BP,GO:0090303,positive regulation of wound healing,0.002634042877241,35,1073,10
+GO:BP,GO:0031333,negative regulation of protein-containing complex assembly,0.002634042877241,102,1073,19
+GO:BP,GO:0034446,substrate adhesion-dependent cell spreading,0.0026634892631421,78,1073,16
+GO:BP,GO:0099536,synaptic signaling,0.0026753933915516,377,1073,48
+GO:BP,GO:0008038,neuron recognition,0.0027659761978077,29,1073,9
+GO:BP,GO:0055080,monoatomic cation homeostasis,0.0028227542803624,297,1073,40
+GO:BP,GO:0042730,fibrinolysis,0.002898895737068,13,1073,6
+GO:BP,GO:0042310,vasoconstriction,0.002898895737068,42,1073,11
+GO:BP,GO:0030167,proteoglycan catabolic process,0.002898895737068,13,1073,6
+GO:BP,GO:0042982,amyloid precursor protein metabolic process,0.0029051167396085,56,1073,13
+GO:BP,GO:0044060,regulation of endocrine process,0.0029842675387175,18,1073,7
+GO:BP,GO:0050820,positive regulation of coagulation,0.0029842675387175,18,1073,7
+GO:BP,GO:0061450,trophoblast cell migration,0.0029842675387175,18,1073,7
+GO:BP,GO:1903531,negative regulation of secretion by cell,0.0030611348269756,87,1073,17
+GO:BP,GO:0060395,SMAD protein signal transduction,0.003206299087094,64,1073,14
+GO:BP,GO:0014812,muscle cell migration,0.003206299087094,64,1073,14
+GO:BP,GO:0070371,ERK1 and ERK2 cascade,0.003468127576777,175,1073,27
+GO:BP,GO:0019725,cellular homeostasis,0.0034865000857712,455,1073,55
+GO:BP,GO:1905521,regulation of macrophage migration,0.003516759623563,24,1073,8
+GO:BP,GO:0035909,aorta morphogenesis,0.003516759623563,24,1073,8
+GO:BP,GO:0019229,regulation of vasoconstriction,0.0035356760061885,30,1073,9
+GO:BP,GO:1903053,regulation of extracellular matrix organization,0.0035356760061885,50,1073,12
+GO:BP,GO:0002683,negative regulation of immune system process,0.0035853869706368,301,1073,40
+GO:BP,GO:0002040,sprouting angiogenesis,0.0038122373249904,97,1073,18
+GO:BP,GO:0070374,positive regulation of ERK1 and ERK2 cascade,0.0038122373249904,97,1073,18
+GO:BP,GO:0008016,regulation of heart contraction,0.0038122373249904,97,1073,18
+GO:BP,GO:1903829,positive regulation of protein localization,0.0038122373249904,302,1073,40
+GO:BP,GO:0090100,positive regulation of transmembrane receptor protein serine/threonine kinase signaling pathway,0.0039475921268534,81,1073,16
+GO:BP,GO:0050679,positive regulation of epithelial cell proliferation,0.0040541445032576,123,1073,21
+GO:BP,GO:2001044,regulation of integrin-mediated signaling pathway,0.0042124014359792,19,1073,7
+GO:BP,GO:0060291,long-term synaptic potentiation,0.0042124014359792,51,1073,12
+GO:BP,GO:0035966,response to topologically incorrect protein,0.0042124014359792,141,1073,23
+GO:BP,GO:0015711,organic anion transport,0.0042877578286525,225,1073,32
+GO:BP,GO:0031647,regulation of protein stability,0.004314665422116,284,1073,38
+GO:BP,GO:0003159,morphogenesis of an endothelium,0.0043999539362258,14,1073,6
+GO:BP,GO:0061154,endothelial tube morphogenesis,0.0043999539362258,14,1073,6
+GO:BP,GO:0016137,glycoside metabolic process,0.0043999539362258,14,1073,6
+GO:BP,GO:0031623,receptor internalization,0.0043999539362258,90,1073,17
+GO:BP,GO:0001822,kidney development,0.0044422654096692,216,1073,31
+GO:BP,GO:0001523,retinoid metabolic process,0.0044503995337311,31,1073,9
+GO:BP,GO:0009612,response to mechanical stimulus,0.0045262472199283,133,1073,22
+GO:BP,GO:0001503,ossification,0.0045340819113057,275,1073,37
+GO:BP,GO:0044706,multi-multicellular organism process,0.0047649226272049,116,1073,20
+GO:BP,GO:0032835,glomerulus development,0.0049086243049956,52,1073,12
+GO:BP,GO:0030301,cholesterol transport,0.0049086243049956,67,1073,14
+GO:BP,GO:0030510,regulation of BMP signaling pathway,0.0049086243049956,67,1073,14
+GO:BP,GO:0001936,regulation of endothelial cell proliferation,0.0049086243049956,91,1073,17
+GO:BP,GO:0071526,semaphorin-plexin signaling pathway,0.0049086243049956,38,1073,10
+GO:BP,GO:0150076,neuroinflammatory response,0.0049086243049956,38,1073,10
+GO:BP,GO:0006986,response to unfolded protein,0.0049086243049956,125,1073,21
+GO:BP,GO:0060415,muscle tissue morphogenesis,0.0049086243049956,38,1073,10
+GO:BP,GO:0002685,regulation of leukocyte migration,0.004928828244468,134,1073,22
+GO:BP,GO:1903076,regulation of protein localization to plasma membrane,0.0049882297047151,83,1073,16
+GO:BP,GO:0072330,monocarboxylic acid biosynthetic process,0.0052221712951747,117,1073,20
+GO:BP,GO:0046165,alcohol biosynthetic process,0.0052862709644635,100,1073,18
+GO:BP,GO:0090257,regulation of muscle system process,0.0053514176470198,126,1073,21
+GO:BP,GO:0072593,reactive oxygen species metabolic process,0.0054172458917216,135,1073,22
+GO:BP,GO:0051336,regulation of hydrolase activity,0.0054970588188211,181,1073,27
+GO:BP,GO:0032964,collagen biosynthetic process,0.0055179805289131,32,1073,9
+GO:BP,GO:0030201,heparan sulfate proteoglycan metabolic process,0.0055179805289131,32,1073,9
+GO:BP,GO:0019233,sensory perception of pain,0.0055179805289131,32,1073,9
+GO:BP,GO:0050819,negative regulation of coagulation,0.0055179805289131,32,1073,9
+GO:BP,GO:0022408,negative regulation of cell-cell adhesion,0.0055257715703054,109,1073,19
+GO:BP,GO:1903035,negative regulation of response to wounding,0.0056187693227407,53,1073,12
+GO:BP,GO:1905475,regulation of protein localization to membrane,0.0056187693227407,118,1073,20
+GO:BP,GO:0045907,positive regulation of vasoconstriction,0.0056416608270316,10,1073,5
+GO:BP,GO:0044403,biological process involved in symbiotic interaction,0.0056972824341446,127,1073,21
+GO:BP,GO:0060986,endocrine hormone secretion,0.0056972824341446,26,1073,8
+GO:BP,GO:0086002,cardiac muscle cell action potential involved in contraction,0.0056972824341446,26,1073,8
+GO:BP,GO:0001953,negative regulation of cell-matrix adhesion,0.0056972824341446,26,1073,8
+GO:BP,GO:0010712,regulation of collagen metabolic process,0.0056972824341446,26,1073,8
+GO:BP,GO:0003208,cardiac ventricle morphogenesis,0.0057600949404792,39,1073,10
+GO:BP,GO:0032233,positive regulation of actin filament bundle assembly,0.005765279839015,46,1073,11
+GO:BP,GO:2000059,negative regulation of ubiquitin-dependent protein catabolic process,0.005765279839015,46,1073,11
+GO:BP,GO:1901136,carbohydrate derivative catabolic process,0.0058695498902425,173,1073,26
+GO:BP,GO:0050920,regulation of chemotaxis,0.0061193741352602,119,1073,20
+GO:BP,GO:0006937,regulation of muscle contraction,0.0061277829347344,85,1073,16
+GO:BP,GO:0098655,monoatomic cation transmembrane transport,0.0061278616416886,447,1073,53
+GO:BP,GO:0030194,positive regulation of blood coagulation,0.0061278616416886,15,1073,6
+GO:BP,GO:1900048,positive regulation of hemostasis,0.0061278616416886,15,1073,6
+GO:BP,GO:2001026,regulation of endothelial cell chemotaxis,0.0061278616416886,15,1073,6
+GO:BP,GO:0050866,negative regulation of cell activation,0.0065722493553981,111,1073,19
+GO:BP,GO:0061383,trabecula morphogenesis,0.0066101043828789,33,1073,9
+GO:BP,GO:0043266,regulation of potassium ion transport,0.0066101043828789,33,1073,9
+GO:BP,GO:0031102,neuron projection regeneration,0.0066101043828789,33,1073,9
+GO:BP,GO:0051493,regulation of cytoskeleton organization,0.0067648835409162,396,1073,48
+GO:BP,GO:1902905,positive regulation of supramolecular fiber organization,0.0067772274554357,129,1073,21
+GO:BP,GO:0048738,cardiac muscle tissue development,0.0067772274554357,138,1073,22
+GO:BP,GO:0034394,protein localization to cell surface,0.0068052169207242,47,1073,11
+GO:BP,GO:0061045,negative regulation of wound healing,0.0068944414481483,40,1073,10
+GO:BP,GO:0007565,female pregnancy,0.0069351236599387,103,1073,18
+GO:BP,GO:0044703,multi-organism reproductive process,0.0072113033505849,112,1073,19
+GO:BP,GO:0001937,negative regulation of endothelial cell proliferation,0.0072228226063952,27,1073,8
+GO:BP,GO:0035767,endothelial cell chemotaxis,0.0072324479217617,21,1073,7
+GO:BP,GO:1902547,regulation of cellular response to vascular endothelial growth factor stimulus,0.0072324479217617,21,1073,7
+GO:BP,GO:1903018,regulation of glycoprotein metabolic process,0.0072324479217617,21,1073,7
+GO:BP,GO:0072001,renal system development,0.0072627381818816,224,1073,31
+GO:BP,GO:0002274,myeloid leukocyte activation,0.007286929638336,121,1073,20
+GO:BP,GO:0001952,regulation of cell-matrix adhesion,0.0076528344436659,87,1073,16
+GO:BP,GO:0008360,regulation of cell shape,0.0076739161296141,104,1073,18
+GO:BP,GO:0030111,regulation of Wnt signaling pathway,0.0078596642577993,235,1073,32
+GO:BP,GO:0045937,positive regulation of phosphate metabolic process,0.0078843444739051,245,1073,33
+GO:BP,GO:0010562,positive regulation of phosphorus metabolic process,0.0078843444739051,245,1073,33
+GO:BP,GO:0008037,cell recognition,0.0079503978862982,71,1073,14
+GO:BP,GO:0014910,regulation of smooth muscle cell migration,0.0079615012861161,48,1073,11
+GO:BP,GO:0060411,cardiac septum morphogenesis,0.0079615012861161,48,1073,11
+GO:BP,GO:0016101,diterpenoid metabolic process,0.007997557414866,34,1073,9
+GO:BP,GO:0030324,lung development,0.007997557414866,131,1073,21
+GO:BP,GO:1900026,positive regulation of substrate adhesion-dependent cell spreading,0.007997557414866,34,1073,9
+GO:BP,GO:0086001,cardiac muscle cell action potential,0.0081839553408015,41,1073,10
+GO:BP,GO:0061337,cardiac conduction,0.0081839553408015,41,1073,10
+GO:BP,GO:0043254,regulation of protein-containing complex assembly,0.0083202057009403,317,1073,40
+GO:BP,GO:0010466,negative regulation of peptidase activity,0.0085108827062825,16,1073,6
+GO:BP,GO:0033622,integrin activation,0.0085108827062825,16,1073,6
+GO:BP,GO:0048265,response to pain,0.0085108827062825,16,1073,6
+GO:BP,GO:2000353,positive regulation of endothelial cell apoptotic process,0.0085108827062825,16,1073,6
+GO:BP,GO:0019377,glycolipid catabolic process,0.0085108827062825,16,1073,6
+GO:BP,GO:0043171,peptide catabolic process,0.0085108827062825,16,1073,6
+GO:BP,GO:0034109,homotypic cell-cell adhesion,0.0085223569121608,56,1073,12
+GO:BP,GO:1902548,negative regulation of cellular response to vascular endothelial growth factor stimulus,0.0085652435776609,11,1073,5
+GO:BP,GO:0001921,positive regulation of receptor recycling,0.0085652435776609,11,1073,5
+GO:BP,GO:0048266,behavioral response to pain,0.0085652435776609,11,1073,5
+GO:BP,GO:0036035,osteoclast development,0.0085652435776609,11,1073,5
+GO:BP,GO:0051444,negative regulation of ubiquitin-protein transferase activity,0.0085652435776609,11,1073,5
+GO:BP,GO:0051764,actin crosslink formation,0.0085652435776609,11,1073,5
+GO:BP,GO:0098751,bone cell development,0.0085652435776609,11,1073,5
+GO:BP,GO:0051047,positive regulation of secretion,0.0085652435776609,169,1073,25
+GO:BP,GO:0060048,cardiac muscle contraction,0.0087926321033202,72,1073,14
+GO:BP,GO:0016125,sterol metabolic process,0.0087965582599871,97,1073,17
+GO:BP,GO:0006693,prostaglandin metabolic process,0.0088070555280968,28,1073,8
+GO:BP,GO:0050807,regulation of synapse organization,0.008889038579851,179,1073,26
+GO:BP,GO:0002090,regulation of receptor internalization,0.0090945671472321,49,1073,11
+GO:BP,GO:0030865,cortical cytoskeleton organization,0.0090945671472321,49,1073,11
+GO:BP,GO:0060390,regulation of SMAD protein signal transduction,0.0090945671472321,49,1073,11
+GO:BP,GO:0061384,heart trabecula morphogenesis,0.0092189846882924,22,1073,7
+GO:BP,GO:0010595,positive regulation of endothelial cell migration,0.0092226702399336,89,1073,16
+GO:BP,GO:0051963,regulation of synapse assembly,0.0092226702399336,89,1073,16
+GO:BP,GO:0001817,regulation of cytokine production,0.0092226702399336,457,1073,53
+GO:BP,GO:0048644,muscle organ morphogenesis,0.0094924772175926,42,1073,10
+GO:BP,GO:0051149,positive regulation of muscle cell differentiation,0.0094924772175926,42,1073,10
+GO:BP,GO:1904705,regulation of vascular associated smooth muscle cell proliferation,0.0094924772175926,42,1073,10
+GO:BP,GO:0006813,potassium ion transport,0.009615778303593,81,1073,15
+GO:BP,GO:0034764,positive regulation of transmembrane transport,0.0096711641942615,98,1073,17
+GO:BP,GO:0006694,steroid biosynthetic process,0.0096711641942615,98,1073,17
+GO:BP,GO:0071559,response to transforming growth factor beta,0.0100118731962634,200,1073,28
+GO:BP,GO:0030099,myeloid cell differentiation,0.0104311543745943,301,1073,38
+GO:BP,GO:0006809,nitric oxide biosynthetic process,0.0105990769278363,50,1073,11
+GO:BP,GO:0048844,artery morphogenesis,0.0105990769278363,50,1073,11
+GO:BP,GO:0050806,positive regulation of synaptic transmission,0.0107943312314858,82,1073,15
+GO:BP,GO:1900047,negative regulation of hemostasis,0.010908570738869,29,1073,8
+GO:BP,GO:0030195,negative regulation of blood coagulation,0.010908570738869,29,1073,8
+GO:BP,GO:0031103,axon regeneration,0.010908570738869,29,1073,8
+GO:BP,GO:0001816,cytokine production,0.0109315226126101,461,1073,53
+GO:BP,GO:0050803,regulation of synapse structure or activity,0.0109387263773847,182,1073,26
+GO:BP,GO:0030323,respiratory tube development,0.010946015938059,135,1073,21
+GO:BP,GO:1990874,vascular associated smooth muscle cell proliferation,0.0112160773553852,43,1073,10
+GO:BP,GO:0120254,olefinic compound metabolic process,0.011237690980788,66,1073,13
+GO:BP,GO:0010559,regulation of glycoprotein biosynthetic process,0.0113697963319887,17,1073,6
+GO:BP,GO:1904666,regulation of ubiquitin protein ligase activity,0.0113697963319887,17,1073,6
+GO:BP,GO:0007163,establishment or maintenance of cell polarity,0.0113697963319887,173,1073,25
+GO:BP,GO:0009101,glycoprotein biosynthetic process,0.0113697963319887,173,1073,25
+GO:BP,GO:0055002,striated muscle cell development,0.0113697963319887,91,1073,16
+GO:BP,GO:0048260,positive regulation of receptor-mediated endocytosis,0.0113697963319887,36,1073,9
+GO:BP,GO:0045920,negative regulation of exocytosis,0.0116956409017459,23,1073,7
+GO:BP,GO:0055010,ventricular cardiac muscle tissue morphogenesis,0.0116956409017459,23,1073,7
+GO:BP,GO:0072006,nephron development,0.0116956409017459,100,1073,17
+GO:BP,GO:0061900,glial cell activation,0.0116956409017459,23,1073,7
+GO:BP,GO:1905476,negative regulation of protein localization to membrane,0.0116956409017459,23,1073,7
+GO:BP,GO:0008154,actin polymerization or depolymerization,0.0117892032177023,136,1073,21
+GO:BP,GO:0030010,establishment of cell polarity,0.011954997198051,127,1073,20
+GO:BP,GO:0043085,positive regulation of catalytic activity,0.0122926758099697,294,1073,37
+GO:BP,GO:0032368,regulation of lipid transport,0.0123889295892241,75,1073,14
+GO:BP,GO:0016525,negative regulation of angiogenesis,0.0126270013239149,67,1073,13
+GO:BP,GO:0010460,positive regulation of heart rate,0.0126270013239149,12,1073,5
+GO:BP,GO:0042759,long-chain fatty acid biosynthetic process,0.0126270013239149,12,1073,5
+GO:BP,GO:1901343,negative regulation of vasculature development,0.0126270013239149,67,1073,13
+GO:BP,GO:2000181,negative regulation of blood vessel morphogenesis,0.0126270013239149,67,1073,13
+GO:BP,GO:0071560,cellular response to transforming growth factor beta stimulus,0.0126655007002939,194,1073,27
+GO:BP,GO:0033002,muscle cell proliferation,0.0127473747149488,137,1073,21
+GO:BP,GO:0032370,positive regulation of lipid transport,0.0130285789824073,44,1073,10
+GO:BP,GO:0006457,protein folding,0.0130568768636331,156,1073,23
+GO:BP,GO:0006979,response to oxidative stress,0.0130885810765839,285,1073,36
+GO:BP,GO:0006692,prostanoid metabolic process,0.0132188799183667,30,1073,8
+GO:BP,GO:0022617,extracellular matrix disassembly,0.0135314673969707,37,1073,9
+GO:BP,GO:0007610,behavior,0.0137656429147817,338,1073,41
+GO:BP,GO:0006633,fatty acid biosynthetic process,0.013823888410545,93,1073,16
+GO:BP,GO:0003281,ventricular septum development,0.0139954184146406,52,1073,11
+GO:BP,GO:0010638,positive regulation of organelle organization,0.0141394543438347,381,1073,45
+GO:BP,GO:0070252,actin-mediated cell contraction,0.014335097908423,60,1073,12
+GO:BP,GO:0034767,positive regulation of monoatomic ion transmembrane transport,0.014335097908423,60,1073,12
+GO:BP,GO:0030003,intracellular monoatomic cation homeostasis,0.0144176848803226,256,1073,33
+GO:BP,GO:0060491,regulation of cell projection assembly,0.0145269143802687,148,1073,22
+GO:BP,GO:0120032,regulation of plasma membrane bounded cell projection assembly,0.0145269143802687,148,1073,22
+GO:BP,GO:1904376,negative regulation of protein localization to cell periphery,0.0147898004502392,24,1073,7
+GO:BP,GO:0046394,carboxylic acid biosynthetic process,0.0149004152810657,177,1073,25
+GO:BP,GO:0042554,superoxide anion generation,0.0150383524851383,18,1073,6
+GO:BP,GO:1903524,positive regulation of blood circulation,0.0150383524851383,18,1073,6
+GO:BP,GO:0045823,positive regulation of heart contraction,0.0150383524851383,18,1073,6
+GO:BP,GO:0150077,regulation of neuroinflammatory response,0.0150383524851383,18,1073,6
+GO:BP,GO:0007423,sensory organ development,0.0150547436095659,319,1073,39
+GO:BP,GO:0006518,peptide metabolic process,0.015105949554243,45,1073,10
+GO:BP,GO:0002695,negative regulation of leukocyte activation,0.0151112891240631,94,1073,16
+GO:BP,GO:0098771,inorganic ion homeostasis,0.0152485364038839,247,1073,32
+GO:BP,GO:0097237,cellular response to toxic substance,0.0153018393103013,77,1073,14
+GO:BP,GO:2001235,positive regulation of apoptotic signaling pathway,0.0153897961130457,103,1073,17
+GO:BP,GO:1902904,negative regulation of supramolecular fiber organization,0.0154457763906457,112,1073,18
+GO:BP,GO:0001558,regulation of cell growth,0.0154457763906457,278,1073,35
+GO:BP,GO:0022411,cellular component disassembly,0.0156902879820458,341,1073,41
+GO:BP,GO:0016053,organic acid biosynthetic process,0.0158050225366364,178,1073,25
+GO:BP,GO:1904377,positive regulation of protein localization to cell periphery,0.0158771924344638,53,1073,11
+GO:BP,GO:0055008,cardiac muscle tissue morphogenesis,0.015920040862429,31,1073,8
+GO:BP,GO:0051216,cartilage development,0.0161833495986312,131,1073,20
+GO:BP,GO:0030595,leukocyte chemotaxis,0.0166685516701961,113,1073,18
+GO:BP,GO:0007266,Rho protein signal transduction,0.0166685516701961,104,1073,17
+GO:BP,GO:0002062,chondrocyte differentiation,0.0167597185573951,78,1073,14
+GO:BP,GO:0070527,platelet aggregation,0.0171014224863974,46,1073,10
+GO:BP,GO:0006873,intracellular monoatomic ion homeostasis,0.017343766385334,260,1073,33
+GO:BP,GO:0048762,mesenchymal cell differentiation,0.017343766385334,170,1073,24
+GO:BP,GO:0006525,arginine metabolic process,0.0174163273677614,13,1073,5
+GO:BP,GO:1901163,regulation of trophoblast cell migration,0.0174163273677614,13,1073,5
+GO:BP,GO:0060541,respiratory system development,0.0175517324058631,151,1073,22
+GO:BP,GO:0042116,macrophage activation,0.0177201835740977,54,1073,11
+GO:BP,GO:1904064,positive regulation of cation transmembrane transport,0.0177201835740977,54,1073,11
+GO:BP,GO:0003254,regulation of membrane depolarization,0.0177394218178247,25,1073,7
+GO:BP,GO:0043903,regulation of biological process involved in symbiotic interaction,0.0177394218178247,25,1073,7
+GO:BP,GO:1902652,secondary alcohol metabolic process,0.0177394218178247,96,1073,16
+GO:BP,GO:0051495,positive regulation of cytoskeleton organization,0.0181195253610178,142,1073,21
+GO:BP,GO:2001233,regulation of apoptotic signaling pathway,0.0185484158066265,282,1073,35
+GO:BP,GO:0043030,regulation of macrophage activation,0.0186362799689203,32,1073,8
+GO:BP,GO:0030239,myofibril assembly,0.0186362799689203,32,1073,8
+GO:BP,GO:0009636,response to toxic substance,0.0186362799689203,133,1073,20
+GO:BP,GO:0032924,activin receptor signaling pathway,0.0186362799689203,32,1073,8
+GO:BP,GO:1902930,regulation of alcohol biosynthetic process,0.0186362799689203,32,1073,8
+GO:BP,GO:0031640,killing of cells of another organism,0.0188269431478585,19,1073,6
+GO:BP,GO:0141061,disruption of cell in another organism,0.0188269431478585,19,1073,6
+GO:BP,GO:0000028,ribosomal small subunit assembly,0.0188269431478585,19,1073,6
+GO:BP,GO:1900746,regulation of vascular endothelial growth factor signaling pathway,0.0188269431478585,19,1073,6
+GO:BP,GO:0010039,response to iron ion,0.0188269431478585,19,1073,6
+GO:BP,GO:0048598,embryonic morphogenesis,0.0189449116356255,378,1073,44
+GO:BP,GO:0016055,Wnt signaling pathway,0.0193258619474821,325,1073,39
+GO:BP,GO:0017157,regulation of exocytosis,0.0193593626896193,97,1073,16
+GO:BP,GO:0042176,regulation of protein catabolic process,0.0199014521420096,315,1073,38
+GO:BP,GO:0032652,regulation of interleukin-1 production,0.0199234976128549,55,1073,11
+GO:BP,GO:0032612,interleukin-1 production,0.0199234976128549,55,1073,11
+GO:BP,GO:0098869,cellular oxidant detoxification,0.0199234976128549,55,1073,11
+GO:BP,GO:0042255,ribosome assembly,0.0199234976128549,55,1073,11
+GO:BP,GO:0046209,nitric oxide metabolic process,0.0199234976128549,55,1073,11
+GO:BP,GO:1905954,positive regulation of lipid localization,0.0199234976128549,55,1073,11
+GO:BP,GO:0006941,striated muscle contraction,0.0209471731052481,89,1073,15
+GO:BP,GO:0008203,cholesterol metabolic process,0.0209471731052481,89,1073,15
+GO:BP,GO:0050680,negative regulation of epithelial cell proliferation,0.0209471731052481,89,1073,15
+GO:BP,GO:0050435,amyloid-beta metabolic process,0.0211976231290034,40,1073,9
+GO:BP,GO:0045744,negative regulation of G protein-coupled receptor signaling pathway,0.0211976231290034,40,1073,9
+GO:BP,GO:0045429,positive regulation of nitric oxide biosynthetic process,0.0218341503309201,26,1073,7
+GO:BP,GO:0006487,protein N-linked glycosylation,0.0224402022726896,64,1073,12
+GO:BP,GO:0097191,extrinsic apoptotic signaling pathway,0.0224655417890864,174,1073,24
+GO:BP,GO:0050810,regulation of steroid biosynthetic process,0.0224919761742597,48,1073,10
+GO:BP,GO:1903169,regulation of calcium ion transmembrane transport,0.0224919761742597,81,1073,14
+GO:BP,GO:0045926,negative regulation of growth,0.0224919761742597,145,1073,21
+GO:BP,GO:0051928,positive regulation of calcium ion transport,0.0224919761742597,48,1073,10
+GO:BP,GO:0046849,bone remodeling,0.0226949177676129,56,1073,11
+GO:BP,GO:0033559,unsaturated fatty acid metabolic process,0.0226949177676129,56,1073,11
+GO:BP,GO:2001057,reactive nitrogen species metabolic process,0.0226949177676129,56,1073,11
+GO:BP,GO:0051701,biological process involved in interaction with host,0.0227312603245656,117,1073,18
+GO:BP,GO:1905952,regulation of lipid localization,0.0230102589320381,90,1073,15
+GO:BP,GO:0010976,positive regulation of neuron projection development,0.0230115464771839,108,1073,17
+GO:BP,GO:0030832,regulation of actin filament length,0.0230115464771839,108,1073,17
+GO:BP,GO:0008064,regulation of actin polymerization or depolymerization,0.0230115464771839,108,1073,17
+GO:BP,GO:0000463,"maturation of LSU-rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA)",0.023679263467127,14,1073,5
+GO:BP,GO:0006491,N-glycan processing,0.023679263467127,14,1073,5
+GO:BP,GO:1990748,cellular detoxification,0.0238014242030797,73,1073,13
+GO:BP,GO:0001774,microglial cell activation,0.0240494776062635,20,1073,6
+GO:BP,GO:0014912,negative regulation of smooth muscle cell migration,0.0240494776062635,20,1073,6
+GO:BP,GO:0060538,skeletal muscle organ development,0.0246602813362324,118,1073,18
+GO:BP,GO:2001238,positive regulation of extrinsic apoptotic signaling pathway,0.0246602813362324,41,1073,9
+GO:BP,GO:0043149,stress fiber assembly,0.0247429085932952,82,1073,14
+GO:BP,GO:0030038,contractile actin filament bundle assembly,0.0247429085932952,82,1073,14
+GO:BP,GO:0051235,maintenance of location,0.024912210529516,65,1073,12
+GO:BP,GO:0022604,regulation of cell morphogenesis,0.0253017166020473,176,1073,24
+GO:BP,GO:0097190,apoptotic signaling pathway,0.0255529724930394,451,1073,50
+GO:BP,GO:1905477,positive regulation of protein localization to membrane,0.0255529724930394,57,1073,11
+GO:BP,GO:1903670,regulation of sprouting angiogenesis,0.026251846587427,27,1073,7
+GO:BP,GO:0030279,negative regulation of ossification,0.026251846587427,27,1073,7
+GO:BP,GO:2001236,regulation of extrinsic apoptotic signaling pathway,0.0264418375528851,119,1073,18
+GO:BP,GO:0043409,negative regulation of MAPK cascade,0.027032195421179,110,1073,17
+GO:BP,GO:0098754,detoxification,0.0270614221948347,83,1073,14
+GO:BP,GO:0007264,small GTPase-mediated signal transduction,0.0270727529080247,365,1073,42
+GO:BP,GO:0044409,symbiont entry into host,0.0273686832503615,92,1073,15
+GO:BP,GO:0032102,negative regulation of response to external stimulus,0.0275710011688918,228,1073,29
+GO:BP,GO:0006029,proteoglycan metabolic process,0.0275710011688918,66,1073,12
+GO:BP,GO:0032231,regulation of actin filament bundle assembly,0.029197008693065,75,1073,13
+GO:BP,GO:0048167,regulation of synaptic plasticity,0.0294662663635277,111,1073,17
+GO:BP,GO:1901796,regulation of signal transduction by p53 class mediator,0.0302539826682644,93,1073,15
+GO:BP,GO:0097305,response to alcohol,0.031114770452408,140,1073,20
+GO:BP,GO:0035023,regulation of Rho protein signal transduction,0.031169858387787,67,1073,12
+GO:BP,GO:0099149,regulation of postsynaptic neurotransmitter receptor internalization,0.0314557456260215,15,1073,5
+GO:BP,GO:0090399,replicative senescence,0.0314557456260215,15,1073,5
+GO:BP,GO:0010714,positive regulation of collagen metabolic process,0.0314557456260215,15,1073,5
+GO:BP,GO:0050982,detection of mechanical stimulus,0.0314557456260215,28,1073,7
+GO:BP,GO:0003177,pulmonary valve development,0.0314557456260215,15,1073,5
+GO:BP,GO:0018126,protein hydroxylation,0.0314557456260215,15,1073,5
+GO:BP,GO:0031400,negative regulation of protein modification process,0.0315568206673328,200,1073,26
+GO:BP,GO:0007369,gastrulation,0.0316546315183122,131,1073,19
+GO:BP,GO:0043535,regulation of blood vessel endothelial cell migration,0.0316691394380737,76,1073,13
+GO:BP,GO:0007566,embryo implantation,0.0321679885095666,43,1073,9
+GO:BP,GO:1903078,positive regulation of protein localization to plasma membrane,0.0321679885095666,43,1073,9
+GO:BP,GO:0080171,lytic vacuole organization,0.0322061606689161,85,1073,14
+GO:BP,GO:0007040,lysosome organization,0.0322061606689161,85,1073,14
+GO:BP,GO:0061951,establishment of protein localization to plasma membrane,0.0324461101965788,51,1073,10
+GO:BP,GO:0005996,monosaccharide metabolic process,0.0338673771758033,171,1073,23
+GO:BP,GO:0007601,visual perception,0.0339264310922442,68,1073,12
+GO:BP,GO:0000302,response to reactive oxygen species,0.0340964775762704,132,1073,19
+GO:BP,GO:0032787,monocarboxylic acid metabolic process,0.0342459286265956,360,1073,41
+GO:BP,GO:0042327,positive regulation of phosphorylation,0.0350096323754989,212,1073,27
+GO:BP,GO:0016049,cell growth,0.0350245601799849,328,1073,38
+GO:BP,GO:0031345,negative regulation of cell projection organization,0.0354411557919734,123,1073,18
+GO:BP,GO:0030514,negative regulation of BMP signaling pathway,0.0354411557919734,36,1073,8
+GO:BP,GO:0050921,positive regulation of chemotaxis,0.0354411557919734,86,1073,14
+GO:BP,GO:0050865,regulation of cell activation,0.0354545813289479,350,1073,40
+GO:BP,GO:0019218,regulation of steroid metabolic process,0.0355885168901049,60,1073,11
+GO:BP,GO:0071677,positive regulation of mononuclear cell migration,0.0355885168901049,60,1073,11
+GO:BP,GO:0022407,regulation of cell-cell adhesion,0.0355935945830892,275,1073,33
+GO:BP,GO:1903532,positive regulation of secretion by cell,0.0356648491510973,162,1073,22
+GO:BP,GO:0051174,regulation of phosphorus metabolic process,0.036031501976265,472,1073,51
+GO:BP,GO:0006721,terpenoid metabolic process,0.0363602860972087,44,1073,9
+GO:BP,GO:0007042,lysosomal lumen acidification,0.0363602860972087,22,1073,6
+GO:BP,GO:0002269,leukocyte activation involved in inflammatory response,0.0363602860972087,22,1073,6
+GO:BP,GO:0035930,corticosteroid hormone secretion,0.0363602860972087,10,1073,4
+GO:BP,GO:0070493,thrombin-activated receptor signaling pathway,0.0363602860972087,10,1073,4
+GO:BP,GO:0051898,negative regulation of phosphatidylinositol 3-kinase/protein kinase B signal transduction,0.0363602860972087,52,1073,10
+GO:BP,GO:1903077,negative regulation of protein localization to plasma membrane,0.0363602860972087,22,1073,6
+GO:BP,GO:0034975,protein folding in endoplasmic reticulum,0.0363602860972087,10,1073,4
+GO:BP,GO:1904738,vascular associated smooth muscle cell migration,0.0363602860972087,22,1073,6
+GO:BP,GO:0045214,sarcomere organization,0.0363602860972087,22,1073,6
+GO:BP,GO:0003222,ventricular trabecula myocardium morphogenesis,0.0363602860972087,10,1073,4
+GO:BP,GO:0031340,positive regulation of vesicle fusion,0.0363602860972087,10,1073,4
+GO:BP,GO:2000831,regulation of steroid hormone secretion,0.0363602860972087,10,1073,4
+GO:BP,GO:1903055,positive regulation of extracellular matrix organization,0.0363602860972087,22,1073,6
+GO:BP,GO:2000008,regulation of protein localization to cell surface,0.0367378976436608,29,1073,7
+GO:BP,GO:0051438,regulation of ubiquitin-protein transferase activity,0.0367378976436608,29,1073,7
+GO:BP,GO:0050953,sensory perception of light stimulus,0.036917645781046,69,1073,12
+GO:BP,GO:0001934,positive regulation of protein phosphorylation,0.0371263564693795,193,1073,25
+GO:BP,GO:0014902,myotube differentiation,0.037945131826564,78,1073,13
+GO:BP,GO:0001764,neuron migration,0.0390817222295199,115,1073,17
+GO:BP,GO:0048589,developmental growth,0.0393140528142123,430,1073,47
+GO:BP,GO:0052548,regulation of endopeptidase activity,0.0397105266583195,16,1073,5
+GO:BP,GO:0098901,regulation of cardiac muscle cell action potential,0.0397105266583195,16,1073,5
+GO:BP,GO:1903672,positive regulation of sprouting angiogenesis,0.0397105266583195,16,1073,5
+GO:BP,GO:0006541,glutamine metabolic process,0.0397105266583195,16,1073,5
+GO:BP,GO:0045453,bone resorption,0.0404484977208918,37,1073,8
+GO:BP,GO:0060562,epithelial tube morphogenesis,0.0404484977208918,215,1073,27
+GO:BP,GO:0035987,endodermal cell differentiation,0.0404484977208918,37,1073,8
+GO:BP,GO:0006801,superoxide metabolic process,0.0404484977208918,37,1073,8
+GO:BP,GO:1901184,regulation of ERBB signaling pathway,0.0408785155855568,53,1073,10
+GO:BP,GO:0002237,response to molecule of bacterial origin,0.0417326787400147,195,1073,25
+GO:BP,GO:0046718,symbiont entry into host cell,0.0417326787400147,88,1073,14
+GO:BP,GO:0001932,regulation of protein phosphorylation,0.042941226711057,344,1073,39
+GO:BP,GO:0001819,positive regulation of cytokine production,0.042941226711057,269,1073,32
+GO:BP,GO:0032720,negative regulation of tumor necrosis factor production,0.042941226711057,30,1073,7
+GO:BP,GO:0042446,hormone biosynthetic process,0.042941226711057,30,1073,7
+GO:BP,GO:0120178,steroid hormone biosynthetic process,0.0432910779617199,23,1073,6
+GO:BP,GO:0141060,disruption of anatomical structure in another organism,0.0432910779617199,23,1073,6
+GO:BP,GO:0043534,blood vessel endothelial cell migration,0.0436663129639972,98,1073,15
+GO:BP,GO:0051606,detection of stimulus,0.0445341880978234,89,1073,14
+GO:BP,GO:0009895,negative regulation of catabolic process,0.0447526218746117,270,1073,32
+GO:BP,GO:0006820,monoatomic anion transport,0.0447526218746117,80,1073,13
+GO:BP,GO:0050772,positive regulation of axonogenesis,0.0449345882880668,54,1073,10
+GO:BP,GO:0032535,regulation of cellular component size,0.045215620704066,249,1073,30
+GO:BP,GO:0002027,regulation of heart rate,0.0462311922694133,46,1073,9
+GO:BP,GO:0033555,multicellular organismal response to stress,0.0462311922694133,46,1073,9
+GO:BP,GO:0099173,postsynapse organization,0.0469412485069485,147,1073,20
+GO:BP,GO:0051651,maintenance of location in cell,0.0477090410889394,63,1073,11
+GO:BP,GO:0051402,neuron apoptotic process,0.0482712021530953,198,1073,25
+GO:BP,GO:0150115,cell-substrate junction organization,0.0492002792097355,81,1073,13
+GO:BP,GO:0001704,formation of primary germ layer,0.0492002792097355,81,1073,13
+GO:BP,GO:1902932,positive regulation of alcohol biosynthetic process,0.0493250563334512,17,1073,5
+GO:BP,GO:0141086,negative regulation of inflammasome-mediated signaling pathway,0.0493250563334512,11,1073,4
+GO:BP,GO:0001919,regulation of receptor recycling,0.0493250563334512,17,1073,5
+GO:BP,GO:0030948,negative regulation of vascular endothelial growth factor receptor signaling pathway,0.0493250563334512,11,1073,4
+GO:BP,GO:0003184,pulmonary valve morphogenesis,0.0493250563334512,11,1073,4
+GO:BP,GO:0010649,regulation of cell communication by electrical coupling,0.0493250563334512,11,1073,4
+GO:BP,GO:0040036,regulation of fibroblast growth factor receptor signaling pathway,0.0493250563334512,17,1073,5
+GO:BP,GO:0051043,regulation of membrane protein ectodomain proteolysis,0.0493250563334512,17,1073,5
+GO:BP,GO:0042572,retinol metabolic process,0.0493250563334512,17,1073,5
+GO:BP,GO:0032309,icosanoid secretion,0.0493250563334512,17,1073,5
+GO:BP,GO:0010644,cell communication by electrical coupling,0.0493250563334512,17,1073,5
+GO:BP,GO:0007519,skeletal muscle tissue development,0.0493250563334512,109,1073,16
+GO:BP,GO:1903828,negative regulation of protein localization,0.0495642947171461,148,1073,20
+GO:BP,GO:0050919,negative chemotaxis,0.0496251134635457,31,1073,7
+GO:BP,GO:1903556,negative regulation of tumor necrosis factor superfamily cytokine production,0.0496251134635457,31,1073,7
+GO:BP,GO:0019226,transmission of nerve impulse,0.0496251134635457,31,1073,7
+GO:BP,GO:0009311,oligosaccharide metabolic process,0.0496251134635457,31,1073,7
+GO:BP,GO:0033344,cholesterol efflux,0.0496251134635457,31,1073,7
+GO:BP,GO:0071260,cellular response to mechanical stimulus,0.049703393712486,55,1073,10
+GO:BP,GO:0071496,cellular response to external stimulus,0.049703393712486,55,1073,10
+REAC,REAC:R-HSA-156842,Eukaryotic Translation Elongation,2.579358381403538e-38,79,1073,53
+REAC,REAC:R-HSA-156902,Peptide chain elongation,2.579358381403538e-38,79,1073,53
+REAC,REAC:R-HSA-192823,Viral mRNA Translation,4.424168790340421e-37,79,1073,52
+REAC,REAC:R-HSA-975956,Nonsense Mediated Decay (NMD) independent of the Exon Junction Complex (EJC),4.0371478416065306e-36,85,1073,53
+REAC,REAC:R-HSA-72764,Eukaryotic Translation Termination,8.471914535980125e-36,83,1073,52
+REAC,REAC:R-HSA-2408557,Selenocysteine synthesis,8.471914535980125e-36,83,1073,52
+REAC,REAC:R-HSA-72689,Formation of a pool of free 40S subunits,8.471914535980125e-36,90,1073,54
+REAC,REAC:R-HSA-2408522,Selenoamino acid metabolism,2.5712436678526595e-34,102,1073,56
+REAC,REAC:R-HSA-156827,L13a-mediated translational silencing of Ceruloplasmin expression,8.669153236703098e-34,100,1073,55
+REAC,REAC:R-HSA-72706,GTP hydrolysis and joining of the 60S ribosomal subunit,1.4489937964539072e-33,101,1073,55
+REAC,REAC:R-HSA-1799339,SRP-dependent cotranslational protein targeting to membrane,1.4489937964539072e-33,101,1073,55
+REAC,REAC:R-HSA-9633012,Response of EIF2AK4 (GCN2) to amino acid deficiency,3.751499498605705e-33,91,1073,52
+REAC,REAC:R-HSA-72737,Cap-dependent Translation Initiation,8.363231689765679e-33,108,1073,56
+REAC,REAC:R-HSA-72613,Eukaryotic Translation Initiation,8.363231689765679e-33,108,1073,56
+REAC,REAC:R-HSA-927802,Nonsense-Mediated Decay (NMD),1.0770198339046311e-31,104,1073,54
+REAC,REAC:R-HSA-975957,Nonsense Mediated Decay (NMD) enhanced by the Exon Junction Complex (EJC),1.0770198339046311e-31,104,1073,54
+REAC,REAC:R-HSA-1474244,Extracellular matrix organization,5.7542283003551465e-30,192,1073,71
+REAC,REAC:R-HSA-422475,Axon guidance,1.4603807462697343e-28,392,1073,102
+REAC,REAC:R-HSA-9675108,Nervous system development,5.713448741395074e-28,412,1073,104
+REAC,REAC:R-HSA-168273,Influenza Viral RNA Transcription and Replication,1.0520379028092803e-26,120,1073,53
+REAC,REAC:R-HSA-168255,Influenza Infection,3.659600773925866e-23,138,1073,53
+REAC,REAC:R-HSA-9010553,Regulation of expression of SLITs and ROBOs,4.883438628496722e-23,144,1073,54
+REAC,REAC:R-HSA-9711097,Cellular response to starvation,2.7033957251746393e-22,138,1073,52
+REAC,REAC:R-HSA-376176,Signaling by ROBO receptors,1.3141362997283081e-21,181,1073,59
+REAC,REAC:R-HSA-6791226,Major pathway of rRNA processing in the nucleolus and cytosol,4.911448290667098e-19,165,1073,53
+REAC,REAC:R-HSA-8868773,rRNA processing in the nucleus and cytosol,5.32606188436735e-18,173,1073,53
+REAC,REAC:R-HSA-72312,rRNA processing,4.745910798525647e-17,181,1073,53
+REAC,REAC:R-HSA-71291,Metabolism of amino acids and derivatives,2.5021522128169133e-16,247,1073,62
+REAC,REAC:R-HSA-72766,Translation,5.676409397055498e-16,265,1073,64
+REAC,REAC:R-HSA-381426,Regulation of Insulin-like Growth Factor (IGF) transport and uptake by Insulin-like Growth Factor Binding Proteins (IGFBPs),3.0326693811559315e-14,67,1073,29
+REAC,REAC:R-HSA-6798695,Neutrophil degranulation,8.530665247841917e-14,307,1073,66
+REAC,REAC:R-HSA-9735869,SARS-CoV-1 modulates host translation machinery,2.866939856431769e-12,29,1073,18
+REAC,REAC:R-HSA-1474290,Collagen formation,3.4569542599444257e-12,63,1073,26
+REAC,REAC:R-HSA-109582,Hemostasis,3.832267969530612e-12,372,1073,71
+REAC,REAC:R-HSA-8957275,Post-translational protein phosphorylation,1.816604084388187e-11,62,1073,25
+REAC,REAC:R-HSA-1474228,Degradation of the extracellular matrix,8.584827347605234e-11,82,1073,28
+REAC,REAC:R-HSA-72695,"Formation of the ternary complex, and subsequently, the 43S complex",1.4816576304433792e-09,43,1073,19
+REAC,REAC:R-HSA-72649,Translation initiation complex formation,3.952074257398477e-09,50,1073,20
+REAC,REAC:R-HSA-72662,"Activation of the mRNA upon binding of the cap-binding complex and eIFs, and subsequent binding to 43S",5.688514272002645e-09,51,1073,20
+REAC,REAC:R-HSA-1566948,Elastic fibre formation,1.4272529538962854e-08,34,1073,16
+REAC,REAC:R-HSA-9754678,SARS-CoV-2 modulates host translation machinery,2.8778808270780913e-08,40,1073,17
+REAC,REAC:R-HSA-72702,Ribosomal scanning and start codon recognition,2.8943520662008817e-08,50,1073,19
+REAC,REAC:R-HSA-114608,Platelet degranulation ,2.737042035053607e-07,80,1073,23
+REAC,REAC:R-HSA-2022090,Assembly of collagen fibrils and other multimeric structures,3.696292021138991e-07,41,1073,16
+REAC,REAC:R-HSA-76005,Response to elevated platelet cytosolic Ca2+,5.611271754679206e-07,83,1073,23
+REAC,REAC:R-HSA-5668914,Diseases of metabolism,8.624186753694219e-07,156,1073,33
+REAC,REAC:R-HSA-9692914,SARS-CoV-1-host interactions,1.2769054254044147e-06,80,1073,22
+REAC,REAC:R-HSA-2129379,Molecules associated with elastic fibres,4.162555315696101e-06,27,1073,12
+REAC,REAC:R-HSA-1650814,Collagen biosynthesis and modifying enzymes,4.517385191251944e-06,48,1073,16
+REAC,REAC:R-HSA-445355,Smooth Muscle Contraction,2.4739096788215028e-05,31,1073,12
+REAC,REAC:R-HSA-190872,Transport of connexons to the plasma membrane,2.9053425248119705e-05,10,1073,7
+REAC,REAC:R-HSA-190840,Microtubule-dependent trafficking of connexons from Golgi to the plasma membrane,2.9053425248119705e-05,10,1073,7
+REAC,REAC:R-HSA-397014,Muscle contraction,3.089980802681763e-05,88,1073,21
+REAC,REAC:R-HSA-9613829,Chaperone Mediated Autophagy,4.099183409981671e-05,18,1073,9
+REAC,REAC:R-HSA-3000171,Non-integrin membrane-ECM interactions,4.572076417613495e-05,50,1073,15
+REAC,REAC:R-HSA-9646399,Aggrephagy,5.409812751364308e-05,28,1073,11
+REAC,REAC:R-HSA-211859,Biological oxidations,6.289408087873162e-05,92,1073,21
+REAC,REAC:R-HSA-5663084,Diseases of carbohydrate metabolism,7.977999495176861e-05,24,1073,10
+REAC,REAC:R-HSA-1592389,Activation of Matrix Metalloproteinases,7.977999495176861e-05,15,1073,8
+REAC,REAC:R-HSA-9678108,SARS-CoV-1 Infection,0.0001215945626974,119,1073,24
+REAC,REAC:R-HSA-1442490,Collagen degradation,0.0001357038759126,42,1073,13
+REAC,REAC:R-HSA-190861,Gap junction assembly,0.0001428381783685,12,1073,7
+REAC,REAC:R-HSA-202733,Cell surface interactions at the vascular wall,0.0001664444928743,69,1073,17
+REAC,REAC:R-HSA-1638091,Heparan sulfate/heparin (HS-GAG) metabolism,0.0001700212336196,37,1073,12
+REAC,REAC:R-HSA-9694516,SARS-CoV-2 Infection,0.0001856200295233,225,1073,36
+REAC,REAC:R-HSA-76002,"Platelet activation, signaling and aggregation",0.0001916875772175,164,1073,29
+REAC,REAC:R-HSA-216083,Integrin cell surface interactions,0.0002263871882018,57,1073,15
+REAC,REAC:R-HSA-9012999,RHO GTPase cycle,0.0002324896121995,360,1073,50
+REAC,REAC:R-HSA-190828,Gap junction trafficking,0.0002509489390128,22,1073,9
+REAC,REAC:R-HSA-445095,Interaction between L1 and Ankyrins,0.0002562703818862,13,1073,7
+REAC,REAC:R-HSA-9709957,Sensory Perception,0.0003157508358706,80,1073,18
+REAC,REAC:R-HSA-2024096,HS-GAG degradation,0.0003576222396075,18,1073,8
+REAC,REAC:R-HSA-157858,Gap junction trafficking and regulation,0.0003676782812238,23,1073,9
+REAC,REAC:R-HSA-9663891,Selective autophagy,0.0004028273361161,67,1073,16
+REAC,REAC:R-HSA-2206281,Mucopolysaccharidoses,0.0004604939652244,10,1073,6
+REAC,REAC:R-HSA-112316,Neuronal System,0.0004656393571281,164,1073,28
+REAC,REAC:R-HSA-901042,Calnexin/calreticulin cycle,0.0005257660240365,24,1073,9
+REAC,REAC:R-HSA-373760,L1CAM interactions,0.0005326250040694,76,1073,17
+REAC,REAC:R-HSA-3000178,ECM proteoglycans,0.0005326250040694,48,1073,13
+REAC,REAC:R-HSA-3371497,HSP90 chaperone cycle for steroid hormone receptors (SHR) in the presence of ligand,0.0005889748687953,42,1073,12
+REAC,REAC:R-HSA-3560783,"Defective B4GALT7 causes EDS, progeroid type",0.0007452658316266,15,1073,7
+REAC,REAC:R-HSA-975634,Retinoid metabolism and transport,0.0008028575961992,20,1073,8
+REAC,REAC:R-HSA-2187338,Visual phototransduction,0.0008028575961992,37,1073,11
+REAC,REAC:R-HSA-1630316,Glycosaminoglycan metabolism,0.000904973456443,87,1073,18
+REAC,REAC:R-HSA-71387,Metabolism of carbohydrates and carbohydrate derivatives,0.0009108242253764,198,1073,31
+REAC,REAC:R-HSA-3781865,Diseases of glycosylation,0.0009108242253764,95,1073,19
+REAC,REAC:R-HSA-373755,Semaphorin interactions,0.0009811110612432,51,1073,13
+REAC,REAC:R-HSA-2243919,Crosslinking of collagen fibrils,0.0011447063652772,16,1073,7
+REAC,REAC:R-HSA-9619483,Activation of AMPK downstream of NMDARs,0.0011447063652772,16,1073,7
+REAC,REAC:R-HSA-3000157,Laminin interactions,0.0013474100223161,27,1073,9
+REAC,REAC:R-HSA-6806667,Metabolism of fat-soluble vitamins,0.0023121161886322,23,1073,8
+REAC,REAC:R-HSA-9020591,Interleukin-12 signaling,0.0023121161886322,35,1073,10
+REAC,REAC:R-HSA-446203,Asparagine N-linked glycosylation,0.0024931329626085,248,1073,35
+REAC,REAC:R-HSA-5626467,RHO GTPases activate IQGAPs,0.0026381645182917,18,1073,7
+REAC,REAC:R-HSA-3560782,Diseases associated with glycosaminoglycan metabolism,0.0031480401357547,30,1073,9
+REAC,REAC:R-HSA-8950505,Gene and protein expression by JAK-STAT signaling after Interleukin-12 stimulation,0.0031480401357547,30,1073,9
+REAC,REAC:R-HSA-9012852,Signaling by NOTCH3,0.0036588178043152,37,1073,10
+REAC,REAC:R-HSA-1971475,Glycosaminoglycan-protein linkage region biosynthesis,0.003740595999056,19,1073,7
+REAC,REAC:R-HSA-9013507,NOTCH3 Activation and Transmission of Signal to the Nucleus,0.003740595999056,19,1073,7
+REAC,REAC:R-HSA-9679506,SARS-CoV Infections,0.0037870420485556,314,1073,41
+REAC,REAC:R-HSA-389977,Post-chaperonin tubulin folding pathway,0.0039074264854315,14,1073,6
+REAC,REAC:R-HSA-9705683,SARS-CoV-2-host interactions,0.0040518866358721,151,1073,24
+REAC,REAC:R-HSA-1500931,Cell-Cell communication,0.0043321371191278,91,1073,17
+REAC,REAC:R-HSA-156580,Phase II - Conjugation of compounds,0.0043321371191278,52,1073,12
+REAC,REAC:R-HSA-1793185,Chondroitin sulfate/dermatan sulfate metabolism,0.0043321371191278,38,1073,10
+REAC,REAC:R-HSA-6806834,Signaling by MET,0.0047646667514989,60,1073,13
+REAC,REAC:R-HSA-75205,Dissolution of Fibrin Clot,0.0051313506723758,10,1073,5
+REAC,REAC:R-HSA-3560801,Defective B3GAT3 causes JDSSDHD,0.0056240248144491,15,1073,6
+REAC,REAC:R-HSA-140877,Formation of Fibrin Clot (Clotting Cascade),0.0056240248144491,15,1073,6
+REAC,REAC:R-HSA-4420332,Defective B3GALT6 causes EDSP2 and SEMDJL1,0.0056240248144491,15,1073,6
+REAC,REAC:R-HSA-532668,N-glycan trimming in the ER and Calnexin/Calreticulin cycle,0.0060180663859247,33,1073,9
+REAC,REAC:R-HSA-8875878,MET promotes cell motility,0.0060180663859247,33,1073,9
+REAC,REAC:R-HSA-9006934,Signaling by Receptor Tyrosine Kinases,0.0065047230489411,376,1073,46
+REAC,REAC:R-HSA-9609736,Assembly and cell surface presentation of NMDA receptors,0.0066434856429012,21,1073,7
+REAC,REAC:R-HSA-9006936,Signaling by TGFB family members,0.0067408665877661,130,1073,21
+REAC,REAC:R-HSA-447115,Interleukin-12 family signaling,0.0076230453522142,41,1073,10
+REAC,REAC:R-HSA-2979096,NOTCH2 Activation and Transmission of Signal to the Nucleus,0.0079953146649459,16,1073,6
+REAC,REAC:R-HSA-3656237,Defective EXT2 causes exostoses 2,0.008053895452532,11,1073,5
+REAC,REAC:R-HSA-3656253,"Defective EXT1 causes exostoses 1, TRPS2 and CHDS",0.008053895452532,11,1073,5
+REAC,REAC:R-HSA-389958,Cooperation of Prefoldin and TriC/CCT  in actin and tubulin folding,0.0087248519931332,22,1073,7
+REAC,REAC:R-HSA-438064,Post NMDA receptor activation events,0.0090102156089782,42,1073,10
+REAC,REAC:R-HSA-2132295,MHC class II antigen presentation,0.0090769473697534,81,1073,15
+REAC,REAC:R-HSA-389960,Formation of tubulin folding intermediates by CCT/TriC,0.011088746625365,17,1073,6
+REAC,REAC:R-HSA-1980145,Signaling by NOTCH2,0.0114125912575472,23,1073,7
+REAC,REAC:R-HSA-9694548,Maturation of spike protein,0.0131445621285812,30,1073,8
+REAC,REAC:R-HSA-3000170,Syndecan interactions,0.0146741181928094,24,1073,7
+REAC,REAC:R-HSA-8874081,MET activates PTK2 signaling,0.0146741181928094,24,1073,7
+REAC,REAC:R-HSA-156590,Glutathione conjugation,0.0146741181928094,24,1073,7
+REAC,REAC:R-HSA-6805567,Keratinization,0.0147536333974366,18,1073,6
+REAC,REAC:R-HSA-6809371,Formation of the cornified envelope,0.0147536333974366,18,1073,6
+REAC,REAC:R-HSA-5627123,RHO GTPases activate PAKs,0.0147536333974366,18,1073,6
+REAC,REAC:R-HSA-112315,Transmission across Chemical Synapses,0.0152302851755705,112,1073,18
+REAC,REAC:R-HSA-9013406,RHOQ GTPase cycle,0.0156274021966027,53,1073,11
+REAC,REAC:R-HSA-446728,Cell junction organization,0.0172699505357765,70,1073,13
+REAC,REAC:R-HSA-8955332,Carboxyterminal post-translational modifications of tubulin,0.0177441474568085,25,1073,7
+REAC,REAC:R-HSA-901032,ER Quality Control Compartment (ERQC),0.0190623252691049,19,1073,6
+REAC,REAC:R-HSA-9612973,Autophagy,0.0210094964095636,125,1073,19
+REAC,REAC:R-HSA-9840310,Glycosphingolipid catabolism,0.0223168527384404,26,1073,7
+REAC,REAC:R-HSA-199992,trans-Golgi Network Vesicle Budding,0.0228240890997657,64,1073,12
+REAC,REAC:R-HSA-9824439,Bacterial Infection Pathways,0.0228762996199613,48,1073,10
+REAC,REAC:R-HSA-2173782,Binding and Uptake of Ligands by Scavenger Receptors,0.0243021297248437,20,1073,6
+REAC,REAC:R-HSA-9668328,Sealing of the nuclear envelope (NE) by ESCRT-III,0.0243021297248437,20,1073,6
+REAC,REAC:R-HSA-948021,Transport to the Golgi and subsequent modification,0.0243021297248437,146,1073,21
+REAC,REAC:R-HSA-5173214,O-glycosylation of TSR domain-containing proteins,0.0243021297248437,20,1073,6
+REAC,REAC:R-HSA-2173789,TGF-beta receptor signaling activates SMADs,0.0295655907129791,42,1073,9
+REAC,REAC:R-HSA-442755,Activation of NMDA receptors and postsynaptic events,0.0300872198793933,50,1073,10
+REAC,REAC:R-HSA-9694635,Translation of Structural Proteins,0.0300872198793933,50,1073,10
+REAC,REAC:R-HSA-389957,Prefoldin mediated transfer of substrate  to CCT/TriC,0.0311578302884667,21,1073,6
+REAC,REAC:R-HSA-112314,Neurotransmitter receptors and postsynaptic signal transmission,0.0382184838168415,86,1073,14
+REAC,REAC:R-HSA-140837,Intrinsic Pathway of Fibrin Clot Formation,0.0399850171368381,10,1073,4
+REAC,REAC:R-HSA-6785807,Interleukin-4 and Interleukin-13 signaling,0.0405048634196864,69,1073,12
+REAC,REAC:R-HSA-388396,GPCR downstream signalling,0.0426832421844005,235,1073,29
+REAC,REAC:R-HSA-5654736,Signaling by FGFR1,0.047141305138357,30,1073,7
+REAC,REAC:R-HSA-372790,Signaling by GPCR,0.047141305138357,258,1073,31
+REAC,REAC:R-HSA-2122948,Activated NOTCH1 Transmits Signal to the Nucleus,0.0473698653087346,23,1073,6
+WP,WP:WP477,Cytoplasmic ribosomal proteins,5.4139346586990753e-36,78,1073,51
+WP,WP:WP3888,VEGFA VEGFR2 signaling,4.887227733919929e-09,372,1073,66
+WP,WP:WP306,Focal adhesion,0.0002006555695862,148,1073,29
+WP,WP:WP2005,miR targeted genes in muscle cell,0.0003796341015111,304,1073,46
+WP,WP:WP129,Matrix metalloproteinases,0.0004108839726,15,1073,8
+WP,WP:WP5546,22q11 2 distal CNV,0.0019579105043545,106,1073,21
+WP,WP:WP4815,Glycosaminoglycan degradation,0.0019579105043545,14,1073,7
+WP,WP:WP5603,Caffeine in myocytes,0.0019579105043545,14,1073,7
+WP,WP:WP98,Prostaglandin synthesis and regulation,0.0019579105043545,29,1073,10
+WP,WP:WP2572,Primary focal segmental glomerulosclerosis FSGS ,0.0021475326138053,55,1073,14
+WP,WP:WP2004,miR targeted genes in lymphocytes,0.0032066823938734,371,1073,49
+WP,WP:WP2877,Vitamin D receptor pathway,0.0048346845067318,90,1073,18
+WP,WP:WP383,Striated muscle contraction pathway,0.005035895009488,12,1073,6
+WP,WP:WP4786,Type I collagen synthesis in the context of osteogenesis imperfecta,0.0057192854958704,28,1073,9
+WP,WP:WP2884,NRF2 pathway,0.0094870757549713,80,1073,16
+WP,WP:WP51,Regulation of actin cytoskeleton,0.0095632906107086,105,1073,19
+WP,WP:WP5283,Chronic hyperglycemia impairment of neuron function,0.011769255383028,25,1073,8
+WP,WP:WP5434,Cancer pathways,0.0140623965253637,360,1073,45
+WP,WP:WP5424,Omega 6 fatty acids in senescence,0.0190274841942502,27,1073,8
+WP,WP:WP2814,Mammary gland development puberty stage 2 of 4,0.0219207380425274,11,1073,5
+WP,WP:WP4313,Ferroptosis,0.0219207380425274,56,1073,12
+WP,WP:WP5300,TROP2 regulatory signaling,0.0262265469410625,36,1073,9
+WP,WP:WP3614,Photodynamic therapy induced HIF 1 survival signaling,0.0262265469410625,29,1073,8
+WP,WP:WP2806,Complement system,0.0262265469410625,36,1073,9
+WP,WP:WP2006,miR targeted genes in squamous cell,0.0262265469410625,117,1073,19
+WP,WP:WP5432,Omega 3 fatty acids in senescence,0.0282943611706206,12,1073,5
+WP,WP:WP3932,Focal adhesion PI3K Akt mTOR signaling,0.0282943611706206,204,1073,28
+WP,WP:WP4217,Ebola virus infection in host,0.0297747916629453,93,1073,16
+WP,WP:WP2882,Nuclear receptors meta pathway,0.0303467631155667,196,1073,27
+WP,WP:WP3624,Lung fibrosis,0.0333037706863658,38,1073,9
+WP,WP:WP4172,PI3K Akt signaling,0.0362392605480169,210,1073,28
+WP,WP:WP1993,Angiogenesis overview,0.0362392605480169,54,1073,11
+WP,WP:WP100,Glutathione metabolism,0.0362392605480169,13,1073,5
+WP,WP:WP2003,miR targeted genes in leukocytes,0.0387373267824016,115,1073,18
+WP,WP:WP2272,Pathogenic Escherichia coli infection,0.0420743770403533,40,1073,9
+WP,WP:WP5087,Pleural mesothelioma,0.0423440481327975,317,1073,38
+WP,WP:WP2911,miRNA targets in ECM and membrane receptors,0.0464598324544981,20,1073,6

@@ -1,0 +1,146 @@
+method,parameter_value,value,sweep,summary
+Temporal CoExpression (pearson),3,1.6616727787611802,Nt,mean over inferred matrices
+Temporal CoExpression (pearson),5,1.6800711512317545,Nt,mean over inferred matrices
+Temporal CoExpression (pearson),10,1.6710193344880784,Nt,mean over inferred matrices
+Temporal CoExpression (pearson),15,1.6612875926614286,Nt,mean over inferred matrices
+Temporal CoExpression (pearson),20,1.6628497225559151,Nt,mean over inferred matrices
+Temporal CoExpression (spearman),3,1.7507661136095307,Nt,mean over inferred matrices
+Temporal CoExpression (spearman),5,1.730274249037704,Nt,mean over inferred matrices
+Temporal CoExpression (spearman),10,1.6979522216446978,Nt,mean over inferred matrices
+Temporal CoExpression (spearman),15,1.6737466692551621,Nt,mean over inferred matrices
+Temporal CoExpression (spearman),20,1.6547542699714528,Nt,mean over inferred matrices
+Temporal GRNBoost2,3,1.7338070468433202,Nt,mean over inferred matrices
+Temporal GRNBoost2,5,1.7681955096767477,Nt,mean over inferred matrices
+Temporal GRNBoost2,10,1.7701308892814185,Nt,mean over inferred matrices
+Temporal GRNBoost2,15,1.7696395689916022,Nt,mean over inferred matrices
+Temporal GRNBoost2,20,1.765920353995333,Nt,mean over inferred matrices
+Temporal Genie3,3,2.015066462931652,Nt,mean over inferred matrices
+Temporal Genie3,5,1.9880491626702663,Nt,mean over inferred matrices
+Temporal Genie3,10,1.9388341859337517,Nt,mean over inferred matrices
+Temporal Genie3,15,1.9067930798514099,Nt,mean over inferred matrices
+Temporal Genie3,20,1.8855716426012148,Nt,mean over inferred matrices
+OTVelo_Correlation,3,1.4958814187318576,Nt,mean over inferred matrices
+OTVelo_Correlation,5,1.4954115364681422,Nt,mean over inferred matrices
+OTVelo_Correlation,10,1.4668517983249687,Nt,mean over inferred matrices
+OTVelo_Correlation,15,1.4346290286152406,Nt,mean over inferred matrices
+OTVelo_Correlation,20,1.4392861403887158,Nt,mean over inferred matrices
+OTVelo_Granger,3,1.069663378146891,Nt,mean over inferred matrices
+OTVelo_Granger,5,1.1323390032092837,Nt,mean over inferred matrices
+OTVelo_Granger,10,1.1561566181229654,Nt,mean over inferred matrices
+OTVelo_Granger,15,1.1287272102933665,Nt,mean over inferred matrices
+OTVelo_Granger,20,1.1262497529231392,Nt,mean over inferred matrices
+DoubleOT,3,1.7199912581781125,Nt,mean over inferred matrices
+DoubleOT,5,1.727271882996651,Nt,mean over inferred matrices
+DoubleOT,10,1.6692464257898392,Nt,mean over inferred matrices
+DoubleOT,15,1.6767773218448054,Nt,mean over inferred matrices
+DoubleOT,20,1.6448511880767365,Nt,mean over inferred matrices
+TRICOT,3,2.0328053884288098,Nt,mean over inferred matrices
+TRICOT,5,2.0198403450080105,Nt,mean over inferred matrices
+TRICOT,10,1.9622244792487642,Nt,mean over inferred matrices
+TRICOT,15,1.9355055125559764,Nt,mean over inferred matrices
+TRICOT,20,1.9216097189226593,Nt,mean over inferred matrices
+Temporal CoExpression (pearson),3,1.7172928774625968,Nt,best inferred matrix
+Temporal CoExpression (pearson),5,1.7548985835133677,Nt,best inferred matrix
+Temporal CoExpression (pearson),10,1.826611975145878,Nt,best inferred matrix
+Temporal CoExpression (pearson),15,1.8040197384247039,Nt,best inferred matrix
+Temporal CoExpression (pearson),20,1.9275338265325381,Nt,best inferred matrix
+Temporal CoExpression (spearman),3,1.8653024971782899,Nt,best inferred matrix
+Temporal CoExpression (spearman),5,1.9667133405231736,Nt,best inferred matrix
+Temporal CoExpression (spearman),10,1.9645077753808504,Nt,best inferred matrix
+Temporal CoExpression (spearman),15,1.9514274597110846,Nt,best inferred matrix
+Temporal CoExpression (spearman),20,1.9365517503107734,Nt,best inferred matrix
+Temporal GRNBoost2,3,1.8005557807074097,Nt,best inferred matrix
+Temporal GRNBoost2,5,1.9155235197016074,Nt,best inferred matrix
+Temporal GRNBoost2,10,1.9622577222735356,Nt,best inferred matrix
+Temporal GRNBoost2,15,2.002704931543009,Nt,best inferred matrix
+Temporal GRNBoost2,20,1.9956664062746334,Nt,best inferred matrix
+Temporal Genie3,3,2.100697555001251,Nt,best inferred matrix
+Temporal Genie3,5,2.1042185145894123,Nt,best inferred matrix
+Temporal Genie3,10,2.092364289992737,Nt,best inferred matrix
+Temporal Genie3,15,2.095427693416363,Nt,best inferred matrix
+Temporal Genie3,20,2.10508627487358,Nt,best inferred matrix
+OTVelo_Correlation,3,1.6955275812789061,Nt,best inferred matrix
+OTVelo_Correlation,5,1.720579297235199,Nt,best inferred matrix
+OTVelo_Correlation,10,1.8412121293338544,Nt,best inferred matrix
+OTVelo_Correlation,15,1.903999720790575,Nt,best inferred matrix
+OTVelo_Correlation,20,1.8366455568955145,Nt,best inferred matrix
+OTVelo_Granger,3,1.1376004220253315,Nt,best inferred matrix
+OTVelo_Granger,5,1.391317365896237,Nt,best inferred matrix
+OTVelo_Granger,10,1.6611424971560436,Nt,best inferred matrix
+OTVelo_Granger,15,1.6258458555673865,Nt,best inferred matrix
+OTVelo_Granger,20,1.547666968481377,Nt,best inferred matrix
+DoubleOT,3,1.8471627188376987,Nt,best inferred matrix
+DoubleOT,5,1.980780269110975,Nt,best inferred matrix
+DoubleOT,10,1.982519839146093,Nt,best inferred matrix
+DoubleOT,15,2.0107450195430365,Nt,best inferred matrix
+DoubleOT,20,1.974174004813133,Nt,best inferred matrix
+TRICOT,3,2.153056140457107,Nt,best inferred matrix
+TRICOT,5,2.2463604838822535,Nt,best inferred matrix
+TRICOT,10,2.192862731026479,Nt,best inferred matrix
+TRICOT,15,2.2110686682260052,Nt,best inferred matrix
+TRICOT,20,2.2300634525352736,Nt,best inferred matrix
+Temporal CoExpression (pearson),3,1.6277177176326767,Nt,global network
+Temporal CoExpression (pearson),5,1.63342042791491,Nt,global network
+Temporal CoExpression (pearson),10,1.642024508891264,Nt,global network
+Temporal CoExpression (pearson),15,1.6366727270435704,Nt,global network
+Temporal CoExpression (pearson),20,1.631997204402288,Nt,global network
+Temporal CoExpression (spearman),3,1.7763411617666156,Nt,global network
+Temporal CoExpression (spearman),5,1.7703453321014497,Nt,global network
+Temporal CoExpression (spearman),10,1.7185999370397265,Nt,global network
+Temporal CoExpression (spearman),15,1.6805874718557579,Nt,global network
+Temporal CoExpression (spearman),20,1.6704982223388225,Nt,global network
+CoExpression (pearson),3,1.6404382135225326,Nt,global network
+CoExpression (pearson),5,1.6404382135225326,Nt,global network
+CoExpression (pearson),10,1.6404382135225326,Nt,global network
+CoExpression (pearson),15,1.6404382135225326,Nt,global network
+CoExpression (pearson),20,1.6404382135225326,Nt,global network
+CoExpression (spearman),3,1.7776222136937438,Nt,global network
+CoExpression (spearman),5,1.7776222136937438,Nt,global network
+CoExpression (spearman),10,1.7776222136937438,Nt,global network
+CoExpression (spearman),15,1.7776222136937438,Nt,global network
+CoExpression (spearman),20,1.7776222136937438,Nt,global network
+GRNBoost2,3,1.7622605375770544,Nt,global network
+GRNBoost2,5,1.761998129825646,Nt,global network
+GRNBoost2,10,1.7617182165454723,Nt,global network
+GRNBoost2,15,1.7619180550747,Nt,global network
+GRNBoost2,20,1.7625979856388097,Nt,global network
+Temporal GRNBoost2,3,1.7391113491643173,Nt,global network
+Temporal GRNBoost2,5,1.7860240182914264,Nt,global network
+Temporal GRNBoost2,10,1.8520912285557463,Nt,global network
+Temporal GRNBoost2,15,1.8438472856996349,Nt,global network
+Temporal GRNBoost2,20,1.8983774885641522,Nt,global network
+Genie3,3,1.952376190906216,Nt,global network
+Genie3,5,1.9524712911644606,Nt,global network
+Genie3,10,1.9528895043524517,Nt,global network
+Genie3,15,1.9525075115012271,Nt,global network
+Genie3,20,1.9523768164303197,Nt,global network
+Temporal Genie3,3,1.983690977410784,Nt,global network
+Temporal Genie3,5,1.9873904535266502,Nt,global network
+Temporal Genie3,10,1.9927272762333317,Nt,global network
+Temporal Genie3,15,1.9883038734887606,Nt,global network
+Temporal Genie3,20,1.9737466343852499,Nt,global network
+Harissa (log1p),3,1.6002099377639796,Nt,global network
+Harissa (log1p),5,1.534076579523746,Nt,global network
+Harissa (log1p),10,1.5864821478556217,Nt,global network
+Harissa (log1p),15,1.61320074018357,Nt,global network
+Harissa (log1p),20,1.6167680047993953,Nt,global network
+OTVelo_Correlation,3,1.6166311838243415,Nt,global network
+OTVelo_Correlation,5,1.6803369087120048,Nt,global network
+OTVelo_Correlation,10,1.7697206515039081,Nt,global network
+OTVelo_Correlation,15,1.7896794192996592,Nt,global network
+OTVelo_Correlation,20,1.6921972535005216,Nt,global network
+OTVelo_Granger,3,1.1315111539433769,Nt,global network
+OTVelo_Granger,5,1.4250231294444013,Nt,global network
+OTVelo_Granger,10,1.8159521692218878,Nt,global network
+OTVelo_Granger,15,1.8228089509154388,Nt,global network
+OTVelo_Granger,20,1.8142243763316823,Nt,global network
+DoubleOT,3,1.7241426125163621,Nt,global network
+DoubleOT,5,1.8026368650177238,Nt,global network
+DoubleOT,10,1.7197780971769254,Nt,global network
+DoubleOT,15,1.778651168855926,Nt,global network
+DoubleOT,20,1.717844937498806,Nt,global network
+TRICOT,3,2.029079642090629,Nt,global network
+TRICOT,5,2.027807243393563,Nt,global network
+TRICOT,10,2.0167615057101527,Nt,global network
+TRICOT,15,1.9940182951193732,Nt,global network
+TRICOT,20,2.0174867247206603,Nt,global network

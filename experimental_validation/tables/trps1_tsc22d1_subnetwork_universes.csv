@@ -1,0 +1,12 @@
+quantity,gene_count
+TRPS1 testable ortholog genes,2313
+TSC22D1 testable ortholog genes,2109
+Genes testable in both knockdowns,2102
+Genes mapped in both knockdowns before DE filtering,2606
+Genes in the TRICOT network,3979
+TRPS1 DEGs in the complete human knockdown,2107
+TSC22D1 DEGs in the complete human knockdown,1610
+TRPS1 DEGs among its testable genes,689
+TSC22D1 DEGs among its testable genes,472
+TRPS1 DEGs among genes testable in both knockdowns,650
+TSC22D1 DEGs among genes testable in both knockdowns,471

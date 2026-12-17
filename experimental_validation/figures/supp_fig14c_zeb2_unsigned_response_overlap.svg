@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="295.112325pt" height="199.021374pt" viewBox="0 0 295.112325 199.021374" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-17T14:35:00.259156</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 199.021374 
+L 295.112325 199.021374 
+L 295.112325 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 154.442084 164.280148 
+C 145.633961 158.621428 138.387027 150.839474 133.368966 141.651264 
+C 128.350905 132.463053 125.72071 122.159707 125.72071 111.690507 
+C 125.72071 101.221308 128.350905 90.917962 133.368966 81.729751 
+C 138.387027 72.541541 145.633961 64.759587 154.442084 59.100867 
+C 145.656368 55.13865 136.016224 53.440518 126.405437 54.162151 
+C 116.794651 54.883785 107.516179 58.002437 99.420649 63.232195 
+C 91.32512 68.461954 84.667725 75.637965 80.0588 84.102348 
+C 75.449874 92.566731 73.034703 102.052667 73.034703 111.690507 
+C 73.034703 121.328348 75.449874 130.814284 80.0588 139.278667 
+C 84.667725 147.74305 91.32512 154.919061 99.420649 160.14882 
+C 107.516179 165.378578 116.794651 168.49723 126.405437 169.218864 
+C 136.016224 169.940497 145.656368 168.242365 154.442084 164.280148 
+" clip-path="url(#pb21fc10299)" style="fill: #ff246b; opacity: 0.78; stroke: #ff246b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 154.442084 59.100867 
+C 164.564954 63.666119 173.157603 71.058518 179.183312 80.386157 
+C 185.209021 89.713796 188.415297 100.585823 188.415297 111.690507 
+C 188.415297 122.795192 185.209021 133.667219 179.183312 142.994858 
+C 173.157603 152.322497 164.564954 159.714896 154.442084 164.280148 
+C 163.884342 170.346264 174.788319 173.7589 186.004137 174.158177 
+C 197.219955 174.557453 208.338997 171.928824 218.188706 166.549492 
+C 228.038416 161.170159 236.259945 153.236103 241.986295 143.584009 
+C 247.712644 133.931915 250.73519 122.91343 250.73519 111.690507 
+C 250.73519 100.467585 247.712644 89.4491 241.986295 79.797006 
+C 236.259945 70.144912 228.038416 62.210856 218.188706 56.831523 
+C 208.338997 51.45219 197.219955 48.823562 186.004137 49.222838 
+C 174.788319 49.622115 163.884342 53.034751 154.442084 59.100867 
+" clip-path="url(#pb21fc10299)" style="fill: #5693ff; opacity: 0.78; stroke: #5693ff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 154.442084 164.280148 
+C 164.564954 159.714896 173.157603 152.322497 179.183312 142.994858 
+C 185.209021 133.667219 188.415297 122.795192 188.415297 111.690507 
+C 188.415297 100.585823 185.209021 89.713796 179.183312 80.386157 
+C 173.157603 71.058518 164.564954 63.666119 154.442084 59.100867 
+C 145.633961 64.759587 138.387027 72.541541 133.368966 81.729751 
+C 128.350905 90.917962 125.72071 101.221308 125.72071 111.690507 
+C 125.72071 122.159707 128.350905 132.463053 133.368966 141.651264 
+C 138.387027 150.839474 145.633961 158.621428 154.442084 164.280148 
+" clip-path="url(#pb21fc10299)" style="fill: #d096ff; opacity: 0.78; stroke: #d096ff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font: 10px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="99.377707" y="114.449882" transform="rotate(-0 99.377707 114.449882)">1848</text>
+   </g>
+   <g id="text_2">
+    <text style="font: 10px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="219.575244" y="114.449882" transform="rotate(-0 219.575244 114.449882)">2432</text>
+   </g>
+   <g id="text_3">
+    <text style="font: 10px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="157.068004" y="114.449882" transform="rotate(-0 157.068004 114.449882)">1509</text>
+   </g>
+   <g id="text_4">
+    <text style="font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end" x="130.725" y="184.508806" transform="rotate(-0 130.725 184.508806)">Mouse Zeb2 KO FMC</text>
+   </g>
+   <g id="text_5">
+    <text style="font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="188.22795" y="189.325749" transform="rotate(-0 188.22795 189.325749)">Human ZEB2 KD</text>
+   </g>
+   <g id="text_6">
+    <text style="font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(62.189322 16.318125)">Unsigned ZEB2-response overlap</text>
+    <text style="font: 12px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(98.921509 29.7555)">OR=1.74, p=1.7e-38</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb21fc10299">
+   <rect x="59.606935" y="35.7555" width="204.556022" height="151.870015"/>
+  </clipPath>
+ </defs>
+</svg>

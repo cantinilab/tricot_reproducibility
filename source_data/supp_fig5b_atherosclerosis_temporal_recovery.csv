@@ -1,0 +1,73 @@
+method,gt,tp,transition,normalized_auprc_mean,normalized_auprc_sd,count,dataset
+OTVelo_Correlation,early_only,0,W0-W3,1.6497927039302005,0.0,5,Atherosclerosis
+OTVelo_Correlation,early_only,1,W3-W5,1.2841539401569924,0.0,5,Atherosclerosis
+OTVelo_Correlation,early_only,2,W5-W7,1.1319749839377071,0.0,5,Atherosclerosis
+OTVelo_Correlation,early_only,3,W7-W9,0.9299747143300217,0.0,5,Atherosclerosis
+OTVelo_Correlation,early_only,4,W9-W12,0.8874494628807457,0.0,5,Atherosclerosis
+OTVelo_Correlation,early_only,5,W12-W16,0.946730908083978,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,0,W0-W3,0.961021998735173,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,1,W3-W5,1.1301730020629162,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,2,W5-W7,1.2931093828334717,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,3,W7-W9,1.338212070159288,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,4,W9-W12,1.6987304424651612,0.0,5,Atherosclerosis
+OTVelo_Correlation,late_only,5,W12-W16,1.3939541607626544,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,0,W0-W3,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,1,W3-W5,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,2,W5-W7,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,3,W7-W9,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,4,W9-W12,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,early_only,5,W12-W16,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,0,W0-W3,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,1,W3-W5,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,2,W5-W7,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,3,W7-W9,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,4,W9-W12,1.0,0.0,5,Atherosclerosis
+OTVelo_Granger,late_only,5,W12-W16,1.0,0.0,5,Atherosclerosis
+TRICOT,early_only,0,W0-W3,1.392252919293647,0.0038041039367097533,5,Atherosclerosis
+TRICOT,early_only,1,W3-W5,1.7007448116218036,0.005205762090962613,5,Atherosclerosis
+TRICOT,early_only,2,W5-W7,1.533919717127969,0.009255367015061581,5,Atherosclerosis
+TRICOT,early_only,3,W7-W9,1.2309011662454075,0.004082371422904014,5,Atherosclerosis
+TRICOT,early_only,4,W9-W12,1.1056980178662195,0.005630110743504019,5,Atherosclerosis
+TRICOT,early_only,5,W12-W16,0.9636740325954909,0.003708643793729745,5,Atherosclerosis
+TRICOT,late_only,0,W0-W3,1.2304778302044639,0.0009470654174847646,5,Atherosclerosis
+TRICOT,late_only,1,W3-W5,1.0590197365377265,0.00339729820419186,5,Atherosclerosis
+TRICOT,late_only,2,W5-W7,1.1553948408480066,0.003997489149802792,5,Atherosclerosis
+TRICOT,late_only,3,W7-W9,1.3220650332008996,0.002081800773971886,5,Atherosclerosis
+TRICOT,late_only,4,W9-W12,1.389868838293162,0.003166507147724807,5,Atherosclerosis
+TRICOT,late_only,5,W12-W16,1.5272873180206485,0.0039199586545415116,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,0,W0-W3,1.0279192784292257,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,1,W3-W5,0.9652844292792867,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,2,W5-W7,0.9263556412644472,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,3,W7-W9,0.8922144190915258,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,4,W9-W12,0.8658853515302972,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),early_only,5,W12-W16,0.8700825770103865,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,0,W0-W3,1.214918370562855,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,1,W3-W5,1.2942410874004229,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,2,W5-W7,1.3510335581677966,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,3,W7-W9,1.4169323294094267,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,4,W9-W12,1.308305757832252,0.0,5,Atherosclerosis
+Temporal CoExpression (pearson),late_only,5,W12-W16,1.3282900458019706,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,0,W0-W3,1.0127201171830011,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,1,W3-W5,0.9850931179919952,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,2,W5-W7,0.9463257691825768,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,3,W7-W9,0.919525206790234,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,4,W9-W12,0.8695922271208554,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),early_only,5,W12-W16,0.8718753504669067,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,0,W0-W3,1.1836047478426377,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,1,W3-W5,1.2321485822234004,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,2,W5-W7,1.2961441254602868,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,3,W7-W9,1.384606289383456,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,4,W9-W12,1.3147651592623837,0.0,5,Atherosclerosis
+Temporal CoExpression (spearman),late_only,5,W12-W16,1.316008854920733,0.0,5,Atherosclerosis
+Temporal GRNBoost2,early_only,0,W0-W3,0.9882020326429549,0.003936900001818618,5,Atherosclerosis
+Temporal GRNBoost2,early_only,1,W3-W5,0.9925352493872086,0.003054597825102146,5,Atherosclerosis
+Temporal GRNBoost2,early_only,2,W5-W7,0.9905240970253398,0.0022089218739254446,5,Atherosclerosis
+Temporal GRNBoost2,early_only,3,W7-W9,0.9867830376077882,0.004876102413910998,5,Atherosclerosis
+Temporal GRNBoost2,early_only,4,W9-W12,0.987485813003202,0.002567219268794993,5,Atherosclerosis
+Temporal GRNBoost2,early_only,5,W12-W16,0.9900599953313998,0.002490854062408026,5,Atherosclerosis
+Temporal GRNBoost2,late_only,0,W0-W3,1.0105155123101457,0.0032664893408700588,5,Atherosclerosis
+Temporal GRNBoost2,late_only,1,W3-W5,1.0084623093470628,0.005768990191401793,5,Atherosclerosis
+Temporal GRNBoost2,late_only,2,W5-W7,1.0065057038679848,0.007758771915135815,5,Atherosclerosis
+Temporal GRNBoost2,late_only,3,W7-W9,1.0001325168282493,0.003627907487876207,5,Atherosclerosis
+Temporal GRNBoost2,late_only,4,W9-W12,1.000881220735939,0.008524639060506682,5,Atherosclerosis
+Temporal GRNBoost2,late_only,5,W12-W16,0.9907027982645216,0.0015255219567296215,5,Atherosclerosis

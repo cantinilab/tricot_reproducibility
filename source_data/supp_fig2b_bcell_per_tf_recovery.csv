@@ -1,0 +1,146 @@
+method,tf,mean,std,count,random_auprc,dataset,interaction_type
+CoExpression (pearson),BATF,0.518471226226964,0.0,5,0.244,B-cell,unsigned
+CoExpression (pearson),IRF4,0.7553933075712917,0.0,5,0.4025,B-cell,unsigned
+CoExpression (pearson),IRF8,0.2702487642856016,0.0,5,0.1025,B-cell,unsigned
+CoExpression (pearson),PRDM1,0.6545129486103893,0.0,5,0.292,B-cell,unsigned
+CoExpression (pearson),SPIB,0.5584921345442639,0.0,5,0.2635,B-cell,unsigned
+CoExpression (spearman),BATF,0.484607647435184,0.0,5,0.244,B-cell,unsigned
+CoExpression (spearman),IRF4,0.7483700278973457,0.0,5,0.4025,B-cell,unsigned
+CoExpression (spearman),IRF8,0.21189352764168617,0.0,5,0.1025,B-cell,unsigned
+CoExpression (spearman),PRDM1,0.6439949241917742,0.0,5,0.292,B-cell,unsigned
+CoExpression (spearman),SPIB,0.5129194115460917,0.0,5,0.2635,B-cell,unsigned
+GRNBoost2,BATF,0.243888873072403,0.0014717551504595412,5,0.244,B-cell,unsigned
+GRNBoost2,IRF4,0.40917088317713873,0.0061854127498873045,5,0.4025,B-cell,unsigned
+GRNBoost2,IRF8,0.10111539546204554,0.0010833876309573934,5,0.1025,B-cell,unsigned
+GRNBoost2,PRDM1,0.4801328429674713,0.008793507821290339,5,0.292,B-cell,unsigned
+GRNBoost2,SPIB,0.2612752080192688,0.001300531196769855,5,0.2635,B-cell,unsigned
+Harissa (log1p),BATF,0.5185245856189756,0.0,5,0.244,B-cell,unsigned
+Harissa (log1p),IRF4,0.7251011433531163,0.0,5,0.4025,B-cell,unsigned
+Harissa (log1p),IRF8,0.2036250351919091,0.0,5,0.1025,B-cell,unsigned
+Harissa (log1p),PRDM1,0.6624160598523666,0.0,5,0.292,B-cell,unsigned
+Harissa (log1p),SPIB,0.535310276764373,0.0,5,0.2635,B-cell,unsigned
+Harissa (raw),BATF,0.48476414875581775,0.0,5,0.244,B-cell,unsigned
+Harissa (raw),IRF4,0.7144687745209936,0.0,5,0.4025,B-cell,unsigned
+Harissa (raw),IRF8,0.1978297279783351,0.0,5,0.1025,B-cell,unsigned
+Harissa (raw),PRDM1,0.6329764798116188,0.0,5,0.292,B-cell,unsigned
+Harissa (raw),SPIB,0.5087609825322816,0.0,5,0.2635,B-cell,unsigned
+OTVelo_Correlation,BATF,0.4338198692134044,0.0,5,0.244,B-cell,unsigned
+OTVelo_Correlation,IRF4,0.6793586792158333,0.0,5,0.4025,B-cell,unsigned
+OTVelo_Correlation,IRF8,0.1824774299450244,0.0,5,0.1025,B-cell,unsigned
+OTVelo_Correlation,PRDM1,0.533427902779794,0.0,5,0.292,B-cell,unsigned
+OTVelo_Correlation,SPIB,0.4426161221082798,0.0,5,0.2635,B-cell,unsigned
+OTVelo_Granger,BATF,0.244,0.0,5,0.244,B-cell,unsigned
+OTVelo_Granger,IRF4,0.4025,0.0,5,0.4025,B-cell,unsigned
+OTVelo_Granger,IRF8,0.1025,0.0,5,0.1025,B-cell,unsigned
+OTVelo_Granger,PRDM1,0.3620367174847745,0.0,5,0.292,B-cell,unsigned
+OTVelo_Granger,SPIB,0.2635,0.0,5,0.2635,B-cell,unsigned
+TRICOT,BATF,0.49320518876225783,0.018728548102809967,5,0.244,B-cell,unsigned
+TRICOT,IRF4,0.7659788440496731,0.003189456133665297,5,0.4025,B-cell,unsigned
+TRICOT,IRF8,0.38495190304769755,0.0021001191671184733,5,0.1025,B-cell,unsigned
+TRICOT,PRDM1,0.783970530638401,0.0033690702815197793,5,0.292,B-cell,unsigned
+TRICOT,SPIB,0.5581796395918011,0.002037492745773081,5,0.2635,B-cell,unsigned
+Temporal CoExpression (pearson),BATF,0.5299477267125043,0.0,5,0.244,B-cell,unsigned
+Temporal CoExpression (pearson),IRF4,0.7391281217922012,0.0,5,0.4025,B-cell,unsigned
+Temporal CoExpression (pearson),IRF8,0.2505135686330121,0.0,5,0.1025,B-cell,unsigned
+Temporal CoExpression (pearson),PRDM1,0.690700859236435,0.0,5,0.292,B-cell,unsigned
+Temporal CoExpression (pearson),SPIB,0.5579344749293091,0.0,5,0.2635,B-cell,unsigned
+Temporal CoExpression (spearman),BATF,0.506788533854514,0.0,5,0.244,B-cell,unsigned
+Temporal CoExpression (spearman),IRF4,0.7407230853279483,0.0,5,0.4025,B-cell,unsigned
+Temporal CoExpression (spearman),IRF8,0.2161692313948275,0.0,5,0.1025,B-cell,unsigned
+Temporal CoExpression (spearman),PRDM1,0.6873348280696671,0.0,5,0.292,B-cell,unsigned
+Temporal CoExpression (spearman),SPIB,0.5250106739528023,0.0,5,0.2635,B-cell,unsigned
+Temporal GRNBoost2,BATF,0.2348864594931132,0.005275957213729089,5,0.244,B-cell,unsigned
+Temporal GRNBoost2,IRF4,0.4435421765271917,0.007068608423557579,5,0.4025,B-cell,unsigned
+Temporal GRNBoost2,IRF8,0.10341526537905969,0.0023958585820508214,5,0.1025,B-cell,unsigned
+Temporal GRNBoost2,PRDM1,0.6019909361408262,0.01589434048367231,5,0.292,B-cell,unsigned
+Temporal GRNBoost2,SPIB,0.25378759032469544,0.004997824353335779,5,0.2635,B-cell,unsigned
+CoExpression (pearson),BATF,0.3268357737306324,0.0,5,0.11700000000000002,B-cell,positive
+CoExpression (pearson),IRF4,0.6476875243216863,0.0,5,0.201,B-cell,positive
+CoExpression (pearson),IRF8,0.1422134369430118,0.0,5,0.05750000000000001,B-cell,positive
+CoExpression (pearson),PRDM1,0.690539075920072,0.0,5,0.099,B-cell,positive
+CoExpression (pearson),SPIB,0.3663195075974797,0.0,5,0.11700000000000002,B-cell,positive
+CoExpression (spearman),BATF,0.3036244383264193,0.0,5,0.11700000000000002,B-cell,positive
+CoExpression (spearman),IRF4,0.6450117968806162,0.0,5,0.201,B-cell,positive
+CoExpression (spearman),IRF8,0.1572284664773053,0.0,5,0.05750000000000001,B-cell,positive
+CoExpression (spearman),PRDM1,0.6999741318589621,0.0,5,0.099,B-cell,positive
+CoExpression (spearman),SPIB,0.311345827163042,0.0,5,0.11700000000000002,B-cell,positive
+Harissa (log1p),BATF,0.2317796362197228,0.0,5,0.11700000000000002,B-cell,positive
+Harissa (log1p),IRF4,0.5186631551182772,0.0,5,0.201,B-cell,positive
+Harissa (log1p),IRF8,0.1238347821640684,0.0,5,0.05750000000000001,B-cell,positive
+Harissa (log1p),PRDM1,0.6126138184580047,0.0,5,0.099,B-cell,positive
+Harissa (log1p),SPIB,0.354043394659274,0.0,5,0.11700000000000002,B-cell,positive
+Harissa (raw),BATF,0.204784946968263,0.0,5,0.11700000000000002,B-cell,positive
+Harissa (raw),IRF4,0.484324919289035,0.0,5,0.201,B-cell,positive
+Harissa (raw),IRF8,0.11253495538138361,0.0,5,0.05750000000000001,B-cell,positive
+Harissa (raw),PRDM1,0.5780251303048707,0.0,5,0.099,B-cell,positive
+Harissa (raw),SPIB,0.3216777352545845,0.0,5,0.11700000000000002,B-cell,positive
+OTVelo_Correlation,BATF,0.22833696287579247,0.0,5,0.11700000000000002,B-cell,positive
+OTVelo_Correlation,IRF4,0.4497690403655187,0.0,5,0.201,B-cell,positive
+OTVelo_Correlation,IRF8,0.0538940078981455,0.0,5,0.05750000000000001,B-cell,positive
+OTVelo_Correlation,PRDM1,0.536891162549787,0.0,5,0.099,B-cell,positive
+OTVelo_Correlation,SPIB,0.156188209225376,0.0,5,0.11700000000000002,B-cell,positive
+OTVelo_Granger,BATF,0.11700000000000002,0.0,5,0.11700000000000002,B-cell,positive
+OTVelo_Granger,IRF4,0.201,0.0,5,0.201,B-cell,positive
+OTVelo_Granger,IRF8,0.05750000000000001,0.0,5,0.05750000000000001,B-cell,positive
+OTVelo_Granger,PRDM1,0.3417941721937512,0.0,5,0.099,B-cell,positive
+OTVelo_Granger,SPIB,0.11700000000000002,0.0,5,0.11700000000000002,B-cell,positive
+TRICOT,BATF,0.11284161722018737,0.010788402644613847,5,0.11700000000000002,B-cell,positive
+TRICOT,IRF4,0.5860882929407661,0.00895082758156517,5,0.201,B-cell,positive
+TRICOT,IRF8,0.24715584924378872,0.011384475637421202,5,0.05750000000000001,B-cell,positive
+TRICOT,PRDM1,0.689559649892137,0.002289742867095404,5,0.099,B-cell,positive
+TRICOT,SPIB,0.36852792733214645,0.010357729617888866,5,0.11700000000000002,B-cell,positive
+Temporal CoExpression (pearson),BATF,0.3020855239901499,0.0,5,0.11700000000000002,B-cell,positive
+Temporal CoExpression (pearson),IRF4,0.6244422267907157,0.0,5,0.201,B-cell,positive
+Temporal CoExpression (pearson),IRF8,0.1359910666163459,0.0,5,0.05750000000000001,B-cell,positive
+Temporal CoExpression (pearson),PRDM1,0.6757376132226647,0.0,5,0.099,B-cell,positive
+Temporal CoExpression (pearson),SPIB,0.4218808919858546,0.0,5,0.11700000000000002,B-cell,positive
+Temporal CoExpression (spearman),BATF,0.2863059116010475,0.0,5,0.11700000000000002,B-cell,positive
+Temporal CoExpression (spearman),IRF4,0.6263469274774268,0.0,5,0.201,B-cell,positive
+Temporal CoExpression (spearman),IRF8,0.132828626009518,0.0,5,0.05750000000000001,B-cell,positive
+Temporal CoExpression (spearman),PRDM1,0.6796274225016964,0.0,5,0.099,B-cell,positive
+Temporal CoExpression (spearman),SPIB,0.3719440515568482,0.0,5,0.11700000000000002,B-cell,positive
+CoExpression (pearson),BATF,0.1721733095605638,0.0,5,0.127,B-cell,negative
+CoExpression (pearson),IRF4,0.3917519293974316,0.0,5,0.2015,B-cell,negative
+CoExpression (pearson),IRF8,0.40729737458268345,0.0,5,0.045,B-cell,negative
+CoExpression (pearson),PRDM1,0.5276542022385979,0.0,5,0.193,B-cell,negative
+CoExpression (pearson),SPIB,0.21096121291731543,0.0,5,0.1465,B-cell,negative
+CoExpression (spearman),BATF,0.153313929681092,0.0,5,0.127,B-cell,negative
+CoExpression (spearman),IRF4,0.3426450084426423,0.0,5,0.2015,B-cell,negative
+CoExpression (spearman),IRF8,0.3064919281973092,0.0,5,0.045,B-cell,negative
+CoExpression (spearman),PRDM1,0.49266007889382396,0.0,5,0.193,B-cell,negative
+CoExpression (spearman),SPIB,0.1469831584787668,0.0,5,0.1465,B-cell,negative
+Harissa (log1p),BATF,0.1532214141632099,0.0,5,0.127,B-cell,negative
+Harissa (log1p),IRF4,0.3769162012345745,0.0,5,0.2015,B-cell,negative
+Harissa (log1p),IRF8,0.0580499467768148,0.0,5,0.045,B-cell,negative
+Harissa (log1p),PRDM1,0.5662079886242743,0.0,5,0.193,B-cell,negative
+Harissa (log1p),SPIB,0.2718600935971481,0.0,5,0.1465,B-cell,negative
+Harissa (raw),BATF,0.1595644355232467,0.0,5,0.127,B-cell,negative
+Harissa (raw),IRF4,0.3739766510220342,0.0,5,0.2015,B-cell,negative
+Harissa (raw),IRF8,0.0597890519992791,0.0,5,0.045,B-cell,negative
+Harissa (raw),PRDM1,0.5199556707736784,0.0,5,0.193,B-cell,negative
+Harissa (raw),SPIB,0.2797978791233713,0.0,5,0.1465,B-cell,negative
+OTVelo_Correlation,BATF,0.1612043836554423,0.0,5,0.127,B-cell,negative
+OTVelo_Correlation,IRF4,0.2859333737579303,0.0,5,0.2015,B-cell,negative
+OTVelo_Correlation,IRF8,0.2322440272201045,0.0,5,0.045,B-cell,negative
+OTVelo_Correlation,PRDM1,0.3160826861238981,0.0,5,0.193,B-cell,negative
+OTVelo_Correlation,SPIB,0.1582639960565204,0.0,5,0.1465,B-cell,negative
+OTVelo_Granger,BATF,0.127,0.0,5,0.127,B-cell,negative
+OTVelo_Granger,IRF4,0.2015,0.0,5,0.2015,B-cell,negative
+OTVelo_Granger,IRF8,0.045,0.0,5,0.045,B-cell,negative
+OTVelo_Granger,PRDM1,0.21181013975291968,0.0,5,0.193,B-cell,negative
+OTVelo_Granger,SPIB,0.1465,0.0,5,0.1465,B-cell,negative
+TRICOT,BATF,0.17588856246732137,0.00849726676836289,5,0.127,B-cell,negative
+TRICOT,IRF4,0.5087940702901195,0.004972991572498292,5,0.2015,B-cell,negative
+TRICOT,IRF8,0.44657796628488156,0.009210210798017144,5,0.045,B-cell,negative
+TRICOT,PRDM1,0.7273116003733016,0.005018331785165508,5,0.193,B-cell,negative
+TRICOT,SPIB,0.38724432545461335,0.01577852307990898,5,0.1465,B-cell,negative
+Temporal CoExpression (pearson),BATF,0.2221779637500807,0.0,5,0.127,B-cell,negative
+Temporal CoExpression (pearson),IRF4,0.4661829887437781,0.0,5,0.2015,B-cell,negative
+Temporal CoExpression (pearson),IRF8,0.4012211530175985,0.0,5,0.045,B-cell,negative
+Temporal CoExpression (pearson),PRDM1,0.6094374345924802,0.0,5,0.193,B-cell,negative
+Temporal CoExpression (pearson),SPIB,0.3244952419864689,0.0,5,0.1465,B-cell,negative
+Temporal CoExpression (spearman),BATF,0.21121541821189166,0.0,5,0.127,B-cell,negative
+Temporal CoExpression (spearman),IRF4,0.456855424396419,0.0,5,0.2015,B-cell,negative
+Temporal CoExpression (spearman),IRF8,0.3634004529776789,0.0,5,0.045,B-cell,negative
+Temporal CoExpression (spearman),PRDM1,0.5959605594631389,0.0,5,0.193,B-cell,negative
+Temporal CoExpression (spearman),SPIB,0.2901743209311452,0.0,5,0.1465,B-cell,negative

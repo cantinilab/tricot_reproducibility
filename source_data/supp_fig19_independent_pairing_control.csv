@@ -1,0 +1,85 @@
+condition,experiment_seed,value,bar_mean,bar_sd,metric,random_baseline,dataset
+geodesic zero init,8686,0.077,0.077,0.0,Precision - top 0.1%,0.000326125,B-cell
+geodesic zero init,2323,0.077,0.077,0.0,Precision - top 0.1%,0.000326125,B-cell
+geodesic zero init,2222,0.077,0.077,0.0,Precision - top 0.1%,0.000326125,B-cell
+diffuse zero init,2222,0.00125,0.00125,0.0,Precision - top 0.1%,0.000326125,B-cell
+diffuse zero init,8686,0.00125,0.00125,0.0,Precision - top 0.1%,0.000326125,B-cell
+diffuse zero init,2323,0.00125,0.00125,0.0,Precision - top 0.1%,0.000326125,B-cell
+geodesic zero init,8686,0.01995,0.01995,0.0,Precision - top 1%,0.000326125,B-cell
+geodesic zero init,2323,0.01995,0.01995,0.0,Precision - top 1%,0.000326125,B-cell
+geodesic zero init,2222,0.01995,0.01995,0.0,Precision - top 1%,0.000326125,B-cell
+diffuse zero init,2222,0.0008,0.0008,0.0,Precision - top 1%,0.000326125,B-cell
+diffuse zero init,8686,0.0008,0.0008,0.0,Precision - top 1%,0.000326125,B-cell
+diffuse zero init,2323,0.0008,0.0008,0.0,Precision - top 1%,0.000326125,B-cell
+geodesic zero init,8686,0.00619,0.00619,0.0,Precision - top 5%,0.000326125,B-cell
+geodesic zero init,2323,0.00619,0.00619,0.0,Precision - top 5%,0.000326125,B-cell
+geodesic zero init,2222,0.00619,0.00619,0.0,Precision - top 5%,0.000326125,B-cell
+diffuse zero init,2222,0.000665,0.0006650000000000001,0.0,Precision - top 5%,0.000326125,B-cell
+diffuse zero init,8686,0.000665,0.0006650000000000001,0.0,Precision - top 5%,0.000326125,B-cell
+diffuse zero init,2323,0.000665,0.0006650000000000001,0.0,Precision - top 5%,0.000326125,B-cell
+geodesic zero init,2323,2.504820899769748,2.504820899769748,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+diffuse zero init,2222,1.2475600496334134,1.2475600496334134,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+geodesic zero init,8686,2.504820899769748,2.504820899769748,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+diffuse zero init,8686,1.2475600496334134,1.2475600496334134,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+diffuse zero init,2323,1.2475600496334134,1.2475600496334134,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+geodesic zero init,2222,2.504820899769748,2.504820899769748,0.0,Mean per-TF AUPRC / random,1.0,B-cell
+geodesic zero init,8686,0.1180528938290532,0.1180528938290532,0.0,Recall - top 0.1%,0.0005,B-cell
+geodesic zero init,2323,0.1180528938290532,0.1180528938290532,0.0,Recall - top 0.1%,0.0005,B-cell
+geodesic zero init,2222,0.1180528938290532,0.1180528938290532,0.0,Recall - top 0.1%,0.0005,B-cell
+diffuse zero init,2222,0.0019164430816404,0.0019164430816404003,0.0,Recall - top 0.1%,0.0005,B-cell
+diffuse zero init,8686,0.0019164430816404,0.0019164430816404003,0.0,Recall - top 0.1%,0.0005,B-cell
+diffuse zero init,2323,0.0019164430816404,0.0019164430816404003,0.0,Recall - top 0.1%,0.0005,B-cell
+geodesic zero init,8686,0.3058643158298199,0.3058643158298199,0.0,Recall - top 1%,0.005,B-cell
+geodesic zero init,2323,0.3058643158298199,0.3058643158298199,0.0,Recall - top 1%,0.005,B-cell
+geodesic zero init,2222,0.3058643158298199,0.3058643158298199,0.0,Recall - top 1%,0.005,B-cell
+diffuse zero init,2222,0.012265235722499,0.012265235722499,0.0,Recall - top 1%,0.005,B-cell
+diffuse zero init,8686,0.012265235722499,0.012265235722499,0.0,Recall - top 1%,0.005,B-cell
+diffuse zero init,2323,0.012265235722499,0.012265235722499,0.0,Recall - top 1%,0.005,B-cell
+geodesic zero init,8686,0.4745113070141817,0.4745113070141817,0.0,Recall - top 5%,0.024999999999999998,B-cell
+geodesic zero init,2323,0.4745113070141817,0.4745113070141817,0.0,Recall - top 5%,0.024999999999999998,B-cell
+geodesic zero init,2222,0.4745113070141817,0.4745113070141817,0.0,Recall - top 5%,0.024999999999999998,B-cell
+diffuse zero init,2222,0.0509773859716366,0.0509773859716366,0.0,Recall - top 5%,0.024999999999999998,B-cell
+diffuse zero init,8686,0.0509773859716366,0.0509773859716366,0.0,Recall - top 5%,0.024999999999999998,B-cell
+diffuse zero init,2323,0.0509773859716366,0.0509773859716366,0.0,Recall - top 5%,0.024999999999999998,B-cell
+geodesic zero init,2222,0.001,0.001,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,8686,0.001,0.001,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,8686,0.0,0.0,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2222,0.0,0.0,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2323,0.0,0.0,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,2323,0.001,0.001,0.0,Precision - top 0.1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,2222,0.000975,0.0009749999999999998,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,8686,0.000975,0.0009749999999999998,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,8686,0.000175,0.000175,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2222,0.000175,0.000175,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2323,0.000175,0.000175,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,2323,0.000975,0.0009749999999999998,0.0,Precision - top 1%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,2222,0.001075,0.001075,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,8686,0.001075,0.001075,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,8686,0.00034,0.00034,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2222,0.00034,0.00034,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2323,0.00034,0.00034,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+geodesic zero init,2323,0.001075,0.001075,0.0,Precision - top 5%,0.00028999999999999995,Atherosclerosis
+diffuse zero init,2323,0.9666184795073208,0.9666184795073208,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+geodesic zero init,8686,1.3849509184807804,1.3849509184807804,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+geodesic zero init,2323,1.3849509184807804,1.3849509184807804,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+diffuse zero init,8686,0.9666184795073208,0.9666184795073208,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+diffuse zero init,2222,0.9666184795073208,0.9666184795073208,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+geodesic zero init,2222,1.3849509184807804,1.3849509184807804,0.0,Mean per-TF AUPRC / random,1.0,Atherosclerosis
+geodesic zero init,2222,0.0017241379310344,0.0017241379310344001,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+geodesic zero init,8686,0.0017241379310344,0.0017241379310344001,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+diffuse zero init,8686,0.0,0.0,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+diffuse zero init,2222,0.0,0.0,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+diffuse zero init,2323,0.0,0.0,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+geodesic zero init,2323,0.0017241379310344,0.0017241379310344001,0.0,Recall - top 0.1%,0.0005,Atherosclerosis
+geodesic zero init,2222,0.0168103448275862,0.0168103448275862,0.0,Recall - top 1%,0.005,Atherosclerosis
+geodesic zero init,8686,0.0168103448275862,0.0168103448275862,0.0,Recall - top 1%,0.005,Atherosclerosis
+diffuse zero init,8686,0.0030172413793103,0.0030172413793103,0.0,Recall - top 1%,0.005,Atherosclerosis
+diffuse zero init,2222,0.0030172413793103,0.0030172413793103,0.0,Recall - top 1%,0.005,Atherosclerosis
+diffuse zero init,2323,0.0030172413793103,0.0030172413793103,0.0,Recall - top 1%,0.005,Atherosclerosis
+geodesic zero init,2323,0.0168103448275862,0.0168103448275862,0.0,Recall - top 1%,0.005,Atherosclerosis
+geodesic zero init,2222,0.0926724137931034,0.09267241379310338,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis
+geodesic zero init,8686,0.0926724137931034,0.09267241379310338,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis
+diffuse zero init,8686,0.0293103448275862,0.0293103448275862,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis
+diffuse zero init,2222,0.0293103448275862,0.0293103448275862,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis
+diffuse zero init,2323,0.0293103448275862,0.0293103448275862,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis
+geodesic zero init,2323,0.0926724137931034,0.09267241379310338,0.0,Recall - top 5%,0.024999999999999998,Atherosclerosis

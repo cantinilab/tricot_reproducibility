@@ -1,0 +1,6 @@
+TF,fdr_only,fdr_and_abs_log2fc_gt_0_5,fdr_only_percent_of_2000,thresholded_percent_of_2000
+BATF,488,188,24.4,9.4
+IRF4,805,560,40.2,28.0
+IRF8,205,14,10.2,0.7
+PRDM1,584,301,29.2,15.0
+SPIB,527,158,26.4,7.9

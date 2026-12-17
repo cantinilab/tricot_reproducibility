@@ -1,0 +1,24 @@
+gene,justification,source
+IRF4,Promotes plasmablast fate,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+PRDM1,Promotes plasmablast fate,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+XBP1,Plasma cell secretory program,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+ZBTB20,Induced during plasma cell differentiation,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+JCHAIN,Plasma cell expression marker,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+MZB1,Induced in the plasma cell secretory program,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+TNFRSF17,Plasma cell expression marker,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+CD38,Plasma cell differentiation marker,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+CD27,Plasmablast differentiation marker,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+BCL6,Germinal center fate-associated transcription factor,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+IRF8,Promotes germinal center fate,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+BACH2,Germinal center-associated regulator repressed during plasmablast commitment,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+PAX5,Promotes germinal center fate and maintains B-cell identity,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+SPIB,Germinal center-associated transcriptional regulator,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+BATF,Promotes germinal center fate,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+FOXP1,Differentially expressed during B-cell activation,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+EBF1,B-cell identity-associated transcription factor,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+AICDA,Germinal center-associated expression marker,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+HLA-DRA,B-cell antigen presentation gene downregulated in plasmablast precursors,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+CD19,Activated B-cell expression marker,Lau et al. (2026). Sequential and coordinated control of human plasma cell differentiation by IRF4 and BLIMP1 utilizing a discriminating ISRE/EICE motif lexicon.
+MYC,Cell-cycle regulator repressed by IRF4 and BLIMP1,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+CCND2,G1/S regulator repressed by IRF4 and BLIMP1,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.
+CDKN1B,p27 protein accumulation associated with transient G0 and plasmablast commitment,Pease et al. (2025). Cell cycle-coupled transcriptional network orchestrates human B cell fate bifurcation.

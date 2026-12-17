@@ -1,0 +1,32 @@
+# big files
+/TRICOT_data.tar.gz
+/data/*
+!/data/tf_references/
+!/data/bcell/
+/data/bcell/*
+!/data/bcell/gene_references/
+!/data/cad/
+/data/cad/*
+!/data/cad/gene_references/
+/testcase_analysis/data/
+/*.zip
+/*.tar.gz
+
+# Hydra and W&B runs
+outputs/
+multirun/
+wandb/
+.wandb_cache/
+
+# bulk DE results and temporary GENCODE download
+/experimental_validation/regenerated_bulk_de/
+/remap_shared_target_validation/data/gencode.v*.annotation.gtf.gz
+
+# Local environment and caches
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.DS_Store
+
